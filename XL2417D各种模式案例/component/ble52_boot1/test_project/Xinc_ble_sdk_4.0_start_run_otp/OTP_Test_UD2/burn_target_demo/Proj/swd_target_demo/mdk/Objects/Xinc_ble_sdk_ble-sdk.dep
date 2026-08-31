@@ -1,0 +1,192 @@
+Dependencies for Project 'Xinc_ble_sdk', Target 'ble-sdk': (DO NOT MODIFY !)
+CompilerVersion: 5060750::V5.06 update 6 (build 750)::.\ARMCC
+F (..\..\..\Bsp\startup\core_cm0.c)(0x5FCD8CB2)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\core_cm0.o --omf_browse .\objects\core_cm0.crf --depend .\objects\core_cm0.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+F (..\..\..\Bsp\startup\startup_xinc.s)(0x5FCD8CB2)(--cpu Cortex-M0 --li -g --apcs=interwork -I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 530" --pd "ARMCM0 SETA 1" --pd "_RTE_ SETA 1"--list .\listings\startup_xinc.lst --xref -o .\objects\startup_xinc.o --depend .\objects\startup_xinc.d)
+F (..\..\..\Bsp\startup\system_xinc.c)(0x6098946B)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\system_xinc.o --omf_browse .\objects\system_xinc.crf --depend .\objects\system_xinc.d)
+F (..\app\main.c)(0x619A367A)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E53505C)
+I (..\..\..\Include\platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\app\xinchip_init.c)(0x5FE9D425)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\xinchip_init.o --omf_browse .\objects\xinchip_init.crf --depend .\objects\xinchip_init.d)
+I (..\..\..\Include\platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\app\gpadc.c)(0x60112AD6)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\gpadc.o --omf_browse .\objects\gpadc.crf --depend .\objects\gpadc.d)
+I (..\..\..\Include\platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+I (C:\Keil_v5\ARM\ARMCC\include\math.h)(0x5E53505A)
+F (..\app\gpio.c)(0x5FE9D3B6)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (..\..\..\Include\platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\app\timer.c)(0x5FE9D312)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
+I (..\..\..\Include\platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+I (..\..\..\Bsp\bsp_timer.h)(0x5FCD8CB8)
+F (..\..\..\Bsp\bsp_gpadc.c)(0x5FCD8CB8)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\bsp_gpadc.o --omf_browse .\objects\bsp_gpadc.crf --depend .\objects\bsp_gpadc.d)
+I (..\..\..\Include\Platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\..\..\Bsp\bsp_gpio.c)(0x60D6A678)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\bsp_gpio.o --omf_browse .\objects\bsp_gpio.crf --depend .\objects\bsp_gpio.d)
+I (..\..\..\Include\Platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\..\..\Bsp\bsp_retarget.c)(0x6177CCCE)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\bsp_retarget.o --omf_browse .\objects\bsp_retarget.crf --depend .\objects\bsp_retarget.d)
+I (..\..\..\Bsp\Includes.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+F (..\..\..\Bsp\bsp_timer.c)(0x60D6A678)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\bsp_timer.o --omf_browse .\objects\bsp_timer.crf --depend .\objects\bsp_timer.d)
+I (..\..\..\Include\Platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\..\..\Bsp\bsp_uart.c)(0x60D6A678)(--c99 -c --cpu Cortex-M0 --li -g -O3 --apcs=interwork --split_sections -I ..\app\demo -I ..\..\..\Ble -I ..\..\..\Bsp -I ..\..\..\Bsp\startup -I ..\..\..\Include-I.\RTE\_ble-sdk-IC:\Users\admin\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="530" -DARMCM0 -D_RTE_-o .\objects\bsp_uart.o --omf_browse .\objects\bsp_uart.crf --depend .\objects\bsp_uart.d)
+I (..\..\..\Include\Platform.h)(0x5FCD8CC4)
+I (..\..\..\Bsp\startup\xinc_m0.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cm0.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E53505C)
+I (..\..\..\Bsp\startup\core_cmInstr.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\core_cmFunc.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_reg.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\startup\xinc_map.h)(0x5FCD8CB2)
+I (..\..\..\Bsp\bsp_com_spi.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_uart.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_pwm.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_gpio.h)(0x5FCD8CB8)
+I (..\..\..\Bsp\bsp_spi_master.h)(0x5FCD8CB2)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E53505C)
+I (..\..\..\Bsp\bsp_gpadc.h)(0x5FED4CA7)
+I (..\..\..\Bsp\bsp_register_macro.h)(0x5FED995A)
+I (..\..\..\Bsp\bsp_wdog.h)(0x5FED4CA7)
+I (..\..\..\Include\test_config.h)(0x5FE9D3DF)
+F (..\..\..\Include\Platform.h)(0x5FCD8CC4)()
+F (..\..\..\Include\test_config.h)(0x5FE9D3DF)()

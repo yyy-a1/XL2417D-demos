@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "limits": "c",
+        "memory": "c",
+        "includes.h": "c",
+        "bsp_spi_master.h": "c"
+    }
+}

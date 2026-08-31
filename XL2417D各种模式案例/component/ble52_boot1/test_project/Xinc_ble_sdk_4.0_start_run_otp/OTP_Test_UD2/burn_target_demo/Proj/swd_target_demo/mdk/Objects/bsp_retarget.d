@@ -1,0 +1,10 @@
+.\objects\bsp_retarget.o: ..\..\..\Bsp\bsp_retarget.c
+.\objects\bsp_retarget.o: ..\..\..\Bsp\Includes.h
+.\objects\bsp_retarget.o: ..\..\..\Bsp\startup\xinc_m0.h
+.\objects\bsp_retarget.o: ..\..\..\Bsp\startup\core_cm0.h
+.\objects\bsp_retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\bsp_retarget.o: ..\..\..\Bsp\startup\core_cmInstr.h
+.\objects\bsp_retarget.o: ..\..\..\Bsp\startup\core_cmFunc.h
+.\objects\bsp_retarget.o: ..\..\..\Bsp\startup\xinc_reg.h
+.\objects\bsp_retarget.o: ..\..\..\Bsp\startup\xinc_map.h
+.\objects\bsp_retarget.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

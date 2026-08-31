@@ -1,0 +1,92 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.36.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 huawei, 1, LIC=BUURY-ISYXE-Z9VG9-4GBFW-Y5SI7-RJTRF
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.36.0.0
+Toolchain Path:  D:\Keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.4.0
+Target DLL:      UL2CM3.DLL V1.164.0.0
+Dialog DLL:      TARMCM1.DLL V1.14.4.0
+ 
+<h2>Project:</h2>
+E:\Yyy\XL2417D DEMO\XL2417D DEMO×ÔÓÃ\TX\component\boot2\mdk\boot2.uvprojx
+Project File Date:  10/30/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil5\ARM\ARMCC\Bin'
+Build target 'm0_ota_boot2'
+assembling startup_xinc.s...
+compiling xc_drv_gpio.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_gpio.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_gpio.c: 0 warnings, 1 error
+compiling xc_drv_spi.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_spi.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_spi.c: 0 warnings, 1 error
+compiling main.c...
+..\app\main.c(5): error:  #5: cannot open source input file "xc6xxx.h": No such file or directory
+  #include "xc6xxx.h"
+..\app\main.c: 0 warnings, 1 error
+compiling bsp_crc.c...
+..\bsp\bsp_xip.h(4): error:  #5: cannot open source input file "xc6xxx.h": No such file or directory
+  #include    "xc6xxx.h"
+..\bsp\bsp_crc.c: 0 warnings, 1 error
+compiling BootSecond.c...
+..\bsp\bsp_xip.h(4): error:  #5: cannot open source input file "xc6xxx.h": No such file or directory
+  #include    "xc6xxx.h"
+BootSecond.c: 0 warnings, 1 error
+compiling system_xinc.c...
+..\hal\system_xinc.c(16): error:  #5: cannot open source input file "xc6xxx.h": No such file or directory
+  #include "xc6xxx.h"
+..\hal\system_xinc.c: 0 warnings, 1 error
+compiling bsp_xip.c...
+..\bsp\bsp_xip.h(4): error:  #5: cannot open source input file "xc6xxx.h": No such file or directory
+  #include    "xc6xxx.h"
+..\bsp\bsp_xip.c: 0 warnings, 1 error
+compiling xc_drv_wdt.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_wdt.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_wdt.c: 0 warnings, 1 error
+compiling ringbuffer.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\ringbuffer.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\ringbuffer.c: 0 warnings, 1 error
+compiling xc_drv_pwr.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_pwr.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_pwr.c: 0 warnings, 1 error
+compiling xc_drv_clock.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_clock.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_clock.c: 0 warnings, 1 error
+compiling xc_drv_systick.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_systick.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_systick.c: 0 warnings, 1 error
+compiling xc_drv_uart.c...
+"no source": Error:  #5: cannot open source input file "..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_uart.c": No such file or directory
+..\..\xc6xx_drivers\Drivers\xc_driver\xc_drv_uart.c: 0 warnings, 1 error
+".\Objects\Xinc_ble_sdk.axf" - 13 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+
+<h2>Collection of Component include folders:</h2>
+  D:\Keil5\ARM\CMSIS\5.8.0\Device\ARM\ARMCM0\Include
+
+<h2>Collection of Component Files used:</h2>
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

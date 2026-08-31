@@ -1,0 +1,83 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil5\ARM\ARMCC\Bin'
+Build target 'rf_2_4g_ack_demo'
+compiling main.c...
+..\app\api\main.h(38): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\app\src\main.c: 0 warnings, 1 error
+compiling userapp.c...
+..\app\api\main.h(38): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\app\src\userapp.c: 0 warnings, 1 error
+compiling system_it_xinc.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\system_it_xinc.h(28): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\system_it_xinc.c: 0 warnings, 1 error
+compiling XL24xx_rf_2_4g.c...
+..\..\..\..\..\component\rf24\Drivers\XL24xx_rf_2_4g\XL24xx_rf_2_4g.h(31): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\rf24\Drivers\XL24xx_rf_2_4g\XL24xx_rf_2_4g.c: 0 warnings, 1 error
+compiling system_xinc.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\system_xinc.c(16): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\system_xinc.c: 0 warnings, 1 error
+compiling xl_drv_clock.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_clock.h(26): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_clock.c: 0 warnings, 1 error
+assembling startup_xinc.s...
+compiling ringbuffer.c...
+compiling xl_drv_gpio.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_gpio.h(26): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_gpio.c: 0 warnings, 1 error
+compiling xl_drv_timer.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_timer.h(26): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_timer.c: 0 warnings, 1 error
+compiling xl_drv_pwr.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_pwr.h(24): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_pwr.c: 0 warnings, 1 error
+compiling xl_drv_wdt.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_wdt.h(24): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_wdt.c: 0 warnings, 1 error
+compiling xl_drv_uart.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_uart.h(28): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_uart.c: 0 warnings, 1 error
+compiling xl_drv_systick.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_systick.h(24): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_systick.c: 0 warnings, 1 error
+compiling xl_drv_fmc_spi_dma.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_fmc_spi_dma.h(24): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_fmc_spi_dma.c: 0 warnings, 1 error
+compiling xl_drv_aotimer.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_aotimer.h(23): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_aotimer.c: 0 warnings, 1 error
+compiling xl_drv_calib.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_calib.h(26): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_calib.c: 0 warnings, 1 error
+compiling xl_drv_rtc.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_rtc.c(20): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_rtc.c: 0 warnings, 1 error
+compiling pwr.c...
+..\app\src\pwr.c(20): error:  #5: cannot open source input file "pwr.h": No such file or directory
+  #include "pwr.h"
+..\app\src\pwr.c: 0 warnings, 1 error
+compiling User_TIM0.c...
+..\app\api\main.h(38): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\app\HARDWARE\User_TIM0.c: 0 warnings, 1 error
+compiling xl_drv_fmc_spi.c...
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_fmc_spi.h(27): error:  #5: cannot open source input file "XL24xx.h": No such file or directory
+  #include "XL24xx.h"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_fmc_spi.c: 0 warnings, 1 error
+".\Objects\rf24_ack_demo.axf" - 19 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:05

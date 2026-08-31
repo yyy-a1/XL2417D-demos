@@ -1,0 +1,934 @@
+########################################################################################
+#
+# @file SConscript
+#
+# @brief Scons script for All build
+#
+# Copyright (C) RivieraWaves 2009-2015
+#
+#########################################################################################
+
+import sys
+import os
+import os.path
+
+import SCons.Util
+import scutils
+from os.path import join
+
+
+# Default platform
+product    = ARGUMENTS.get('PRODUCT', 'btdm')
+plf        = ARGUMENTS.get('PLF', 'bluegrip')
+role       = ARGUMENTS.get('ROLE', 'all')
+sc         = ARGUMENTS.get('SEC_CON', '32')
+
+build_dir  = ARGUMENTS.get('BUILD_DIR', '#/../build')
+
+#---------------------------------------------------------------
+# Basic Argument Check. Build Stop if provided param isn't good.
+#---------------------------------------------------------------
+arg_err = 0
+print '\n'
+if ((plf != 'tlm') and
+    (product not in ['btdm', 'bt-std', 'py']) and
+    (product not in ['ble-splitemb', 'ble-splithost', 'ble-full', 'ble-fullhost', 'btdm-full-le']) and
+        (product not in ['pts_ctrl', 'ble', 'rom', 'bin'])):
+    arg_err = 1
+    print 'Unrecognized product: ' + product
+
+if (plf not in ['ricow', 'tlm', 'refip', 'rwcomma', 'rihilable', 'bluegrip']):
+    arg_err = 1
+    print 'Unrecognized platform: ' + plf
+
+if (role not in ['central', 'observer', 'broadcaster', 'peripheral', 'all', 'noncon']):
+    arg_err = 1
+    print 'Unsupported role: ' + role
+
+if (sc not in ['16', '32']):
+    arg_err = 1
+    print 'Unsupported SC param: ' + sc
+
+if (arg_err):
+    # Stop the build process immediately
+    exec scutils.stop_build()
+
+# Default local settings
+base_dir          = scutils.ext_path('#/..')
+plf_dir           = os.path.join(scutils.ext_path('#/../plf'), plf)
+ble_ll_ip_dir     = scutils.ext_path('#/../ip/ble/ll')
+ble_hl_ip_dir     = scutils.ext_path('#/../ip/ble/hl')
+ble_prf_ip_dir    = scutils.ext_path('#/../ip/ble/profiles')
+ble_iso_ip_dir  = scutils.ext_path('#/../ip/ble/iso')
+ble_ip_dir        = scutils.ext_path('#/../ip/ble')
+ip_dir            = scutils.ext_path('#/../ip')
+base_build_dir    = scutils.ext_path(build_dir)
+modules_dir       = scutils.ext_path('#/../modules')
+app_dir           = os.path.join(base_dir, 'app')
+app_audio_dir     = os.path.join(app_dir, 'audio')
+
+ble_hl_ip_src_dir      = os.path.join(ble_hl_ip_dir, 'src')
+ble_hl_ip_config_dir   = os.path.join(ble_hl_ip_dir, 'config')
+
+plf_src_dir       = os.path.join(plf_dir, 'src')
+plf_config_dir    = os.path.join(plf_dir, 'config')
+
+reg_build_dir     = os.path.join(plf_src_dir, 'build')
+
+#-----------------------------------------------------------
+# Build tool and default settings
+#-----------------------------------------------------------
+# execute SCompile Script
+exec scutils.load_script(os.path.join(plf_config_dir, 'SCompile'))
+
+# Top level product configuration
+BT_EMB_PRESENT    = (product in ['btdm', 'bt-std', 'btdm-full-le']) and (plf not in ['tlm'])
+BLE_EMB_PRESENT   = (product in ['btdm', 'ble-splitemb', 'ble-fullhost', 'ble-full', 'btdm-full-le']) and (plf not in ['tlm'])
+BLE_HOST_PRESENT  = (product in ['ble-fullhost', 'ble-splithost', 'ble-full', 'btdm-full-le']) and (plf not in ['tlm'])
+BLE_APP_PRESENT   = (env['APP'] == 'on') and (plf not in ['tlm'])
+BLE_GAF_PRESENT    = BLE_HOST_PRESENT and (env['GAF'] == 'on')
+HCI_PRESENT       = product in ['btdm', 'bt-std', 'ble-splitemb', 'ble-splithost', 'ble-full', 'btdm-full-le'] and (plf not in ['tlm'])
+AHI_PRESENT       = product in ['ble-splithost', 'ble-full', 'btdm-full-le'] and (plf not in ['tlm'])
+SCH_PRESENT        = (BLE_EMB_PRESENT or BT_EMB_PRESENT) and (plf not in ['tlm'])
+
+ext_dir           = scutils.diff_path('#', '.')
+
+env['BLE_HOST_PRESENT'] = "on" if BLE_HOST_PRESENT else "off"
+env['BLE_EMB_PRESENT']  = "on" if BLE_EMB_PRESENT  else "off"
+env['BLE_GAF_PRESENT'] = "on" if BLE_GAF_PRESENT else "off"
+
+# Name of the build directory
+if BLE_APP_PRESENT:
+    if (env['APP_HT'] == 'on'):
+        build_dir = os.path.join(base_build_dir, plf + '-HT')
+    elif (env['APP_HID'] == 'on'):
+        build_dir = os.path.join(base_build_dir, plf + '-HID')
+    elif ('on' in env['ISO_MODE_0']):
+        build_dir = os.path.join(base_build_dir, plf + '-AUDIO')
+elif (plf == 'tlm'):
+    build_dir = os.path.join(base_build_dir, plf)
+else:
+    build_dir = os.path.join(base_build_dir, product + '-' + plf)
+obj_dir = os.path.join(build_dir, buildtool)
+
+# save directory in environment
+env['SRC_LIST'] = []
+env['PREPROC_SRC'] = []
+env['OBJ_DIR'] = obj_dir
+env['EXT_DIR'] = product
+
+#-----------------------------------------------------------
+# Target specific settings
+#-----------------------------------------------------------
+env['PRODUCT'] = product
+env['PLF']     = plf
+
+if env['STATIC'] == 'on':
+    env['CPPDEFINES'] += ['CFG_STATIC']
+
+if BT_EMB_PRESENT or BLE_EMB_PRESENT:
+    env['CPPDEFINES'] += ['CFG_EMB']
+if BLE_HOST_PRESENT:
+    env['CPPDEFINES'] += ['CFG_HOST']
+
+if BT_EMB_PRESENT:
+    env['CPPDEFINES'] += ['CFG_BT']
+if BLE_EMB_PRESENT or BLE_HOST_PRESENT:
+    env['CPPDEFINES'] += ['CFG_BLE']
+
+
+# Application Host Interface
+if BLE_HOST_PRESENT and env['AHITL'] == 'on':
+    env['CPPDEFINES'] += ['CFG_AHITL']
+
+if (plf != 'tlm'):
+    # NVDS
+    if env['NVDS'] == 'on':
+        env['CPPDEFINES'] += ['CFG_NVDS']
+
+    # SW Profiling
+    if env['PROFILING'] == 'on':
+        env['CPPDEFINES'] += ['CFG_PROFILING']
+        
+    # SW Memory Protection
+    if env['MEM_PROTECTION'] == 'on':
+        env['CPPDEFINES'] += ['CFG_MEM_PROTECTION']
+    
+    # debug mode
+    if env['DBG'] == 'on':
+        env['CPPDEFINES'] += ['CFG_DBG']
+
+        if (buildtool in ['rvds']) or (plf in ['rihilable']):
+            env['TRC'] = 'off'
+
+    # Tracer
+    if env['TRC'] != 'off':
+        env['TRC_REGS'] = []
+        env['CPPDEFINES'] += ['CFG_TRC_EN']
+        if env['TRC'] == 'all':
+            env['CPPDEFINES'] += ['CFG_TRC_ALL']
+        else:
+            for key in env['TRC'].split(','):
+                env['CPPDEFINES'] += ['CFG_TRC_' + key]
+    else:
+        env['TRC_DICT'] = 'off'
+
+if BT_EMB_PRESENT or BLE_EMB_PRESENT:
+    # Read/Write memory commands are supported
+    env['CPPDEFINES'] += ['CFG_DBG_MEM']
+    # Flash debug commands are supported
+    env['CPPDEFINES'] += ['CFG_DBG_FLASH']
+    # NVDS feature is supported
+    env['CPPDEFINES'] += ['CFG_DBG_NVDS']
+    # CPU stack profiling is supported
+    env['CPPDEFINES'] += ['CFG_DBG_STACK_PROF']
+
+# RF
+if BT_EMB_PRESENT or BLE_EMB_PRESENT:
+    if env['RF'] == 'ripple':
+        env['CPPDEFINES'] += ['CFG_RF_RIPPLE']
+    elif env['RF'] == 'atlas':
+        env['CPPDEFINES'] += ['CFG_RF_ATLAS']
+    elif env['RF'] == 'icytrx_v2':
+        env['CPPDEFINES'] += ['CFG_RF_ATLAS']
+    elif env['RF'] == 'thetis':
+        env['CPPDEFINES'] += ['CFG_RF_THETIS']
+    elif env['RF'] == 'btipt':
+        env['CPPDEFINES'] += ['CFG_RF_BTIPT']
+    elif env['RF'] == 'calypso':
+        env['CPPDEFINES'] += ['CFG_RF_CALYPSO']
+    elif env['RF'] == 'extrc':
+        env['CPPDEFINES'] += ['CFG_RF_EXTRC']
+
+if BT_EMB_PRESENT:
+    # Maximum number of ACL connections
+    env['CPPDEFINES'] += ['CFG_CON_ACL=' + env['ACL']]
+    # Maximum number of SCO connections
+    env['CPPDEFINES'] += ['CFG_CON_SCO=' + env['SCO']]
+
+    # Voice Over HCI
+    if env['SCO'] > 0:
+        if env['VOHCI'] == 'on':
+            env['CPPDEFINES'] += ['CFG_VOHCI']
+
+    # Connectionless Slave Broadcast
+    if env['CSB'] == 'on':
+        env['CPPDEFINES'] += ['CFG_CSB']
+
+    # Piconet Clock Adjust
+    if env['PCA'] == 'on':
+        env['CPPDEFINES'] += ['CFG_PCA']
+
+    # Read Piconet Clock 
+    if env['RD_PICONET_CLK'] == 'on':
+        env['CPPDEFINES'] += ['CFG_BT_READ_PICONET_CLOCK']
+
+if BLE_EMB_PRESENT or BLE_HOST_PRESENT:
+    # BLE role
+    if env['ROLE'] == 'broadcaster':
+        env['CPPDEFINES'] += ['CFG_BROADCASTER']
+    elif env['ROLE'] == 'observer':
+        env['CPPDEFINES'] += ['CFG_OBSERVER']
+    elif env['ROLE'] == 'peripheral':
+        env['CPPDEFINES'] += ['CFG_PERIPHERAL']
+    elif env['ROLE'] == 'central':
+        env['CPPDEFINES'] += ['CFG_CENTRAL']
+    elif env['ROLE'] == 'noncon':
+        env['CPPDEFINES'] += ['CFG_BROADCASTER']
+        env['CPPDEFINES'] += ['CFG_OBSERVER']
+    else:
+        env['CPPDEFINES'] += ['CFG_ALLROLES']
+
+    # Maximum number of activities
+    env['CPPDEFINES'] += ['CFG_ACT=' + env['ACT']]
+
+    # Maximum number of Devices in RAL
+    env['CPPDEFINES'] += ['CFG_RAL=' + env['RAL']]
+
+    # AUX Frame Space extension
+    if env['AFS_EXT'] == 'on':
+        env['CPPDEFINES'] += ['CFG_AFS_EXT']
+
+    # LE Power Control
+    if env['LE_PWR_CTRL'] == 'on':
+        env['CPPDEFINES'] += ['CFG_LE_PWR_CTRL']
+
+    if BLE_HOST_PRESENT:
+        # Maximum number of connections
+        env['CPPDEFINES'] += ['CFG_CON=' + env['CON']]
+
+if BLE_EMB_PRESENT:
+    if env['CON_CTE_REQ'] == 'on':
+        env['CPPDEFINES'] += ['CFG_CON_CTE_REQ']
+    if env['CON_CTE_RSP'] == 'on':
+        env['CPPDEFINES'] += ['CFG_CON_CTE_RSP']
+    if env['CONLESS_CTE_TX'] == 'on':
+        env['CPPDEFINES'] += ['CFG_CONLESS_CTE_TX']
+    if env['CONLESS_CTE_RX'] == 'on':
+        env['CPPDEFINES'] += ['CFG_CONLESS_CTE_RX']
+    if env['AOD'] == 'on':
+        env['CPPDEFINES'] += ['CFG_AOD']
+    if env['AOA'] == 'on':
+        env['CPPDEFINES'] += ['CFG_AOA']
+
+iso_src_list = []
+iso_plf_src_list = []
+iso_inc_list = []
+
+# Connected Isochronous Stream
+if (env['CIS'] == 'on') and (plf != 'tlm'):
+    env['CPPDEFINES'] += ['CFG_CIS']
+
+# Broadcast Isochronous Stream
+if (env['BIS'] == 'on') and (plf != 'tlm'):
+    env['CPPDEFINES'] += ['CFG_BIS']
+
+if BLE_EMB_PRESENT:
+    # Maximum number of ISO connections
+    env['CPPDEFINES'] += ['CFG_ISO_CON=' + env['ISO_CON']]
+
+    if env['ISO_MODE_0'] == 'on':
+        env['CPPDEFINES'] += ['CFG_ISO_MODE_0']
+        if env['ISO_MODE_0_RSA'] == 'on':
+            env['CPPDEFINES'] += ['CFG_ISO_MODE_0_RSA']
+        if env['ISO_MODE_0_DEVICE'] == 'on':
+            env['CPPDEFINES'] += ['CFG_ISO_MODE_0_DEVICE']
+
+        if BLE_HOST_PRESENT:
+            env['DISS']     = 'on'
+
+            iso_src_list += scutils.file_list_read(env, join(ble_iso_ip_dir, 'am0', 'sourcelist.txt'), 'am0')
+            iso_inc_list += [join(ble_iso_ip_dir, 'am0', 'api')]
+
+    if (env['ISO_MODE_0'] == 'on') or (int(env['ISO_CON']) > 0):
+        # ISO Data Path manager
+        iso_src_list += scutils.file_list_read(env, join(ble_iso_ip_dir, 'data_path', 'sourcelist.txt'), 'data_path')
+        iso_inc_list += [join(ble_iso_ip_dir, 'data_path')]
+
+        if env['ISOOHCI'] == 'on':
+            env['CPPDEFINES'] += ['CFG_ISOOHCI']
+            iso_src_list += scutils.file_list_read(env, join(ble_iso_ip_dir, 'data_path', 'isoohci', 'sourcelist.txt'), join('data_path', 'isoohci'))
+            iso_inc_list += [join(ble_iso_ip_dir, 'data_path', 'isoohci', 'api')]
+
+        if env['ISOGEN'] == 'on':
+            env['CPPDEFINES'] += ['CFG_ISOGEN']
+            iso_src_list += scutils.file_list_read(env, join(ble_iso_ip_dir, 'data_path', 'isogen', 'sourcelist.txt'), join('data_path', 'isogen'))
+            iso_inc_list += [join(ble_iso_ip_dir, 'data_path', 'isogen', 'api')]
+
+        # Platform ISO Data Path manager
+        iso_plf_src_list += scutils.file_list_read(env, join(plf_src_dir, 'data_path', 'sourcelist.txt'), 'data_path')
+        iso_inc_list += [join(plf_src_dir, 'data_path')]
+        
+        #LE AUDIO over PCM
+        if (env['ISOPCM'] == 'on') and (plf in ['ricow', 'bluegrip']):
+            env['CPPDEFINES'] += ['CFG_PCM']
+            iso_plf_src_list += scutils.file_list_read(env, join(plf_src_dir, 'data_path', 'isopcm', 'sourcelist.txt'), join('data_path', 'isopcm'))
+            iso_inc_list += [join(plf_src_dir, 'data_path', 'isopcm', 'api')]
+        
+
+# Board Display
+if env['DISPLAY'] == 'on':
+    env['CPPDEFINES'] += ['CFG_DISPLAY']
+
+# Board Gpio
+if env['GPIO'] == 'on':
+    env['CPPDEFINES'] += ['CFG_GPIO']
+
+# Modem bypass
+if env['MBP'] == 'on':
+    env['CPPDEFINES'] += ['CFG_MBP']
+
+# Audio Sync
+if env['AUSY'] == 'on':
+    env['CPPDEFINES'] += ['CFG_AUDIO_SYNC']
+
+# Support processor idle mode (WFI)
+if env['SUPPORT_PROCESSOR_IDLE'] == 'on':
+    env['CPPDEFINES'] += ['SUPPORT_PROCESSOR_IDLE']
+
+if env['RP_HWSIM_BYPASS'] == 'on':
+    env['CPPDEFINES'] += ['RP_HWSIM_BYPASS']
+
+if BT_EMB_PRESENT or BLE_EMB_PRESENT:
+    # MWS coex
+    if env['MWSCOEX'] == 'on':
+        env['CPPDEFINES'] += ['CFG_MWS_COEX']
+    # MWS coex test
+    if env['MWSCOEXTST'] == 'on':
+        env['CPPDEFINES'] += ['CFG_MWS_COEX_TEST']
+    # Wlan coex
+    if env['WLCOEX'] == 'on':
+        env['CPPDEFINES'] += ['CFG_WLAN_COEX']
+    # Wlan coex test
+    if env['WLCOEXTST'] == 'on':
+        env['CPPDEFINES'] += ['CFG_WLAN_COEX_TEST']
+
+# internal applications
+if BLE_APP_PRESENT:
+    if env['APP'] == 'ht':
+        env['CPPDEFINES'] += ['CFG_APP_PRF']
+        env['CPPDEFINES'] += ['CFG_APP_SEC']
+        env['CPPDEFINES'] += ['CFG_APP_HT']
+        env['CPPDEFINES'] += ['CFG_APP_DIS']
+        env['DISS']     = 'on'
+        env['HTPT']     = 'on'
+    if env['APP'] == 'hid':
+        env['CPPDEFINES'] += ['CFG_APP_PRF']
+        env['CPPDEFINES'] += ['CFG_APP_SEC']
+        env['CPPDEFINES'] += ['CFG_APP_HID']
+        env['CPPDEFINES'] += ['CFG_APP_DIS']
+        env['CPPDEFINES'] += ['CFG_PS2']
+        env['DISS']     = 'on'
+        env['BASS']     = 'on'
+        env['HOGPD']    = 'on'
+    if env['APP'] == 'audio':
+        env['CPPDEFINES'] += ['CFG_APP_PRF']
+        env['CPPDEFINES'] += ['CFG_APP_SEC']
+        env['CPPDEFINES'] += ['CFG_APP_AM0']
+        env['CPPDEFINES'] += ['CFG_APP_DIS']
+        env['DISS']     = 'on'
+    if env['APP'] == 'mesh':
+        env['CPPDEFINES'] += ['CFG_APP_MESH']
+        env['MESH'] = 'on'
+        env['MESH_GATT_PROV'] = 'on'
+        env['MESH_GATT_PROXY'] = 'on'
+        env['MESH_STORAGE'] = 'nvds'
+        env['MESH_MDL_GENS'] = 'on'
+        env['MESH_MDL_GENC'] = 'on'
+        env['MESH_MDL_LIGHTS'] = 'on'
+        env['MESH_MDL_LIGHTC'] = 'on'
+
+if BLE_GAF_PRESENT:
+    env['CPPDEFINES'] += ['CFG_BLE_GAF']
+    
+    # Support of "useless" message APIs
+    if (env['GAF_MSG_DBG'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_GAF_MSG_DBG']
+  
+    # Support of kernel messages
+    if (env['GAF_API_MSG'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_GAF_API_MSG']
+        
+    # Support of debug functions
+    if (env['GAF_DBG'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_GAF_DBG']
+
+    # Support of vendor specific functions
+    if (env['GAF_VS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_GAF_VS']
+        
+    # Number of IAP interfaces
+    env['CPPDEFINES'] += ['CFG_IAP_INTF_NB=' + env['IAP_INTF_NB']]
+    
+    # Support of BAP Unicast Server role
+    if (env['BAP_UC_SRV'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_UC_SRV']
+    # Support of BAP Unicast Client role
+    if (env['BAP_UC_CLI'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_UC_CLI']
+    # Support of BAP Capabilities Server role
+    if (env['BAP_CAPA_SRV'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_CAPA_SRV']
+    # Support of BAP Capabilities Client role
+    if (env['BAP_CAPA_CLI'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_CAPA_CLI']
+    # Support of BAP Broadcast Source role
+    if (env['BAP_BC_SRC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_BC_SRC']
+    # Support of BAP Broadcast Sink role
+    if (env['BAP_BC_SINK'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_BC_SINK']
+    # Support of BAP Broadcast Scan role
+    if (env['BAP_BC_SCAN'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_BC_SCAN']
+    # Support of BAP Broadcast Assistant role
+    if (env['BAP_BC_ASSIST'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_BC_ASSIST']
+    # Support of BAP Broadcast Delegator role
+    if (env['BAP_BC_DELEG'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_BAP_BC_DELEG']
+        
+    # Support of CAP Server role
+    if (env['CAPS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_CAPS']
+    # Support of CAP Client role
+    if (env['CAPC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_CAPC']
+        
+    # Support of Volume Control Service Server
+    if (env['ARC_VCS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_VCS']
+    # Support of Volume Control Service Client
+    if (env['ARC_VCC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_VCC']
+    # Support of Microphone Control Service Server
+    if (env['ARC_MICS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_MICS']
+    # Support of Microphone Control Service Client
+    if (env['ARC_MICC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_MICC']
+    # Support of Audio Input Control Service Server
+    if (env['ARC_AICS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_AICS']
+    # Support of Audio Input Control Service Client
+    if (env['ARC_AICC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_AICC']
+    # Support of Volume Offset Control Service Server
+    if (env['ARC_VOCS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_VOCS']
+    # Support of Volume Offset Control Service Client
+    if (env['ARC_VOCC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ARC_VOCC']
+
+    # Support of Telephone Bearer Service Server
+    if (env['ACC_TBS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ACC_TBS']
+    # Support of Telephone Bearer Service Client
+    if (env['ACC_TBC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ACC_TBC']
+    # Support of Media Control Service Server
+    if (env['ACC_MCS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ACC_MCS']
+    # Support of Media Control Service Client
+    if (env['ACC_MCC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ACC_MCC']
+    # Support of Object Tranfer Service Server
+    if (env['ACC_OTS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ACC_OTS']
+        env['OTS'] = 'on'
+    # Support of Object Tranfer Service Client
+    if (env['ACC_OTC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ACC_OTC']
+        env['OTC'] = 'on'
+
+    # Support of Routing Active Audio Service Server
+    if (env['ATC_RAAS'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ATC_RAAS']
+    # Support of Routing Active Audio Service Client
+    if (env['ATC_RAAC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ATC_RAAC']
+    # Support of Coordinated Set Identification Service Set Member
+    if (env['ATC_CSISM'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ATC_CSISM']
+        env['CSISM'] = 'on'
+    # Support of Coordinated Set Identification Service Set Coordinator
+    if (env['ATC_CSISC'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_ATC_CSISC']
+        env['CSISC'] = 'on'
+        
+prf_inc_list = []
+prf_src_list = []
+prf_def_list = []
+
+if BLE_EMB_PRESENT or BT_EMB_PRESENT:
+    if (env['SEC_CON'] == '16'):
+        env['CPPDEFINES'] += ['CFG_ECC_16_BITS_ALGO']  # use 16 bits multiplication algorithm
+    if BT_EMB_PRESENT and (env['CRYPTO_UT'] == 'on') and (env['DBG'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_CRYPTO_UT']
+
+if BLE_HOST_PRESENT:
+    # External attribute database management
+    if env['HL_MSG_API'] == 'on':
+        env['CPPDEFINES'] += ['CFG_HL_MSG_API']
+
+    # protocols and profiles
+    if env['GATT_CLI'] == 'on':
+        env['CPPDEFINES'] += ['CFG_GATT_CLI']
+        
+    env['CPPDEFINES'] += ['CFG_MAX_LE_MTU=%s'%env['MAX_LE_MTU']]
+    env['CPPDEFINES'] += ['CFG_ATT_VAL_MAX=%s'%env['ATT_VAL_MAX']]
+    env['CPPDEFINES'] += ['CFG_L2CAP_COC_CHAN_PER_CON_NB=%s'%env['L2CAP_COC_CHAN_PER_CON_NB']]
+    env['CPPDEFINES'] += ['CFG_L2CAP_CHAN_IN_ENV_NB=%s'%env['L2CAP_CHAN_IN_ENV_NB']]
+
+    def profile_import(name, abs_path, flag = None):
+        """Import sourcelist and includelist from profiles"""
+        # global variable used by function
+        global prf_inc_list
+        global prf_src_list
+        global prf_def_list
+        global ble_prf_ip_dir
+
+        name = name.lower()
+        abs_path = abs_path.lower()
+        if(flag == None):
+            flag = name.upper()
+
+        if (env[flag] == 'on'):
+            # include profile utils
+            if (ble_prf_ip_dir not in prf_inc_list):
+                prf_def_list += ['CFG_PRF']
+                prf_def_list += ["CFG_NB_PRF=%s" % (env['NBPRF'])]
+
+            #include profile common api
+            if (join(ble_prf_ip_dir, abs_path) not in prf_inc_list):
+                prf_inc_list += [join(ble_prf_ip_dir, abs_path)]
+
+            # include profile source and API
+            prf_def_list += ['CFG_PRF_%s' % (flag)]
+            prf_inc_list += [join(ble_prf_ip_dir, abs_path, name, 'api')]
+            prf_src_list += scutils.file_list_read(env, join(ble_prf_ip_dir, abs_path, name, 'sourcelist.txt'), join(abs_path, name, 'src'))
+
+    # proximity
+    profile_import('PROXM', 'PROX', 'PXPM')
+    profile_import('PROXR', 'PROX', 'PXPR')
+    # find me
+    profile_import('FINDL', 'FIND', 'FMPL')
+    profile_import('FINDT', 'FIND', 'FMPT')
+    # health thermometer
+    profile_import('HTPC', 'HTP')
+    profile_import('HTPT', 'HTP')
+    # device information service
+    profile_import('DISC', 'DIS')
+    profile_import('DISS', 'DIS')
+    # Blood pressure
+    profile_import('BLPC', 'BLP')
+    profile_import('BLPS', 'BLP')
+    # Heart Rate
+    profile_import('HRPC', 'HRP')
+    profile_import('HRPS', 'HRP')
+    # time
+    profile_import('TIPC', 'TIP')
+    profile_import('TIPS', 'TIP')
+    # Scan parameters
+    profile_import('SCPPC', 'SCPP')
+    profile_import('SCPPS', 'SCPP')
+    # Battery service
+    profile_import('BASC', 'BAS')
+    profile_import('BASS', 'BAS')
+    # HID
+    profile_import('HOGPD', 'HOGP')
+    profile_import('HOGPBH', 'HOGP')
+    profile_import('HOGPRH', 'HOGP')
+    # Glucose
+    profile_import('GLPC', 'GLP')
+    profile_import('GLPS', 'GLP')
+    # running speed and cadence
+    profile_import('RSCPC', 'RSCP')
+    profile_import('RSCPS', 'RSCP')
+    # cycle speed and cadence
+    profile_import('CSCPC', 'CSCP')
+    profile_import('CSCPS', 'CSCP')
+    # cycle power
+    profile_import('CPPC', 'CPP')
+    profile_import('CPPS', 'CPP')
+    # Localization profile
+    profile_import('LANC', 'LAN')
+    profile_import('LANS', 'LAN')
+    # Alert Notification
+    profile_import('ANPC', 'ANP')
+    profile_import('ANPS', 'ANP')
+    # Phone Alert
+    profile_import('PASPC', 'PASP')
+    profile_import('PASPS', 'PASP')
+    # Internet Protocol Support
+    profile_import('IPSS', 'IPSP')
+    profile_import('IPSC', 'IPSP')
+    # Environmental Sensing
+    profile_import('ENVS', 'ENVP')
+    profile_import('ENVC', 'ENVP')
+    # Weight Scale
+    profile_import('WSCS', 'WSCP')
+    profile_import('WSCC', 'WSCP')
+    # Body Composition
+    profile_import('BCSS', 'BCS')
+    profile_import('BCSC', 'BCS')
+    # User Data Service
+    profile_import('UDSS', 'UDS')
+    profile_import('UDSC', 'UDS')
+    # Wireless Power Transfer Profile
+    profile_import('WPTS', 'WPTP')
+    profile_import('WPTC', 'WPTP')
+    # Pulse Oximeter Profile
+    profile_import('PLXS', 'PLXP')
+    profile_import('PLXC', 'PLXP')
+    # Continuous Glucose Monitoring
+    profile_import('CGMS', 'CGMP')
+    profile_import('CGMC', 'CGMP')
+    # Coordinated Set Identification Service
+    profile_import('CSISM', 'CSIP')
+    profile_import('CSISC', 'CSIP')
+    # Object Transfer Profile
+    profile_import('OTS', 'OTP')
+    profile_import('OTC', 'OTP')
+    
+    # Throughput tester profile for debug
+    profile_import('THPP', 'DBG')
+     
+# Mesh preferences
+mesh_inc_list = []
+mesh_src_list = []
+mesh_def_list = []
+
+if (BLE_HOST_PRESENT) and (env['MESH'] == 'on'):
+    if (len(prf_def_list) == 0):
+        prf_def_list += ['CFG_PRF']
+        prf_def_list += ["CFG_NB_PRF=%s" % (env['NBPRF'])]
+
+    ble_mesh_ip_dir     = scutils.ext_path('#/../ip/ble/mesh')
+    exec scutils.load_script(os.path.join(ble_mesh_ip_dir, 'config', 'SCompile'))
+
+if BLE_GAF_PRESENT:
+    gaf_inc_list = []
+    gaf_src_list = []
+    gaf_def_list = []
+    ble_ip_gaf_dir = scutils.ext_path('#/../ip/ble/gaf')
+    exec scutils.load_script(os.path.join(ble_ip_gaf_dir, 'config', 'SCompile'))
+
+# RiCoW/BlueGRiP optional drivers activation
+if plf in ['ricow', 'bluegrip'] :
+    # RTC
+    if env['RTC'] == 'on':
+        env['CPPDEFINES'] += ['CFG_RTC']
+        env['CPPDEFINES'] += ['CFG_APP_TIME']
+        env['CPPDEFINES'] += ['CFG_PRF_TIPC']
+    #PS2
+    if env['PS2'] == 'on':
+        env['CPPDEFINES'] += ['CFG_PS2']
+
+
+elif plf in ['refip'] :
+    env['CPPDEFINES'] += ['RP_HWSIM_BYPASS']
+    if env['RTC'] == 'on':
+        env['CPPDEFINES'] += ['CFG_APP_TIME']
+        env['CPPDEFINES'] += ['CFG_PRF_TIPC']
+    if env['SIM_ACCEL'] == 'on':
+        env['CPPDEFINES'] += ['CFG_ECC_SIM_ACCEL']
+
+
+#-----------------------------------------------------------
+# List of included modules
+#-----------------------------------------------------------
+modules_list = []
+rom_ext = ''
+if not (plf in ['tlm']):
+    if product in ['btdm', 'bt-std', 'ble-splitemb', 'ble-fullhost', 'ble-splithost', 'ble-full', 'btdm-full-le']:
+        modules_list += ['rwip', 'ke', 'dbg', 'common', 'aes']
+
+    if (product in ['btdm', 'bt-std', 'ble-splitemb', 'ble-splithost']) or (env['HCITL'] == 'on'):
+        env['CPPDEFINES'] += ['CFG_HCITL']
+
+    if env['NVDS'] == 'on':
+        modules_list += ['nvds']
+        
+    if env['AUSY'] == 'on':
+        modules_list += ['audio_sync']
+
+    if BT_EMB_PRESENT or BLE_EMB_PRESENT:
+        modules_list += ['rf']
+        modules_list += ['ecc_p256']
+
+    # Application Host Interface
+    if BLE_HOST_PRESENT and env['AHITL'] == 'on':
+        env['CPPDEFINES'] += ['CFG_AHITL']
+
+    if BT_EMB_PRESENT or BLE_EMB_PRESENT or (env['HCITL'] == 'on') or (BLE_HOST_PRESENT and env['AHITL'] == 'on') or (BLE_HOST_PRESENT and (not BLE_EMB_PRESENT)):
+        modules_list += ['h4tl']
+
+    if plf in ['ricow', 'bluegrip'] and env['DISPLAY'] == 'on' and product != 'rom':
+        modules_list += ['display']
+
+    if product in ['rom']:
+
+        env['CPPDEFINES'] += ['CFG_ROM']
+        rom_ext = '_rom'
+        
+# Add profiles defines
+env['CPPDEFINES'] += prf_def_list
+env['CPPDEFINES'] += mesh_def_list
+
+if BLE_GAF_PRESENT:
+    # Add GAF Layer defines
+    env['CPPDEFINES'] += gaf_def_list
+
+#-----------------------------------------------------------
+# Input files
+#-----------------------------------------------------------
+
+
+# Import all required modules
+includelist, modules_sourcelist = scutils.modules_import(env, modules_list, modules_dir)
+
+if HCI_PRESENT:
+    # Import hci
+    hci_includelist, hci_sourcelist = scutils.modules_import(env, ['hci'], ip_dir)
+    includelist += hci_includelist
+
+if AHI_PRESENT:
+    # Import hci
+    ahi_includelist, ahi_sourcelist = scutils.modules_import(env, ['ahi'], ip_dir)
+    includelist += ahi_includelist
+
+if SCH_PRESENT:
+    # Import EA and EM
+    sch_includelist, sch_sourcelist = scutils.modules_import(env, ['sch'], ip_dir)
+    includelist += sch_includelist
+    em_includelist, em_sourcelist = scutils.modules_import(env, ['em'], ip_dir)
+    includelist += em_includelist
+
+if BLE_EMB_PRESENT:
+    ble_ll_includelist, ble_ll_sourcelist = scutils.modules_import(env, ['ll'], ble_ip_dir)
+    includelist += ble_ll_includelist
+    # add also src folder to include list as it contains headers for BT sub-modules intercommunication
+    includelist += [join(ble_ll_ip_dir, 'src')]
+
+if BT_EMB_PRESENT:
+    bt_includelist, bt_sourcelist = scutils.modules_import(env, ['bt'], ip_dir)
+    includelist += bt_includelist
+    # add also src folder to include list as it contains headers for BT sub-modules intercommunication
+    includelist += [join(ip_dir, 'bt', 'src')]
+
+if BLE_APP_PRESENT:
+    app_includelist, app_sourcelist = scutils.modules_import(env, ['app'], base_dir)
+    includelist += app_includelist
+
+    if env['ISO_MODE_0'] == 'on':
+        app_audio_includelist, app_audio_sourcelist = scutils.modules_import(env, ['audio'], app_dir)
+        includelist += app_audio_includelist
+#
+# c include files
+#
+
+includelist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'includelist' + rom_ext + '.txt'), plf_src_dir)
+
+if BLE_HOST_PRESENT:
+    includelist += scutils.file_list_read(env, os.path.join(ble_hl_ip_config_dir, 'includelist.txt'), ble_hl_ip_src_dir)
+    includelist += [join(ble_hl_ip_dir, 'inc')]
+    includelist += [join(ble_hl_ip_dir, 'api')]
+
+if BLE_GAF_PRESENT:
+    # Add GAF include list
+    includelist += gaf_inc_list
+
+# Add profile include list
+includelist       += prf_inc_list
+# Add ISO include list
+includelist       += iso_inc_list
+# Add mesh include list
+includelist       += mesh_inc_list
+
+env.Replace(CPPPATH = includelist)
+#
+# registers generation
+#
+reglist = []
+
+if plf in ['ricow', 'refip', 'bluegrip', 'tlm']:
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist.txt'), plf_dir)
+
+if plf in ['tlm']:
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_common.txt'), plf_dir)
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_bt.txt'), plf_dir)
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_ble.txt'), plf_dir)
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_btdm.txt'), plf_dir)
+
+
+if BT_EMB_PRESENT and not BLE_EMB_PRESENT:
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_bt.txt'), plf_dir)
+elif BT_EMB_PRESENT and BLE_EMB_PRESENT:
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_btdm.txt'), plf_dir)
+elif BLE_EMB_PRESENT:
+    reglist += scutils.file_list_read(env, os.path.join(plf_config_dir, 'reglist_ble.txt'), plf_dir)
+
+scutils.build_regs(env, reglist, plf in ['tlm'], reg_build_dir)
+
+#
+# c source files
+#
+plfsourcelist = scutils.file_list_read(env, os.path.join(plf_config_dir, 'sourcelist' + rom_ext + '.txt'), '')
+
+if BLE_HOST_PRESENT:
+    blehlsourcelist = scutils.file_list_read(env, os.path.join(ble_hl_ip_config_dir, 'sourcelist.txt'))
+#
+# Prepare object files build
+#
+if env['TRC_DICT'] == 'on':
+    env.AppendUnique(CCFLAGS = '-save-temps=obj ')
+    # keep comments
+    env.AppendUnique(CCFLAGS = '-C')
+
+nodes  = scutils.build_object(env, modules_sourcelist, modules_dir, obj_dir)
+nodes += scutils.build_object(env, plfsourcelist, plf_src_dir, obj_dir)
+nodes += mesh_src_list
+
+if BLE_GAF_PRESENT:
+    nodes += gaf_src_list
+
+env['SRC_DIR'] = [modules_dir, plf_src_dir]
+
+if BT_EMB_PRESENT:
+    nodes += scutils.build_object(env, bt_sourcelist, ip_dir, obj_dir)
+    env['SRC_DIR'].append(os.path.join(ip_dir, 'bt'))
+if BLE_EMB_PRESENT:
+    nodes += scutils.build_object(env, ble_ll_sourcelist, ble_ip_dir, obj_dir)
+    env['SRC_DIR'].append(os.path.join(ble_ip_dir, 'll'))
+if BLE_HOST_PRESENT:
+    nodes += scutils.build_object(env, blehlsourcelist, ble_hl_ip_src_dir, obj_dir)
+    env['SRC_DIR'].append(ble_hl_ip_dir)
+if HCI_PRESENT:
+    nodes += scutils.build_object(env, hci_sourcelist, ip_dir, obj_dir)
+    env['SRC_DIR'].append(os.path.join(ip_dir, 'hci'))
+if AHI_PRESENT:
+    nodes += scutils.build_object(env, ahi_sourcelist, ip_dir, obj_dir)
+    env['SRC_DIR'].append(os.path.join(ip_dir, 'ahi'))
+if SCH_PRESENT:
+    nodes += scutils.build_object(env, sch_sourcelist, ip_dir, obj_dir)
+    nodes += scutils.build_object(env, em_sourcelist, ip_dir, obj_dir)
+    env['SRC_DIR'].append(os.path.join(ip_dir, 'sch'))
+    env['SRC_DIR'].append(os.path.join(ip_dir, 'em'))
+if BLE_APP_PRESENT:
+    nodes += scutils.build_object(env, app_sourcelist, base_dir, obj_dir)
+    env['SRC_DIR'].append(app_dir)
+
+    if env['ISO_MODE_0'] == 'on':
+        nodes += scutils.build_object(env, app_audio_sourcelist, app_dir, obj_dir)
+        env['SRC_DIR'].append(app_audio_dir)
+
+nodes += scutils.build_object(env, prf_src_list,   ble_prf_ip_dir,   obj_dir, "profiles")
+nodes += scutils.build_object(env, iso_src_list, ble_iso_ip_dir, obj_dir, "iso")
+nodes += scutils.build_object(env, iso_plf_src_list, plf_src_dir, obj_dir, "plf_iso")
+
+if BLE_HOST_PRESENT:
+    env['SRC_DIR'].append(ble_prf_ip_dir)
+    if env['ISO_MODE_0'] == 'on' and BLE_EMB_PRESENT:
+        env['SRC_DIR'].append(ble_iso_ip_dir)
+
+#-----------------------------------------------------------
+# Output prog
+#-----------------------------------------------------------
+
+# Generate and add the file containing the version/build date strings
+#scutils.build_version_add(nodes, env)
+
+# link the object files into an output file
+target = env.Program(os.path.join(build_dir, env['PROGNAME']), nodes)
+
+#-----------------------------------------------------------
+# Trace dictionary
+#-----------------------------------------------------------
+if env['TRC_DICT'] == 'on' and plf in ['ricow', 'refip', 'bluegrip'] and product not in ['rom']:
+    import strc_dict_builder
+    env.Decider('timestamp-newer')
+    env['BUILD_DIR'] = build_dir
+    action = Action(strc_dict_builder.trace_builder_action, strfunction="")
+    env.AddPostAction(target, action)
+
+if plf in ['refip'] and sys.version_info >= (2, 7) and not GetOption('clean'):
+    if env['ANALYSIS'] == 'all' or env['ANALYSIS'] == 'cppcheck':
+        scutils.static_analysis('cppcheck', build_dir, includelist, env)
+    if env['ANALYSIS'] == 'all' or env['ANALYSIS'] == 'flawfinder':
+        scutils.static_analysis('flawfinder', build_dir, includelist, env)
+
+#-----------------------------------------------------------
+# Additional targets
+#-----------------------------------------------------------
+# execute SAdditions Script
+exec scutils.load_script(os.path.join(plf_config_dir, 'SAdditions'))
+
+#-----------------------------------------------------------
+# Install and alias
+#-----------------------------------------------------------
+if env['INST']:
+    env.Install(env['INST'], target, PRINT_CMD_LINE_FUNC=scutils.outstr_inst)
+    Alias(ext_dir, env['INST'])
+else:
+    Alias(ext_dir, build_dir)

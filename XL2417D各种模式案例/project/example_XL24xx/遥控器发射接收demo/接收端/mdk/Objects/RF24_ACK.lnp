@@ -1,0 +1,27 @@
+--cpu Cortex-M0
+".\objects\system_it_xinc.o"
+".\objects\system_xinc.o"
+".\objects\startup_xinc.o"
+".\objects\main.o"
+".\objects\userapp.o"
+".\objects\pairing.o"
+".\objects\xl24xx_rf_2_4g.o"
+".\objects\ringbuffer.o"
+".\objects\xl_drv_clock.o"
+".\objects\xl_drv_gpio.o"
+".\objects\xl_drv_pwr.o"
+".\objects\xl_drv_systick.o"
+".\objects\xl_drv_timer.o"
+".\objects\xl_drv_uart.o"
+".\objects\xl_drv_wdt.o"
+".\objects\xl_drv_fmc_spi_dma.o"
+".\objects\xl_drv_aotimer.o"
+".\objects\xl_drv_calib.o"
+".\objects\xl_drv_rtc.o"
+".\objects\xl_drv_fmc_spi.o"
+".\objects\pwr.o"
+".\objects\user_tim0.o"
+--strict --scatter ".\Linker\cpu_soc_xip.scat"
+..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\xl24xx\rom_symdefs.txt --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\RF24_ACK.map" -o .\Objects\RF24_ACK.axf

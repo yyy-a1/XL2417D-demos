@@ -1,0 +1,15 @@
+--create .\Objects\RF24_ACK.lib
+.\objects\startup_xinc.o
+.\objects\system_xinc.o
+.\objects\system_it_xinc.o
+.\objects\main.o
+.\objects\XL24xx_rf_2_4g.o
+.\objects\ringbuffer.o
+.\objects\xl_drv_clock.o
+.\objects\xl_drv_gpio.o
+.\objects\xl_drv_pwr.o
+.\objects\xl_drv_systick.o
+.\objects\xl_drv_timer.o
+.\objects\xl_drv_uart.o
+.\objects\xl_drv_wdt.o
+.\objects\xl_drv_fmc_spi.o

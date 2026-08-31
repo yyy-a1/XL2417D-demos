@@ -1,0 +1,1178 @@
+
+========================================================================
+
+** ELF Header Information
+
+    File Name: .\Objects\c_bootrom.axf
+
+    Machine class: ELFCLASS32 (32-bit)
+    Data encoding: ELFDATA2LSB (Little endian)
+    Header version: EV_CURRENT (Current version)
+    Operating System ABI: none
+    ABI Version: 0
+    File Type: ET_EXEC (Executable) (2)
+    Machine: EM_ARM (ARM)
+
+    Image Entry point: 0x00000089
+    Flags: EF_ARM_HASENTRY + EF_ARM_ABI_FLOAT_SOFT (0x05000202)
+
+    ARM ELF revision: 5 (ABI version 2)
+
+    Conforms to Soft float procedure-call standard
+
+    Built with
+    Component: ARM Compiler 5.06 update 4 (build 422) Tool: armasm [4d35cf]
+    Component: ARM Compiler 5.06 update 4 (build 422) Tool: armlink [4d35d2]
+
+    Header size: 52 bytes (0x34)
+    Program header entry size: 32 bytes (0x20)
+    Section header entry size: 40 bytes (0x28)
+
+    Program header entries: 1
+    Section header entries: 16
+
+    Program header offset: 42804 (0x0000a734)
+    Section header offset: 42836 (0x0000a754)
+
+    Section header string table index: 15
+
+========================================================================
+
+** Program header #0 (PT_LOAD) [PF_X + PF_W + PF_R + PF_ARM_ENTRY]
+    Size : 4192 bytes (1972 bytes in file)
+    Virtual address: 0x00000000 (Alignment 8)
+
+
+========================================================================
+
+** Section #1 'EXE' (SHT_PROGBITS) [SHF_ALLOC + SHF_EXECINSTR]
+    Size   : 1952 bytes (alignment 4)
+    Address: 0x00000000
+
+    $d.realdata
+    RESET
+    __Vectors
+        0x00000000:    100178c0    .x..    DCD    268531904
+        0x00000004:    00000141    A...    DCD    321
+        0x00000008:    00000145    E...    DCD    325
+        0x0000000c:    00000147    G...    DCD    327
+        0x00000010:    00000149    I...    DCD    329
+        0x00000014:    0000014b    K...    DCD    331
+        0x00000018:    0000014d    M...    DCD    333
+        0x0000001c:    00000000    ....    DCD    0
+        0x00000020:    00000000    ....    DCD    0
+        0x00000024:    00000000    ....    DCD    0
+        0x00000028:    00000000    ....    DCD    0
+        0x0000002c:    0000014f    O...    DCD    335
+        0x00000030:    00000151    Q...    DCD    337
+        0x00000034:    00000000    ....    DCD    0
+        0x00000038:    00000153    S...    DCD    339
+        0x0000003c:    00000153    S...    DCD    339
+        0x00000040:    00000153    S...    DCD    339
+        0x00000044:    00000153    S...    DCD    339
+        0x00000048:    00000153    S...    DCD    339
+        0x0000004c:    00000153    S...    DCD    339
+        0x00000050:    00000153    S...    DCD    339
+        0x00000054:    00000153    S...    DCD    339
+        0x00000058:    00000153    S...    DCD    339
+        0x0000005c:    00000153    S...    DCD    339
+        0x00000060:    00000153    S...    DCD    339
+        0x00000064:    00000153    S...    DCD    339
+        0x00000068:    00000153    S...    DCD    339
+        0x0000006c:    00000329    )...    DCD    809
+        0x00000070:    00000153    S...    DCD    339
+        0x00000074:    00000153    S...    DCD    339
+        0x00000078:    00000153    S...    DCD    339
+        0x0000007c:    00000153    S...    DCD    339
+        0x00000080:    00000153    S...    DCD    339
+        0x00000084:    00000153    S...    DCD    339
+    $t
+    !!!main
+    __Vectors_End
+    __main
+        0x00000088:    f000f802    ....    BL       __scatterload ; 0x90
+        0x0000008c:    f000f83e    ..>.    BL       __rt_entry ; 0x10c
+    !!!scatter
+    __scatterload
+    __scatterload_rt2
+    __scatterload_rt2_thumb_only
+        0x00000090:    a00c        ..      ADR      r0,{pc}+0x34 ; 0xc4
+        0x00000092:    c830        0.      LDM      r0!,{r4,r5}
+        0x00000094:    3808        .8      SUBS     r0,r0,#8
+        0x00000096:    1824        $.      ADDS     r4,r4,r0
+        0x00000098:    182d        -.      ADDS     r5,r5,r0
+        0x0000009a:    46a2        .F      MOV      r10,r4
+        0x0000009c:    1e67        g.      SUBS     r7,r4,#1
+        0x0000009e:    46ab        .F      MOV      r11,r5
+    __scatterload_null
+        0x000000a0:    4654        TF      MOV      r4,r10
+        0x000000a2:    465d        ]F      MOV      r5,r11
+        0x000000a4:    42ac        .B      CMP      r4,r5
+        0x000000a6:    d101        ..      BNE      0xac ; __scatterload_null + 12
+        0x000000a8:    f000f830    ..0.    BL       __rt_entry ; 0x10c
+        0x000000ac:    467e        ~F      MOV      r6,pc
+        0x000000ae:    3e0f        .>      SUBS     r6,r6,#0xf
+        0x000000b0:    cc0f        ..      LDM      r4!,{r0-r3}
+        0x000000b2:    46b6        .F      MOV      lr,r6
+        0x000000b4:    2601        .&      MOVS     r6,#1
+        0x000000b6:    4233        3B      TST      r3,r6
+        0x000000b8:    d000        ..      BEQ      0xbc ; __scatterload_null + 28
+        0x000000ba:    1afb        ..      SUBS     r3,r7,r3
+        0x000000bc:    46a2        .F      MOV      r10,r4
+        0x000000be:    46ab        .F      MOV      r11,r5
+        0x000000c0:    4333        3C      ORRS     r3,r3,r6
+        0x000000c2:    4718        .G      BX       r3
+    $d
+        0x000000c4:    000006bc    ....    DCD    1724
+        0x000000c8:    000006dc    ....    DCD    1756
+    $t
+    !!handler_copy
+    __scatterload_copy
+        0x000000cc:    3a10        .:      SUBS     r2,r2,#0x10
+        0x000000ce:    d302        ..      BCC      0xd6 ; __scatterload_copy + 10
+        0x000000d0:    c878        x.      LDM      r0!,{r3-r6}
+        0x000000d2:    c178        x.      STM      r1!,{r3-r6}
+        0x000000d4:    d8fa        ..      BHI      __scatterload_copy ; 0xcc
+        0x000000d6:    0752        R.      LSLS     r2,r2,#29
+        0x000000d8:    d301        ..      BCC      0xde ; __scatterload_copy + 18
+        0x000000da:    c830        0.      LDM      r0!,{r4,r5}
+        0x000000dc:    c130        0.      STM      r1!,{r4,r5}
+        0x000000de:    d501        ..      BPL      0xe4 ; __scatterload_copy + 24
+        0x000000e0:    6804        .h      LDR      r4,[r0,#0]
+        0x000000e2:    600c        .`      STR      r4,[r1,#0]
+        0x000000e4:    4770        pG      BX       lr
+        0x000000e6:    0000        ..      MOVS     r0,r0
+    !!handler_zi
+    __scatterload_zeroinit
+        0x000000e8:    2300        .#      MOVS     r3,#0
+        0x000000ea:    2400        .$      MOVS     r4,#0
+        0x000000ec:    2500        .%      MOVS     r5,#0
+        0x000000ee:    2600        .&      MOVS     r6,#0
+        0x000000f0:    3a10        .:      SUBS     r2,r2,#0x10
+        0x000000f2:    d301        ..      BCC      0xf8 ; __scatterload_zeroinit + 16
+        0x000000f4:    c178        x.      STM      r1!,{r3-r6}
+        0x000000f6:    d8fb        ..      BHI      0xf0 ; __scatterload_zeroinit + 8
+        0x000000f8:    0752        R.      LSLS     r2,r2,#29
+        0x000000fa:    d300        ..      BCC      0xfe ; __scatterload_zeroinit + 22
+        0x000000fc:    c130        0.      STM      r1!,{r4,r5}
+        0x000000fe:    d500        ..      BPL      0x102 ; __scatterload_zeroinit + 26
+        0x00000100:    600b        .`      STR      r3,[r1,#0]
+        0x00000102:    4770        pG      BX       lr
+    .ARM.Collect$$libinit$$00000000
+    __rt_lib_init
+        0x00000104:    b51f        ..      PUSH     {r0-r4,lr}
+    .ARM.Collect$$libinit$$00000002
+    .ARM.Collect$$libinit$$00000004
+    .ARM.Collect$$libinit$$0000000A
+    .ARM.Collect$$libinit$$0000000C
+    .ARM.Collect$$libinit$$0000000E
+    .ARM.Collect$$libinit$$00000011
+    .ARM.Collect$$libinit$$00000013
+    .ARM.Collect$$libinit$$00000015
+    .ARM.Collect$$libinit$$00000017
+    .ARM.Collect$$libinit$$00000019
+    .ARM.Collect$$libinit$$0000001B
+    .ARM.Collect$$libinit$$0000001D
+    .ARM.Collect$$libinit$$0000001F
+    .ARM.Collect$$libinit$$00000021
+    .ARM.Collect$$libinit$$00000023
+    .ARM.Collect$$libinit$$00000025
+    .ARM.Collect$$libinit$$0000002C
+    .ARM.Collect$$libinit$$0000002E
+    .ARM.Collect$$libinit$$00000030
+    .ARM.Collect$$libinit$$00000032
+    .ARM.Collect$$libinit$$00000033
+    __rt_lib_init_alloca_1
+    __rt_lib_init_argv_1
+    __rt_lib_init_atexit_1
+    __rt_lib_init_clock_1
+    __rt_lib_init_cpp_1
+    __rt_lib_init_exceptions_1
+    __rt_lib_init_fp_1
+    __rt_lib_init_fp_trap_1
+    __rt_lib_init_getenv_1
+    __rt_lib_init_heap_1
+    __rt_lib_init_lc_collate_1
+    __rt_lib_init_lc_ctype_1
+    __rt_lib_init_lc_monetary_1
+    __rt_lib_init_lc_numeric_1
+    __rt_lib_init_lc_time_1
+    __rt_lib_init_preinit_1
+    __rt_lib_init_rand_1
+    __rt_lib_init_return
+    __rt_lib_init_signal_1
+    __rt_lib_init_stdio_1
+    __rt_lib_init_user_alloc_1
+        0x00000106:    bd1f        ..      POP      {r0-r4,pc}
+    .ARM.Collect$$libshutdown$$00000000
+    __rt_lib_shutdown
+        0x00000108:    b510        ..      PUSH     {r4,lr}
+    .ARM.Collect$$libshutdown$$00000002
+    .ARM.Collect$$libshutdown$$00000004
+    .ARM.Collect$$libshutdown$$00000007
+    .ARM.Collect$$libshutdown$$0000000A
+    .ARM.Collect$$libshutdown$$0000000C
+    .ARM.Collect$$libshutdown$$0000000F
+    .ARM.Collect$$libshutdown$$00000010
+    __rt_lib_shutdown_cpp_1
+    __rt_lib_shutdown_fp_trap_1
+    __rt_lib_shutdown_heap_1
+    __rt_lib_shutdown_return
+    __rt_lib_shutdown_signal_1
+    __rt_lib_shutdown_stdio_1
+    __rt_lib_shutdown_user_alloc_1
+        0x0000010a:    bd10        ..      POP      {r4,pc}
+    .ARM.Collect$$rtentry$$00000000
+    .ARM.Collect$$rtentry$$00000002
+    .ARM.Collect$$rtentry$$00000004
+    __rt_entry
+    __rt_entry_presh_1
+    __rt_entry_sh
+        0x0000010c:    f000f833    ..3.    BL       __user_setup_stackheap ; 0x176
+        0x00000110:    4611        .F      MOV      r1,r2
+    .ARM.Collect$$rtentry$$00000009
+    .ARM.Collect$$rtentry$$0000000A
+    __rt_entry_li
+    __rt_entry_postsh_1
+        0x00000112:    f7fffff7    ....    BL       __rt_lib_init ; 0x104
+    .ARM.Collect$$rtentry$$0000000C
+    .ARM.Collect$$rtentry$$0000000D
+    __rt_entry_main
+    __rt_entry_postli_1
+        0x00000116:    f000f9c3    ....    BL       main ; 0x4a0
+        0x0000011a:    f000f84b    ..K.    BL       exit ; 0x1b4
+    .ARM.Collect$$rtexit$$00000000
+    __rt_exit
+        0x0000011e:    b403        ..      PUSH     {r0,r1}
+    .ARM.Collect$$rtexit$$00000002
+    .ARM.Collect$$rtexit$$00000003
+    __rt_exit_ls
+    __rt_exit_prels_1
+        0x00000120:    f7fffff2    ....    BL       __rt_lib_shutdown ; 0x108
+    .ARM.Collect$$rtexit$$00000004
+    __rt_exit_exit
+        0x00000124:    bc03        ..      POP      {r0,r1}
+        0x00000126:    f000f851    ..Q.    BL       _sys_exit ; 0x1cc
+        0x0000012a:    0000        ..      MOVS     r0,r0
+    .emb_text
+    __asm___14_bootrom_main_c_37ab1d6c____REV16
+        0x0000012c:    ba40        @.      REV16    r0,r0
+        0x0000012e:    4770        pG      BX       lr
+    __asm___14_bootrom_main_c_37ab1d6c____REVSH
+        0x00000130:    bac0        ..      REVSH    r0,r0
+        0x00000132:    4770        pG      BX       lr
+    jmp_FW_code
+        0x00000134:    6801        .h      LDR      r1,[r0,#0]
+        0x00000136:    f3818808    ....    MSR      MSP,r1
+        0x0000013a:    6841        Ah      LDR      r1,[r0,#4]
+        0x0000013c:    4708        .G      BX       r1
+        0x0000013e:    0000        ..      MOVS     r0,r0
+    .text
+    Reset_Handler
+        0x00000140:    4807        .H      LDR      r0,[pc,#28] ; [0x160] = 0x89
+        0x00000142:    4700        .G      BX       r0
+    NMI_Handler
+        0x00000144:    e7fe        ..      B        NMI_Handler ; 0x144
+    HardFault_Handler
+        0x00000146:    e7fe        ..      B        HardFault_Handler ; 0x146
+    MemManage_Handler
+        0x00000148:    e7fe        ..      B        MemManage_Handler ; 0x148
+    BusFault_Handler
+        0x0000014a:    e7fe        ..      B        BusFault_Handler ; 0x14a
+    UsageFault_Handler
+        0x0000014c:    e7fe        ..      B        UsageFault_Handler ; 0x14c
+    SVC_Handler
+        0x0000014e:    e7fe        ..      B        SVC_Handler ; 0x14e
+    DebugMon_Handler
+        0x00000150:    e7fe        ..      B        DebugMon_Handler ; 0x150
+    PendSV_Handler
+    SysTick_Handler
+    BT_Handler
+    CPR_Handler
+    DMAS_Handler
+    GPIO_Handler
+    I2C_Handler
+    KBS_Handler
+    PWM_Handler
+    QDEC_Handler
+    RTC_Handler
+    SPI0_Handler
+    SPI1_Handler
+    TIMER0_Handler
+    TIMER1_Handler
+    TIMER2_Handler
+    TIMER3_Handler
+    UART1_Handler
+    WDT_Handler
+        0x00000152:    e7fe        ..      B        PendSV_Handler ; 0x152
+    __user_initial_stackheap
+        0x00000154:    4803        .H      LDR      r0,[pc,#12] ; [0x164] = 0x100176c0
+        0x00000156:    4904        .I      LDR      r1,[pc,#16] ; [0x168] = 0x100178c0
+        0x00000158:    4a02        .J      LDR      r2,[pc,#8] ; [0x164] = 0x100176c0
+        0x0000015a:    4b04        .K      LDR      r3,[pc,#16] ; [0x16c] = 0x100176c0
+        0x0000015c:    4770        pG      BX       lr
+    $d
+        0x0000015e:    0000        ..      DCW    0
+        0x00000160:    00000089    ....    DCD    137
+        0x00000164:    100176c0    .v..    DCD    268531392
+        0x00000168:    100178c0    .x..    DCD    268531904
+        0x0000016c:    100176c0    .v..    DCD    268531392
+    $t
+    .text
+    __use_two_region_memory
+        0x00000170:    4770        pG      BX       lr
+    __rt_heap_escrow$2region
+        0x00000172:    4770        pG      BX       lr
+    __rt_heap_expand$2region
+        0x00000174:    4770        pG      BX       lr
+    .text
+    __user_setup_stackheap
+        0x00000176:    4675        uF      MOV      r5,lr
+        0x00000178:    f000f824    ..$.    BL       __user_libspace ; 0x1c4
+        0x0000017c:    46ae        .F      MOV      lr,r5
+        0x0000017e:    0005        ..      MOVS     r5,r0
+        0x00000180:    4669        iF      MOV      r1,sp
+        0x00000182:    4653        SF      MOV      r3,r10
+        0x00000184:    08c0        ..      LSRS     r0,r0,#3
+        0x00000186:    00c0        ..      LSLS     r0,r0,#3
+        0x00000188:    4685        .F      MOV      sp,r0
+        0x0000018a:    b018        ..      ADD      sp,sp,#0x60
+        0x0000018c:    b520         .      PUSH     {r5,lr}
+        0x0000018e:    f7ffffe1    ....    BL       __user_initial_stackheap ; 0x154
+        0x00000192:    bc60        `.      POP      {r5,r6}
+        0x00000194:    2700        .'      MOVS     r7,#0
+        0x00000196:    0849        I.      LSRS     r1,r1,#1
+        0x00000198:    46b6        .F      MOV      lr,r6
+        0x0000019a:    2600        .&      MOVS     r6,#0
+        0x0000019c:    c5c0        ..      STM      r5!,{r6,r7}
+        0x0000019e:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001a0:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001a2:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001a4:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001a6:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001a8:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001aa:    c5c0        ..      STM      r5!,{r6,r7}
+        0x000001ac:    3d40        @=      SUBS     r5,r5,#0x40
+        0x000001ae:    0049        I.      LSLS     r1,r1,#1
+        0x000001b0:    468d        .F      MOV      sp,r1
+        0x000001b2:    4770        pG      BX       lr
+    .text
+    exit
+        0x000001b4:    b510        ..      PUSH     {r4,lr}
+        0x000001b6:    4604        .F      MOV      r4,r0
+        0x000001b8:    46c0        .F      MOV      r8,r8
+        0x000001ba:    46c0        .F      MOV      r8,r8
+        0x000001bc:    4620         F      MOV      r0,r4
+        0x000001be:    f7ffffae    ....    BL       __rt_exit ; 0x11e
+        0x000001c2:    bd10        ..      POP      {r4,pc}
+    .text
+    __user_libspace
+    __user_perproc_libspace
+    __user_perthread_libspace
+        0x000001c4:    4800        .H      LDR      r0,[pc,#0] ; [0x1c8] = 0x1001765c
+        0x000001c6:    4770        pG      BX       lr
+    $d
+        0x000001c8:    1001765c    \v..    DCD    268531292
+    $t
+    .text
+    _sys_exit
+        0x000001cc:    4901        .I      LDR      r1,[pc,#4] ; [0x1d4] = 0x20026
+        0x000001ce:    2018        .       MOVS     r0,#0x18
+        0x000001d0:    beab        ..      BKPT     #0xab
+        0x000001d2:    e7fe        ..      B        0x1d2 ; _sys_exit + 6
+    $d
+        0x000001d4:    00020026    &...    DCD    131110
+    $t
+    .text
+    __I$use$semihosting
+    __use_no_semihosting_swi
+        0x000001d8:    4770        pG      BX       lr
+    .text
+    __semihosting_library_function
+        0x000001da:    0000        ..      MOVS     r0,r0
+    i.Boot_Jmp_spi
+    Boot_Jmp_spi
+        0x000001dc:    4806        .H      LDR      r0,[pc,#24] ; [0x1f8] = 0x1001712c
+        0x000001de:    2106        .!      MOVS     r1,#6
+        0x000001e0:    6802        .h      LDR      r2,[r0,#0]
+        0x000001e2:    0092        ..      LSLS     r2,r2,#2
+        0x000001e4:    1812        ..      ADDS     r2,r2,r0
+        0x000001e6:    6091        .`      STR      r1,[r2,#8]
+        0x000001e8:    6801        .h      LDR      r1,[r0,#0]
+        0x000001ea:    2964        d)      CMP      r1,#0x64
+        0x000001ec:    d202        ..      BCS      0x1f4 ; Boot_Jmp_spi + 24
+        0x000001ee:    6801        .h      LDR      r1,[r0,#0]
+        0x000001f0:    1c49        I.      ADDS     r1,r1,#1
+        0x000001f2:    6001        .`      STR      r1,[r0,#0]
+        0x000001f4:    4770        pG      BX       lr
+    $d
+        0x000001f6:    0000        ..      DCW    0
+        0x000001f8:    1001712c    ,q..    DCD    268529964
+    $t
+    i.Boot_Jmp_uart
+    Boot_Jmp_uart
+        0x000001fc:    480a        .H      LDR      r0,[pc,#40] ; [0x228] = 0x40010000
+        0x000001fe:    213e        >!      MOVS     r1,#0x3e
+        0x00000200:    6001        .`      STR      r1,[r0,#0]
+        0x00000202:    2100        .!      MOVS     r1,#0
+        0x00000204:    6041        A`      STR      r1,[r0,#4]
+        0x00000206:    4909        .I      LDR      r1,[pc,#36] ; [0x22c] = 0xe000e180
+        0x00000208:    14c0        ..      ASRS     r0,r0,#19
+        0x0000020a:    6008        .`      STR      r0,[r1,#0]
+        0x0000020c:    4808        .H      LDR      r0,[pc,#32] ; [0x230] = 0x1001712c
+        0x0000020e:    2106        .!      MOVS     r1,#6
+        0x00000210:    6802        .h      LDR      r2,[r0,#0]
+        0x00000212:    0092        ..      LSLS     r2,r2,#2
+        0x00000214:    1812        ..      ADDS     r2,r2,r0
+        0x00000216:    6091        .`      STR      r1,[r2,#8]
+        0x00000218:    6801        .h      LDR      r1,[r0,#0]
+        0x0000021a:    2964        d)      CMP      r1,#0x64
+        0x0000021c:    d202        ..      BCS      0x224 ; Boot_Jmp_uart + 40
+        0x0000021e:    6801        .h      LDR      r1,[r0,#0]
+        0x00000220:    1c49        I.      ADDS     r1,r1,#1
+        0x00000222:    6001        .`      STR      r1,[r0,#0]
+        0x00000224:    4770        pG      BX       lr
+    $d
+        0x00000226:    0000        ..      DCW    0
+        0x00000228:    40010000    ...@    DCD    1073807360
+        0x0000022c:    e000e180    ....    DCD    3758154112
+        0x00000230:    1001712c    ,q..    DCD    268529964
+    $t
+    i.Boot_init_spi
+    Boot_init_spi
+        0x00000234:    b5f8        ..      PUSH     {r3-r7,lr}
+        0x00000236:    4819        .H      LDR      r0,[pc,#100] ; [0x29c] = 0x40000040
+        0x00000238:    4917        .I      LDR      r1,[pc,#92] ; [0x298] = 0x110013
+        0x0000023a:    6101        .a      STR      r1,[r0,#0x10]
+        0x0000023c:    4918        .I      LDR      r1,[pc,#96] ; [0x2a0] = 0x1000100
+        0x0000023e:    6301        .c      STR      r1,[r0,#0x30]
+        0x00000240:    4818        .H      LDR      r0,[pc,#96] ; [0x2a4] = 0x40000140
+        0x00000242:    2101        .!      MOVS     r1,#1
+        0x00000244:    6201        .b      STR      r1,[r0,#0x20]
+        0x00000246:    4818        .H      LDR      r0,[pc,#96] ; [0x2a8] = 0x40013000
+        0x00000248:    2500        .%      MOVS     r5,#0
+        0x0000024a:    6085        .`      STR      r5,[r0,#8]
+        0x0000024c:    62c5        .b      STR      r5,[r0,#0x2c]
+        0x0000024e:    220f        ."      MOVS     r2,#0xf
+        0x00000250:    6002        .`      STR      r2,[r0,#0]
+        0x00000252:    6101        .a      STR      r1,[r0,#0x10]
+        0x00000254:    2202        ."      MOVS     r2,#2
+        0x00000256:    6142        Ba      STR      r2,[r0,#0x14]
+        0x00000258:    6081        .`      STR      r1,[r0,#8]
+        0x0000025a:    4915        .I      LDR      r1,[pc,#84] ; [0x2b0] = 0xe000e000
+        0x0000025c:    4813        .H      LDR      r0,[pc,#76] ; [0x2ac] = 0x75300
+        0x0000025e:    462a        *F      MOV      r2,r5
+        0x00000260:    6148        Ha      STR      r0,[r1,#0x14]
+        0x00000262:    618d        .a      STR      r5,[r1,#0x18]
+        0x00000264:    2305        .#      MOVS     r3,#5
+        0x00000266:    610b        .a      STR      r3,[r1,#0x10]
+        0x00000268:    4604        .F      MOV      r4,r0
+        0x0000026a:    698b        .i      LDR      r3,[r1,#0x18]
+        0x0000026c:    4293        .B      CMP      r3,r2
+        0x0000026e:    d201        ..      BCS      0x274 ; Boot_init_spi + 64
+        0x00000270:    1ad6        ..      SUBS     r6,r2,r3
+        0x00000272:    e001        ..      B        0x278 ; Boot_init_spi + 68
+        0x00000274:    1ae6        ..      SUBS     r6,r4,r3
+        0x00000276:    18b6        ..      ADDS     r6,r6,r2
+        0x00000278:    1b80        ..      SUBS     r0,r0,r6
+        0x0000027a:    461a        .F      MOV      r2,r3
+        0x0000027c:    2800        .(      CMP      r0,#0
+        0x0000027e:    dcf4        ..      BGT      0x26a ; Boot_init_spi + 54
+        0x00000280:    610d        .a      STR      r5,[r1,#0x10]
+        0x00000282:    f000f981    ....    BL       spi_flash_Release_powerdown ; 0x588
+        0x00000286:    203c        <       MOVS     r0,#0x3c
+        0x00000288:    9000        ..      STR      r0,[sp,#0]
+        0x0000028a:    1e40        @.      SUBS     r0,r0,#1
+        0x0000028c:    9000        ..      STR      r0,[sp,#0]
+        0x0000028e:    d1fc        ..      BNE      0x28a ; Boot_init_spi + 86
+        0x00000290:    f000f996    ....    BL       spi_flash_boot ; 0x5c0
+        0x00000294:    bdf8        ..      POP      {r3-r7,pc}
+    $d
+        0x00000296:    0000        ..      DCW    0
+        0x00000298:    00110013    ....    DCD    1114131
+        0x0000029c:    40000040    @..@    DCD    1073741888
+        0x000002a0:    01000100    ....    DCD    16777472
+        0x000002a4:    40000140    @..@    DCD    1073742144
+        0x000002a8:    40013000    .0.@    DCD    1073819648
+        0x000002ac:    00075300    .S..    DCD    480000
+        0x000002b0:    e000e000    ....    DCD    3758153728
+    $t
+    i.Boot_init_uart
+    Boot_init_uart
+        0x000002b4:    b510        ..      PUSH     {r4,lr}
+        0x000002b6:    f000f801    ....    BL       Init_uart0 ; 0x2bc
+        0x000002ba:    bd10        ..      POP      {r4,pc}
+    i.Init_uart0
+    Init_uart0
+        0x000002bc:    4913        .I      LDR      r1,[pc,#76] ; [0x30c] = 0x400000c0
+        0x000002be:    6908        .i      LDR      r0,[r1,#0x10]
+        0x000002c0:    4a13        .J      LDR      r2,[pc,#76] ; [0x310] = 0x2010000
+        0x000002c2:    b280        ..      UXTH     r0,r0
+        0x000002c4:    4310        .C      ORRS     r0,r0,r2
+        0x000002c6:    6108        .a      STR      r0,[r1,#0x10]
+        0x000002c8:    4910        .I      LDR      r1,[pc,#64] ; [0x30c] = 0x400000c0
+        0x000002ca:    3140        @1      ADDS     r1,r1,#0x40
+        0x000002cc:    6988        .i      LDR      r0,[r1,#0x18]
+        0x000002ce:    2202        ."      MOVS     r2,#2
+        0x000002d0:    4390        .C      BICS     r0,r0,r2
+        0x000002d2:    6188        .a      STR      r0,[r1,#0x18]
+        0x000002d4:    490d        .I      LDR      r1,[pc,#52] ; [0x30c] = 0x400000c0
+        0x000002d6:    480f        .H      LDR      r0,[pc,#60] ; [0x314] = 0x100010
+        0x000002d8:    3980        .9      SUBS     r1,r1,#0x80
+        0x000002da:    6308        .c      STR      r0,[r1,#0x30]
+        0x000002dc:    490e        .I      LDR      r1,[pc,#56] ; [0x318] = 0x110018
+        0x000002de:    0680        ..      LSLS     r0,r0,#26
+        0x000002e0:    6301        .c      STR      r1,[r0,#0x30]
+        0x000002e2:    490e        .I      LDR      r1,[pc,#56] ; [0x31c] = 0x480271
+        0x000002e4:    6341        Ac      STR      r1,[r0,#0x34]
+        0x000002e6:    480e        .H      LDR      r0,[pc,#56] ; [0x320] = 0x40010000
+        0x000002e8:    2180        .!      MOVS     r1,#0x80
+        0x000002ea:    60c1        .`      STR      r1,[r0,#0xc]
+        0x000002ec:    2101        .!      MOVS     r1,#1
+        0x000002ee:    6001        .`      STR      r1,[r0,#0]
+        0x000002f0:    2200        ."      MOVS     r2,#0
+        0x000002f2:    6042        B`      STR      r2,[r0,#4]
+        0x000002f4:    2203        ."      MOVS     r2,#3
+        0x000002f6:    60c2        .`      STR      r2,[r0,#0xc]
+        0x000002f8:    2237        7"      MOVS     r2,#0x37
+        0x000002fa:    6082        .`      STR      r2,[r0,#8]
+        0x000002fc:    6041        A`      STR      r1,[r0,#4]
+        0x000002fe:    213c        <!      MOVS     r1,#0x3c
+        0x00000300:    6001        .`      STR      r1,[r0,#0]
+        0x00000302:    4908        .I      LDR      r1,[pc,#32] ; [0x324] = 0xe000e100
+        0x00000304:    14c0        ..      ASRS     r0,r0,#19
+        0x00000306:    6008        .`      STR      r0,[r1,#0]
+        0x00000308:    4770        pG      BX       lr
+    $d
+        0x0000030a:    0000        ..      DCW    0
+        0x0000030c:    400000c0    ...@    DCD    1073742016
+        0x00000310:    02010000    ....    DCD    33619968
+        0x00000314:    00100010    ....    DCD    1048592
+        0x00000318:    00110018    ....    DCD    1114136
+        0x0000031c:    00480271    q.H.    DCD    4719217
+        0x00000320:    40010000    ...@    DCD    1073807360
+        0x00000324:    e000e100    ....    DCD    3758153984
+    $t
+    i.UART0_Handler
+    UART0_Handler
+        0x00000328:    b5f0        ..      PUSH     {r4-r7,lr}
+        0x0000032a:    4a58        XJ      LDR      r2,[pc,#352] ; [0x48c] = 0x40010000
+        0x0000032c:    6891        .h      LDR      r1,[r2,#8]
+        0x0000032e:    24af        .$      MOVS     r4,#0xaf
+        0x00000330:    070b        ..      LSLS     r3,r1,#28
+        0x00000332:    0f1b        ..      LSRS     r3,r3,#28
+        0x00000334:    0224        $.      LSLS     r4,r4,#8
+        0x00000336:    4856        VH      LDR      r0,[pc,#344] ; [0x490] = 0x1001712c
+        0x00000338:    2b04        .+      CMP      r3,#4
+        0x0000033a:    d01d        ..      BEQ      0x378 ; UART0_Handler + 80
+        0x0000033c:    6843        Ch      LDR      r3,[r0,#4]
+        0x0000033e:    4321        !C      ORRS     r1,r1,r4
+        0x00000340:    009b        ..      LSLS     r3,r3,#2
+        0x00000342:    181b        ..      ADDS     r3,r3,r0
+        0x00000344:    33ff        .3      ADDS     r3,r3,#0xff
+        0x00000346:    3381        .3      ADDS     r3,r3,#0x81
+        0x00000348:    6199        .a      STR      r1,[r3,#0x18]
+        0x0000034a:    6841        Ah      LDR      r1,[r0,#4]
+        0x0000034c:    2964        d)      CMP      r1,#0x64
+        0x0000034e:    d202        ..      BCS      0x356 ; UART0_Handler + 46
+        0x00000350:    6841        Ah      LDR      r1,[r0,#4]
+        0x00000352:    1c49        I.      ADDS     r1,r1,#1
+        0x00000354:    6041        A`      STR      r1,[r0,#4]
+        0x00000356:    6951        Qi      LDR      r1,[r2,#0x14]
+        0x00000358:    22bf        ."      MOVS     r2,#0xbf
+        0x0000035a:    0212        ..      LSLS     r2,r2,#8
+        0x0000035c:    4311        .C      ORRS     r1,r1,r2
+        0x0000035e:    6842        Bh      LDR      r2,[r0,#4]
+        0x00000360:    0092        ..      LSLS     r2,r2,#2
+        0x00000362:    1812        ..      ADDS     r2,r2,r0
+        0x00000364:    32ff        .2      ADDS     r2,r2,#0xff
+        0x00000366:    3281        .2      ADDS     r2,r2,#0x81
+        0x00000368:    6191        .a      STR      r1,[r2,#0x18]
+        0x0000036a:    6841        Ah      LDR      r1,[r0,#4]
+        0x0000036c:    2964        d)      CMP      r1,#0x64
+        0x0000036e:    d202        ..      BCS      0x376 ; UART0_Handler + 78
+        0x00000370:    6841        Ah      LDR      r1,[r0,#4]
+        0x00000372:    1c49        I.      ADDS     r1,r1,#1
+        0x00000374:    6041        A`      STR      r1,[r0,#4]
+        0x00000376:    bdf0        ..      POP      {r4-r7,pc}
+        0x00000378:    4f46        FO      LDR      r7,[pc,#280] ; [0x494] = 0x10017000
+        0x0000037a:    4947        GI      LDR      r1,[pc,#284] ; [0x498] = 0x10017118
+        0x0000037c:    6813        .h      LDR      r3,[r2,#0]
+        0x0000037e:    7a0d        .z      LDRB     r5,[r1,#8]
+        0x00000380:    b2db        ..      UXTB     r3,r3
+        0x00000382:    2d00        .-      CMP      r5,#0
+        0x00000384:    d00d        ..      BEQ      0x3a2 ; UART0_Handler + 122
+        0x00000386:    2d01        .-      CMP      r5,#1
+        0x00000388:    d02e        ..      BEQ      0x3e8 ; UART0_Handler + 192
+        0x0000038a:    2d02        .-      CMP      r5,#2
+        0x0000038c:    d048        H.      BEQ      0x420 ; UART0_Handler + 248
+        0x0000038e:    2d03        .-      CMP      r5,#3
+        0x00000390:    d063        c.      BEQ      0x45a ; UART0_Handler + 306
+        0x00000392:    4d42        BM      LDR      r5,[pc,#264] ; [0x49c] = 0xaf02
+        0x00000394:    6843        Ch      LDR      r3,[r0,#4]
+        0x00000396:    009b        ..      LSLS     r3,r3,#2
+        0x00000398:    181b        ..      ADDS     r3,r3,r0
+        0x0000039a:    33ff        .3      ADDS     r3,r3,#0xff
+        0x0000039c:    3381        .3      ADDS     r3,r3,#0x81
+        0x0000039e:    619d        .a      STR      r5,[r3,#0x18]
+        0x000003a0:    e007        ..      B        0x3b2 ; UART0_Handler + 138
+        0x000003a2:    2b55        U+      CMP      r3,#0x55
+        0x000003a4:    d00f        ..      BEQ      0x3c6 ; UART0_Handler + 158
+        0x000003a6:    6843        Ch      LDR      r3,[r0,#4]
+        0x000003a8:    009b        ..      LSLS     r3,r3,#2
+        0x000003aa:    181b        ..      ADDS     r3,r3,r0
+        0x000003ac:    33ff        .3      ADDS     r3,r3,#0xff
+        0x000003ae:    3381        .3      ADDS     r3,r3,#0x81
+        0x000003b0:    619c        .a      STR      r4,[r3,#0x18]
+        0x000003b2:    6843        Ch      LDR      r3,[r0,#4]
+        0x000003b4:    2b64        d+      CMP      r3,#0x64
+        0x000003b6:    d202        ..      BCS      0x3be ; UART0_Handler + 150
+        0x000003b8:    6843        Ch      LDR      r3,[r0,#4]
+        0x000003ba:    1c5b        [.      ADDS     r3,r3,#1
+        0x000003bc:    6043        C`      STR      r3,[r0,#4]
+        0x000003be:    6953        Si      LDR      r3,[r2,#0x14]
+        0x000003c0:    07db        ..      LSLS     r3,r3,#31
+        0x000003c2:    d1db        ..      BNE      0x37c ; UART0_Handler + 84
+        0x000003c4:    bdf0        ..      POP      {r4-r7,pc}
+        0x000003c6:    6805        .h      LDR      r5,[r0,#0]
+        0x000003c8:    2301        .#      MOVS     r3,#1
+        0x000003ca:    00ad        ..      LSLS     r5,r5,#2
+        0x000003cc:    182d        -.      ADDS     r5,r5,r0
+        0x000003ce:    60ab        .`      STR      r3,[r5,#8]
+        0x000003d0:    6805        .h      LDR      r5,[r0,#0]
+        0x000003d2:    2d64        d-      CMP      r5,#0x64
+        0x000003d4:    d202        ..      BCS      0x3dc ; UART0_Handler + 180
+        0x000003d6:    6805        .h      LDR      r5,[r0,#0]
+        0x000003d8:    1c6d        m.      ADDS     r5,r5,#1
+        0x000003da:    6005        .`      STR      r5,[r0,#0]
+        0x000003dc:    720b        .r      STRB     r3,[r1,#8]
+        0x000003de:    2300        .#      MOVS     r3,#0
+        0x000003e0:    600b        .`      STR      r3,[r1,#0]
+        0x000003e2:    604b        K`      STR      r3,[r1,#4]
+        0x000003e4:    60cb        .`      STR      r3,[r1,#0xc]
+        0x000003e6:    e7ea        ..      B        0x3be ; UART0_Handler + 150
+        0x000003e8:    684d        Mh      LDR      r5,[r1,#4]
+        0x000003ea:    022d        -.      LSLS     r5,r5,#8
+        0x000003ec:    604d        M`      STR      r5,[r1,#4]
+        0x000003ee:    684d        Mh      LDR      r5,[r1,#4]
+        0x000003f0:    431d        .C      ORRS     r5,r5,r3
+        0x000003f2:    604d        M`      STR      r5,[r1,#4]
+        0x000003f4:    6805        .h      LDR      r5,[r0,#0]
+        0x000003f6:    2302        .#      MOVS     r3,#2
+        0x000003f8:    00ad        ..      LSLS     r5,r5,#2
+        0x000003fa:    182d        -.      ADDS     r5,r5,r0
+        0x000003fc:    60ab        .`      STR      r3,[r5,#8]
+        0x000003fe:    6805        .h      LDR      r5,[r0,#0]
+        0x00000400:    2d64        d-      CMP      r5,#0x64
+        0x00000402:    d202        ..      BCS      0x40a ; UART0_Handler + 226
+        0x00000404:    6805        .h      LDR      r5,[r0,#0]
+        0x00000406:    1c6d        m.      ADDS     r5,r5,#1
+        0x00000408:    6005        .`      STR      r5,[r0,#0]
+        0x0000040a:    680d        .h      LDR      r5,[r1,#0]
+        0x0000040c:    1c6d        m.      ADDS     r5,r5,#1
+        0x0000040e:    600d        .`      STR      r5,[r1,#0]
+        0x00000410:    680d        .h      LDR      r5,[r1,#0]
+        0x00000412:    2d03        .-      CMP      r5,#3
+        0x00000414:    d1d3        ..      BNE      0x3be ; UART0_Handler + 150
+        0x00000416:    720b        .r      STRB     r3,[r1,#8]
+        0x00000418:    2300        .#      MOVS     r3,#0
+        0x0000041a:    600b        .`      STR      r3,[r1,#0]
+        0x0000041c:    2303        .#      MOVS     r3,#3
+        0x0000041e:    e029        ).      B        0x474 ; UART0_Handler + 332
+        0x00000420:    680d        .h      LDR      r5,[r1,#0]
+        0x00000422:    1c6d        m.      ADDS     r5,r5,#1
+        0x00000424:    600d        .`      STR      r5,[r1,#0]
+        0x00000426:    680d        .h      LDR      r5,[r1,#0]
+        0x00000428:    2d04        .-      CMP      r5,#4
+        0x0000042a:    d80d        ..      BHI      0x448 ; UART0_Handler + 288
+        0x0000042c:    690d        .i      LDR      r5,[r1,#0x10]
+        0x0000042e:    022d        -.      LSLS     r5,r5,#8
+        0x00000430:    610d        .a      STR      r5,[r1,#0x10]
+        0x00000432:    690d        .i      LDR      r5,[r1,#0x10]
+        0x00000434:    431d        .C      ORRS     r5,r5,r3
+        0x00000436:    610d        .a      STR      r5,[r1,#0x10]
+        0x00000438:    680b        .h      LDR      r3,[r1,#0]
+        0x0000043a:    2b04        .+      CMP      r3,#4
+        0x0000043c:    d104        ..      BNE      0x448 ; UART0_Handler + 288
+        0x0000043e:    690b        .i      LDR      r3,[r1,#0x10]
+        0x00000440:    2b00        .+      CMP      r3,#0
+        0x00000442:    d001        ..      BEQ      0x448 ; UART0_Handler + 288
+        0x00000444:    690b        .i      LDR      r3,[r1,#0x10]
+        0x00000446:    603b        ;`      STR      r3,[r7,#0]
+        0x00000448:    680b        .h      LDR      r3,[r1,#0]
+        0x0000044a:    2bfc        .+      CMP      r3,#0xfc
+        0x0000044c:    d1b7        ..      BNE      0x3be ; UART0_Handler + 150
+        0x0000044e:    2303        .#      MOVS     r3,#3
+        0x00000450:    720b        .r      STRB     r3,[r1,#8]
+        0x00000452:    2300        .#      MOVS     r3,#0
+        0x00000454:    600b        .`      STR      r3,[r1,#0]
+        0x00000456:    2304        .#      MOVS     r3,#4
+        0x00000458:    e00c        ..      B        0x474 ; UART0_Handler + 332
+        0x0000045a:    680d        .h      LDR      r5,[r1,#0]
+        0x0000045c:    683e        >h      LDR      r6,[r7,#0]
+        0x0000045e:    5573        sU      STRB     r3,[r6,r5]
+        0x00000460:    680b        .h      LDR      r3,[r1,#0]
+        0x00000462:    1c5b        [.      ADDS     r3,r3,#1
+        0x00000464:    600b        .`      STR      r3,[r1,#0]
+        0x00000466:    680b        .h      LDR      r3,[r1,#0]
+        0x00000468:    684d        Mh      LDR      r5,[r1,#4]
+        0x0000046a:    42ab        .B      CMP      r3,r5
+        0x0000046c:    d3a7        ..      BCC      0x3be ; UART0_Handler + 150
+        0x0000046e:    2301        .#      MOVS     r3,#1
+        0x00000470:    60cb        .`      STR      r3,[r1,#0xc]
+        0x00000472:    2305        .#      MOVS     r3,#5
+        0x00000474:    6805        .h      LDR      r5,[r0,#0]
+        0x00000476:    00ad        ..      LSLS     r5,r5,#2
+        0x00000478:    182d        -.      ADDS     r5,r5,r0
+        0x0000047a:    60ab        .`      STR      r3,[r5,#8]
+        0x0000047c:    6803        .h      LDR      r3,[r0,#0]
+        0x0000047e:    2b64        d+      CMP      r3,#0x64
+        0x00000480:    d29d        ..      BCS      0x3be ; UART0_Handler + 150
+        0x00000482:    6803        .h      LDR      r3,[r0,#0]
+        0x00000484:    1c5b        [.      ADDS     r3,r3,#1
+        0x00000486:    6003        .`      STR      r3,[r0,#0]
+        0x00000488:    e799        ..      B        0x3be ; UART0_Handler + 150
+    $d
+        0x0000048a:    0000        ..      DCW    0
+        0x0000048c:    40010000    ...@    DCD    1073807360
+        0x00000490:    1001712c    ,q..    DCD    268529964
+        0x00000494:    10017000    .p..    DCD    268529664
+        0x00000498:    10017118    .q..    DCD    268529944
+        0x0000049c:    0000af02    ....    DCD    44802
+    $t
+    i.main
+    main
+        0x000004a0:    b510        ..      PUSH     {r4,lr}
+        0x000004a2:    2165        e!      MOVS     r1,#0x65
+        0x000004a4:    00c9        ..      LSLS     r1,r1,#3
+        0x000004a6:    4811        .H      LDR      r0,[pc,#68] ; [0x4ec] = 0x1001712c
+        0x000004a8:    f000f826    ..&.    BL       memory_clr ; 0x4f8
+        0x000004ac:    480f        .H      LDR      r0,[pc,#60] ; [0x4ec] = 0x1001712c
+        0x000004ae:    2114        .!      MOVS     r1,#0x14
+        0x000004b0:    3814        .8      SUBS     r0,r0,#0x14
+        0x000004b2:    f000f821    ..!.    BL       memory_clr ; 0x4f8
+        0x000004b6:    480e        .H      LDR      r0,[pc,#56] ; [0x4f0] = 0x40000140
+        0x000004b8:    6800        .h      LDR      r0,[r0,#0]
+        0x000004ba:    4c0c        .L      LDR      r4,[pc,#48] ; [0x4ec] = 0x1001712c
+        0x000004bc:    3c14        .<      SUBS     r4,r4,#0x14
+        0x000004be:    7260        `r      STRB     r0,[r4,#9]
+        0x000004c0:    7a60        `z      LDRB     r0,[r4,#9]
+        0x000004c2:    490c        .I      LDR      r1,[pc,#48] ; [0x4f4] = 0x10017004
+        0x000004c4:    0080        ..      LSLS     r0,r0,#2
+        0x000004c6:    5808        .X      LDR      r0,[r1,r0]
+        0x000004c8:    4780        .G      BLX      r0
+        0x000004ca:    68e0        .h      LDR      r0,[r4,#0xc]
+        0x000004cc:    2800        .(      CMP      r0,#0
+        0x000004ce:    d0fc        ..      BEQ      0x4ca ; main + 42
+        0x000004d0:    7a60        `z      LDRB     r0,[r4,#9]
+        0x000004d2:    4908        .I      LDR      r1,[pc,#32] ; [0x4f4] = 0x10017004
+        0x000004d4:    0080        ..      LSLS     r0,r0,#2
+        0x000004d6:    3108        .1      ADDS     r1,r1,#8
+        0x000004d8:    5808        .X      LDR      r0,[r1,r0]
+        0x000004da:    4780        .G      BLX      r0
+        0x000004dc:    4805        .H      LDR      r0,[pc,#20] ; [0x4f4] = 0x10017004
+        0x000004de:    1f00        ..      SUBS     r0,r0,#4
+        0x000004e0:    6800        .h      LDR      r0,[r0,#0]
+        0x000004e2:    f7fffe27    ..'.    BL       jmp_FW_code ; 0x134
+        0x000004e6:    2000        .       MOVS     r0,#0
+        0x000004e8:    bd10        ..      POP      {r4,pc}
+    $d
+        0x000004ea:    0000        ..      DCW    0
+        0x000004ec:    1001712c    ,q..    DCD    268529964
+        0x000004f0:    40000140    @..@    DCD    1073742144
+        0x000004f4:    10017004    .p..    DCD    268529668
+    $t
+    i.memory_clr
+    memory_clr
+        0x000004f8:    2200        ."      MOVS     r2,#0
+        0x000004fa:    e002        ..      B        0x502 ; memory_clr + 10
+        0x000004fc:    7002        .p      STRB     r2,[r0,#0]
+        0x000004fe:    1c40        @.      ADDS     r0,r0,#1
+        0x00000500:    1e49        I.      SUBS     r1,r1,#1
+        0x00000502:    2900        .)      CMP      r1,#0
+        0x00000504:    d1fa        ..      BNE      0x4fc ; memory_clr + 4
+        0x00000506:    4770        pG      BX       lr
+    i.spi_flash_Read_Page
+    spi_flash_Read_Page
+        0x00000508:    0202        ..      LSLS     r2,r0,#8
+        0x0000050a:    2303        .#      MOVS     r3,#3
+        0x0000050c:    b570        p.      PUSH     {r4-r6,lr}
+        0x0000050e:    0e12        ..      LSRS     r2,r2,#24
+        0x00000510:    021b        ..      LSLS     r3,r3,#8
+        0x00000512:    18d3        ..      ADDS     r3,r2,r3
+        0x00000514:    4a16        .J      LDR      r2,[pc,#88] ; [0x570] = 0x10017454
+        0x00000516:    8013        ..      STRH     r3,[r2,#0]
+        0x00000518:    8050        P.      STRH     r0,[r2,#2]
+        0x0000051a:    4b16        .K      LDR      r3,[pc,#88] ; [0x574] = 0x40013000
+        0x0000051c:    2000        .       MOVS     r0,#0
+        0x0000051e:    6098        .`      STR      r0,[r3,#8]
+        0x00000520:    4814        .H      LDR      r0,[pc,#80] ; [0x574] = 0x40013000
+        0x00000522:    2403        .$      MOVS     r4,#3
+        0x00000524:    3040        @0      ADDS     r0,r0,#0x40
+        0x00000526:    60c4        .`      STR      r4,[r0,#0xc]
+        0x00000528:    2404        .$      MOVS     r4,#4
+        0x0000052a:    6104        .a      STR      r4,[r0,#0x10]
+        0x0000052c:    6144        Da      STR      r4,[r0,#0x14]
+        0x0000052e:    2001        .       MOVS     r0,#1
+        0x00000530:    6098        .`      STR      r0,[r3,#8]
+        0x00000532:    4b10        .K      LDR      r3,[pc,#64] ; [0x574] = 0x40013000
+        0x00000534:    4810        .H      LDR      r0,[pc,#64] ; [0x578] = 0x50001180
+        0x00000536:    3360        `3      ADDS     r3,r3,#0x60
+        0x00000538:    6003        .`      STR      r3,[r0,#0]
+        0x0000053a:    6041        A`      STR      r1,[r0,#4]
+        0x0000053c:    4c0f        .L      LDR      r4,[pc,#60] ; [0x57c] = 0x201
+        0x0000053e:    60c4        .`      STR      r4,[r0,#0xc]
+        0x00000540:    25ff        .%      MOVS     r5,#0xff
+        0x00000542:    3505        .5      ADDS     r5,#5
+        0x00000544:    6085        .`      STR      r5,[r0,#8]
+        0x00000546:    480e        .H      LDR      r0,[pc,#56] ; [0x580] = 0x50001000
+        0x00000548:    260a        .&      MOVS     r6,#0xa
+        0x0000054a:    6006        .`      STR      r6,[r0,#0]
+        0x0000054c:    490c        .I      LDR      r1,[pc,#48] ; [0x580] = 0x50001000
+        0x0000054e:    3180        .1      ADDS     r1,r1,#0x80
+        0x00000550:    600a        .`      STR      r2,[r1,#0]
+        0x00000552:    604b        K`      STR      r3,[r1,#4]
+        0x00000554:    60cc        .`      STR      r4,[r1,#0xc]
+        0x00000556:    608d        .`      STR      r5,[r1,#8]
+        0x00000558:    2202        ."      MOVS     r2,#2
+        0x0000055a:    6002        .`      STR      r2,[r0,#0]
+        0x0000055c:    4909        .I      LDR      r1,[pc,#36] ; [0x584] = 0x404
+        0x0000055e:    68c3        .h      LDR      r3,[r0,#0xc]
+        0x00000560:    460c        .F      MOV      r4,r1
+        0x00000562:    439c        .C      BICS     r4,r4,r3
+        0x00000564:    d1fb        ..      BNE      0x55e ; spi_flash_Read_Page + 86
+        0x00000566:    60c1        .`      STR      r1,[r0,#0xc]
+        0x00000568:    6046        F`      STR      r6,[r0,#4]
+        0x0000056a:    6042        B`      STR      r2,[r0,#4]
+        0x0000056c:    bd70        p.      POP      {r4-r6,pc}
+    $d
+        0x0000056e:    0000        ..      DCW    0
+        0x00000570:    10017454    Tt..    DCD    268530772
+        0x00000574:    40013000    .0.@    DCD    1073819648
+        0x00000578:    50001180    ...P    DCD    1342181760
+        0x0000057c:    00000201    ....    DCD    513
+        0x00000580:    50001000    ...P    DCD    1342181376
+        0x00000584:    00000404    ....    DCD    1028
+    $t
+    i.spi_flash_Release_powerdown
+    spi_flash_Release_powerdown
+        0x00000588:    b570        p.      PUSH     {r4-r6,lr}
+        0x0000058a:    490c        .I      LDR      r1,[pc,#48] ; [0x5bc] = 0x40013040
+        0x0000058c:    68cd        .h      LDR      r5,[r1,#0xc]
+        0x0000058e:    480b        .H      LDR      r0,[pc,#44] ; [0x5bc] = 0x40013040
+        0x00000590:    3840        @8      SUBS     r0,r0,#0x40
+        0x00000592:    6804        .h      LDR      r4,[r0,#0]
+        0x00000594:    2200        ."      MOVS     r2,#0
+        0x00000596:    6082        .`      STR      r2,[r0,#8]
+        0x00000598:    60ca        .`      STR      r2,[r1,#0xc]
+        0x0000059a:    2307        .#      MOVS     r3,#7
+        0x0000059c:    6003        .`      STR      r3,[r0,#0]
+        0x0000059e:    2301        .#      MOVS     r3,#1
+        0x000005a0:    6083        .`      STR      r3,[r0,#8]
+        0x000005a2:    26ab        .&      MOVS     r6,#0xab
+        0x000005a4:    620e        .b      STR      r6,[r1,#0x20]
+        0x000005a6:    6a86        .j      LDR      r6,[r0,#0x28]
+        0x000005a8:    0776        v.      LSLS     r6,r6,#29
+        0x000005aa:    d5fc        ..      BPL      0x5a6 ; spi_flash_Release_powerdown + 30
+        0x000005ac:    260e        .&      MOVS     r6,#0xe
+        0x000005ae:    1e76        v.      SUBS     r6,r6,#1
+        0x000005b0:    d1fd        ..      BNE      0x5ae ; spi_flash_Release_powerdown + 38
+        0x000005b2:    6082        .`      STR      r2,[r0,#8]
+        0x000005b4:    60cd        .`      STR      r5,[r1,#0xc]
+        0x000005b6:    6004        .`      STR      r4,[r0,#0]
+        0x000005b8:    6083        .`      STR      r3,[r0,#8]
+        0x000005ba:    bd70        p.      POP      {r4-r6,pc}
+    $d
+        0x000005bc:    40013040    @0.@    DCD    1073819712
+    $t
+    i.spi_flash_boot
+    spi_flash_boot
+        0x000005c0:    b5fe        ..      PUSH     {r1-r7,lr}
+        0x000005c2:    2000        .       MOVS     r0,#0
+        0x000005c4:    4d67        gM      LDR      r5,[pc,#412] ; [0x764] = 0x40013000
+        0x000005c6:    4e67        gN      LDR      r6,[pc,#412] ; [0x764] = 0x40013000
+        0x000005c8:    3540        @5      ADDS     r5,r5,#0x40
+        0x000005ca:    4c67        gL      LDR      r4,[pc,#412] ; [0x768] = 0x10017118
+        0x000005cc:    9001        ..      STR      r0,[sp,#4]
+        0x000005ce:    2701        .'      MOVS     r7,#1
+        0x000005d0:    9000        ..      STR      r0,[sp,#0]
+        0x000005d2:    7a20         z      LDRB     r0,[r4,#8]
+        0x000005d4:    2800        .(      CMP      r0,#0
+        0x000005d6:    d034        4.      BEQ      0x642 ; spi_flash_boot + 130
+        0x000005d8:    2803        .(      CMP      r0,#3
+        0x000005da:    d036        6.      BEQ      0x64a ; spi_flash_boot + 138
+        0x000005dc:    4864        dH      LDR      r0,[pc,#400] ; [0x770] = 0x1001712c
+        0x000005de:    4963        cI      LDR      r1,[pc,#396] ; [0x76c] = 0xaf02
+        0x000005e0:    6842        Bh      LDR      r2,[r0,#4]
+        0x000005e2:    0092        ..      LSLS     r2,r2,#2
+        0x000005e4:    1812        ..      ADDS     r2,r2,r0
+        0x000005e6:    32ff        .2      ADDS     r2,r2,#0xff
+        0x000005e8:    3281        .2      ADDS     r2,r2,#0x81
+        0x000005ea:    6191        .a      STR      r1,[r2,#0x18]
+        0x000005ec:    6841        Ah      LDR      r1,[r0,#4]
+        0x000005ee:    2964        d)      CMP      r1,#0x64
+        0x000005f0:    d202        ..      BCS      0x5f8 ; spi_flash_boot + 56
+        0x000005f2:    6841        Ah      LDR      r1,[r0,#4]
+        0x000005f4:    1c49        I.      ADDS     r1,r1,#1
+        0x000005f6:    6041        A`      STR      r1,[r0,#4]
+        0x000005f8:    2105        .!      MOVS     r1,#5
+        0x000005fa:    0209        ..      LSLS     r1,r1,#8
+        0x000005fc:    2000        .       MOVS     r0,#0
+        0x000005fe:    60b0        .`      STR      r0,[r6,#8]
+        0x00000600:    60e8        .`      STR      r0,[r5,#0xc]
+        0x00000602:    6128        (a      STR      r0,[r5,#0x10]
+        0x00000604:    6168        ha      STR      r0,[r5,#0x14]
+        0x00000606:    60b7        .`      STR      r7,[r6,#8]
+        0x00000608:    6229        )b      STR      r1,[r5,#0x20]
+        0x0000060a:    2011        .       MOVS     r0,#0x11
+        0x0000060c:    6b72        rk      LDR      r2,[r6,#0x34]
+        0x0000060e:    4603        .F      MOV      r3,r0
+        0x00000610:    4393        .C      BICS     r3,r3,r2
+        0x00000612:    d1fb        ..      BNE      0x60c ; spi_flash_boot + 76
+        0x00000614:    6a28        (j      LDR      r0,[r5,#0x20]
+        0x00000616:    68aa        .h      LDR      r2,[r5,#8]
+        0x00000618:    07c0        ..      LSLS     r0,r0,#31
+        0x0000061a:    0fc0        ..      LSRS     r0,r0,#31
+        0x0000061c:    d1ee        ..      BNE      0x5fc ; spi_flash_boot + 60
+        0x0000061e:    9901        ..      LDR      r1,[sp,#4]
+        0x00000620:    9800        ..      LDR      r0,[sp,#0]
+        0x00000622:    f7ffff71    ..q.    BL       spi_flash_Read_Page ; 0x508
+        0x00000626:    7a20         z      LDRB     r0,[r4,#8]
+        0x00000628:    2800        .(      CMP      r0,#0
+        0x0000062a:    d015        ..      BEQ      0x658 ; spi_flash_boot + 152
+        0x0000062c:    2803        .(      CMP      r0,#3
+        0x0000062e:    d07d        }.      BEQ      0x72c ; spi_flash_boot + 364
+        0x00000630:    484f        OH      LDR      r0,[pc,#316] ; [0x770] = 0x1001712c
+        0x00000632:    494e        NI      LDR      r1,[pc,#312] ; [0x76c] = 0xaf02
+        0x00000634:    6842        Bh      LDR      r2,[r0,#4]
+        0x00000636:    0092        ..      LSLS     r2,r2,#2
+        0x00000638:    1812        ..      ADDS     r2,r2,r0
+        0x0000063a:    32ff        .2      ADDS     r2,r2,#0xff
+        0x0000063c:    3281        .2      ADDS     r2,r2,#0x81
+        0x0000063e:    6191        .a      STR      r1,[r2,#0x18]
+        0x00000640:    e017        ..      B        0x672 ; spi_flash_boot + 178
+        0x00000642:    484c        LH      LDR      r0,[pc,#304] ; [0x774] = 0x10017014
+        0x00000644:    9001        ..      STR      r0,[sp,#4]
+        0x00000646:    2000        .       MOVS     r0,#0
+        0x00000648:    e004        ..      B        0x654 ; spi_flash_boot + 148
+        0x0000064a:    484b        KH      LDR      r0,[pc,#300] ; [0x778] = 0x10017558
+        0x0000064c:    9001        ..      STR      r0,[sp,#4]
+        0x0000064e:    6820         h      LDR      r0,[r4,#0]
+        0x00000650:    30ff        .0      ADDS     r0,r0,#0xff
+        0x00000652:    3001        .0      ADDS     r0,#1
+        0x00000654:    9000        ..      STR      r0,[sp,#0]
+        0x00000656:    e7cf        ..      B        0x5f8 ; spi_flash_boot + 56
+        0x00000658:    4846        FH      LDR      r0,[pc,#280] ; [0x774] = 0x10017014
+        0x0000065a:    7901        .y      LDRB     r1,[r0,#4]
+        0x0000065c:    2955        U)      CMP      r1,#0x55
+        0x0000065e:    d012        ..      BEQ      0x686 ; spi_flash_boot + 198
+        0x00000660:    4843        CH      LDR      r0,[pc,#268] ; [0x770] = 0x1001712c
+        0x00000662:    22af        ."      MOVS     r2,#0xaf
+        0x00000664:    6841        Ah      LDR      r1,[r0,#4]
+        0x00000666:    0212        ..      LSLS     r2,r2,#8
+        0x00000668:    0089        ..      LSLS     r1,r1,#2
+        0x0000066a:    1809        ..      ADDS     r1,r1,r0
+        0x0000066c:    31ff        .1      ADDS     r1,r1,#0xff
+        0x0000066e:    3181        .1      ADDS     r1,r1,#0x81
+        0x00000670:    618a        .a      STR      r2,[r1,#0x18]
+        0x00000672:    6841        Ah      LDR      r1,[r0,#4]
+        0x00000674:    2964        d)      CMP      r1,#0x64
+        0x00000676:    d202        ..      BCS      0x67e ; spi_flash_boot + 190
+        0x00000678:    6841        Ah      LDR      r1,[r0,#4]
+        0x0000067a:    1c49        I.      ADDS     r1,r1,#1
+        0x0000067c:    6041        A`      STR      r1,[r0,#4]
+        0x0000067e:    68e0        .h      LDR      r0,[r4,#0xc]
+        0x00000680:    2801        .(      CMP      r0,#1
+        0x00000682:    d1a6        ..      BNE      0x5d2 ; spi_flash_boot + 18
+        0x00000684:    bdfe        ..      POP      {r1-r7,pc}
+        0x00000686:    7941        Ay      LDRB     r1,[r0,#5]
+        0x00000688:    7982        .y      LDRB     r2,[r0,#6]
+        0x0000068a:    0409        ..      LSLS     r1,r1,#16
+        0x0000068c:    0212        ..      LSLS     r2,r2,#8
+        0x0000068e:    4311        .C      ORRS     r1,r1,r2
+        0x00000690:    79c2        .y      LDRB     r2,[r0,#7]
+        0x00000692:    4311        .C      ORRS     r1,r1,r2
+        0x00000694:    6061        a`      STR      r1,[r4,#4]
+        0x00000696:    6861        ah      LDR      r1,[r4,#4]
+        0x00000698:    2900        .)      CMP      r1,#0
+        0x0000069a:    d016        ..      BEQ      0x6ca ; spi_flash_boot + 266
+        0x0000069c:    6861        ah      LDR      r1,[r4,#4]
+        0x0000069e:    0609        ..      LSLS     r1,r1,#24
+        0x000006a0:    0e09        ..      LSRS     r1,r1,#24
+        0x000006a2:    d00e        ..      BEQ      0x6c2 ; spi_flash_boot + 258
+        0x000006a4:    4932        2I      LDR      r1,[pc,#200] ; [0x770] = 0x1001712c
+        0x000006a6:    4a31        1J      LDR      r2,[pc,#196] ; [0x76c] = 0xaf02
+        0x000006a8:    684b        Kh      LDR      r3,[r1,#4]
+        0x000006aa:    1e52        R.      SUBS     r2,r2,#1
+        0x000006ac:    009b        ..      LSLS     r3,r3,#2
+        0x000006ae:    185b        [.      ADDS     r3,r3,r1
+        0x000006b0:    33ff        .3      ADDS     r3,r3,#0xff
+        0x000006b2:    3381        .3      ADDS     r3,r3,#0x81
+        0x000006b4:    619a        .a      STR      r2,[r3,#0x18]
+        0x000006b6:    684a        Jh      LDR      r2,[r1,#4]
+        0x000006b8:    2a64        d*      CMP      r2,#0x64
+        0x000006ba:    d202        ..      BCS      0x6c2 ; spi_flash_boot + 258
+        0x000006bc:    684a        Jh      LDR      r2,[r1,#4]
+        0x000006be:    1c52        R.      ADDS     r2,r2,#1
+        0x000006c0:    604a        J`      STR      r2,[r1,#4]
+        0x000006c2:    7a01        .z      LDRB     r1,[r0,#8]
+        0x000006c4:    2900        .)      CMP      r1,#0
+        0x000006c6:    d119        ..      BNE      0x6fc ; spi_flash_boot + 316
+        0x000006c8:    e00f        ..      B        0x6ea ; spi_flash_boot + 298
+        0x000006ca:    4829        )H      LDR      r0,[pc,#164] ; [0x770] = 0x1001712c
+        0x000006cc:    4a27        'J      LDR      r2,[pc,#156] ; [0x76c] = 0xaf02
+        0x000006ce:    6841        Ah      LDR      r1,[r0,#4]
+        0x000006d0:    1e52        R.      SUBS     r2,r2,#1
+        0x000006d2:    0089        ..      LSLS     r1,r1,#2
+        0x000006d4:    1809        ..      ADDS     r1,r1,r0
+        0x000006d6:    31ff        .1      ADDS     r1,r1,#0xff
+        0x000006d8:    3181        .1      ADDS     r1,r1,#0x81
+        0x000006da:    618a        .a      STR      r2,[r1,#0x18]
+        0x000006dc:    6841        Ah      LDR      r1,[r0,#4]
+        0x000006de:    2964        d)      CMP      r1,#0x64
+        0x000006e0:    d2d0        ..      BCS      0x684 ; spi_flash_boot + 196
+        0x000006e2:    6841        Ah      LDR      r1,[r0,#4]
+        0x000006e4:    1c49        I.      ADDS     r1,r1,#1
+        0x000006e6:    6041        A`      STR      r1,[r0,#4]
+        0x000006e8:    bdfe        ..      POP      {r1-r7,pc}
+        0x000006ea:    7a41        Az      LDRB     r1,[r0,#9]
+        0x000006ec:    2900        .)      CMP      r1,#0
+        0x000006ee:    d105        ..      BNE      0x6fc ; spi_flash_boot + 316
+        0x000006f0:    7a81        .z      LDRB     r1,[r0,#0xa]
+        0x000006f2:    2900        .)      CMP      r1,#0
+        0x000006f4:    d102        ..      BNE      0x6fc ; spi_flash_boot + 316
+        0x000006f6:    7ac1        .z      LDRB     r1,[r0,#0xb]
+        0x000006f8:    2900        .)      CMP      r1,#0
+        0x000006fa:    d00d        ..      BEQ      0x718 ; spi_flash_boot + 344
+        0x000006fc:    7ac1        .z      LDRB     r1,[r0,#0xb]
+        0x000006fe:    7a82        .z      LDRB     r2,[r0,#0xa]
+        0x00000700:    0212        ..      LSLS     r2,r2,#8
+        0x00000702:    4311        .C      ORRS     r1,r1,r2
+        0x00000704:    7a42        Bz      LDRB     r2,[r0,#9]
+        0x00000706:    7a00        .z      LDRB     r0,[r0,#8]
+        0x00000708:    0412        ..      LSLS     r2,r2,#16
+        0x0000070a:    0600        ..      LSLS     r0,r0,#24
+        0x0000070c:    4302        .C      ORRS     r2,r2,r0
+        0x0000070e:    4311        .C      ORRS     r1,r1,r2
+        0x00000710:    6121        !a      STR      r1,[r4,#0x10]
+        0x00000712:    6921        !i      LDR      r1,[r4,#0x10]
+        0x00000714:    4819        .H      LDR      r0,[pc,#100] ; [0x77c] = 0x10017000
+        0x00000716:    6001        .`      STR      r1,[r0,#0]
+        0x00000718:    2003        .       MOVS     r0,#3
+        0x0000071a:    7220         r      STRB     r0,[r4,#8]
+        0x0000071c:    4814        .H      LDR      r0,[pc,#80] ; [0x770] = 0x1001712c
+        0x0000071e:    2104        .!      MOVS     r1,#4
+        0x00000720:    6802        .h      LDR      r2,[r0,#0]
+        0x00000722:    0092        ..      LSLS     r2,r2,#2
+        0x00000724:    1812        ..      ADDS     r2,r2,r0
+        0x00000726:    6091        .`      STR      r1,[r2,#8]
+        0x00000728:    6801        .h      LDR      r1,[r0,#0]
+        0x0000072a:    e000        ..      B        0x72e ; spi_flash_boot + 366
+        0x0000072c:    e005        ..      B        0x73a ; spi_flash_boot + 378
+        0x0000072e:    2964        d)      CMP      r1,#0x64
+        0x00000730:    d2a5        ..      BCS      0x67e ; spi_flash_boot + 190
+        0x00000732:    6801        .h      LDR      r1,[r0,#0]
+        0x00000734:    1c49        I.      ADDS     r1,r1,#1
+        0x00000736:    6001        .`      STR      r1,[r0,#0]
+        0x00000738:    e7a1        ..      B        0x67e ; spi_flash_boot + 190
+        0x0000073a:    2000        .       MOVS     r0,#0
+        0x0000073c:    490e        .I      LDR      r1,[pc,#56] ; [0x778] = 0x10017558
+        0x0000073e:    6823        #h      LDR      r3,[r4,#0]
+        0x00000740:    1809        ..      ADDS     r1,r1,r0
+        0x00000742:    790a        .y      LDRB     r2,[r1,#4]
+        0x00000744:    490d        .I      LDR      r1,[pc,#52] ; [0x77c] = 0x10017000
+        0x00000746:    6809        .h      LDR      r1,[r1,#0]
+        0x00000748:    54ca        .T      STRB     r2,[r1,r3]
+        0x0000074a:    6821        !h      LDR      r1,[r4,#0]
+        0x0000074c:    1c49        I.      ADDS     r1,r1,#1
+        0x0000074e:    6021        !`      STR      r1,[r4,#0]
+        0x00000750:    1c40        @.      ADDS     r0,r0,#1
+        0x00000752:    28ff        .(      CMP      r0,#0xff
+        0x00000754:    d9f2        ..      BLS      0x73c ; spi_flash_boot + 380
+        0x00000756:    6820         h      LDR      r0,[r4,#0]
+        0x00000758:    6861        ah      LDR      r1,[r4,#4]
+        0x0000075a:    4288        .B      CMP      r0,r1
+        0x0000075c:    d38f        ..      BCC      0x67e ; spi_flash_boot + 190
+        0x0000075e:    60e7        .`      STR      r7,[r4,#0xc]
+        0x00000760:    e78d        ..      B        0x67e ; spi_flash_boot + 190
+    $d
+        0x00000762:    0000        ..      DCW    0
+        0x00000764:    40013000    .0.@    DCD    1073819648
+        0x00000768:    10017118    .q..    DCD    268529944
+        0x0000076c:    0000af02    ....    DCD    44802
+        0x00000770:    1001712c    ,q..    DCD    268529964
+        0x00000774:    10017014    .p..    DCD    268529684
+        0x00000778:    10017558    Xu..    DCD    268531032
+        0x0000077c:    10017000    .p..    DCD    268529664
+    $d.realdata
+    Region$$Table$$Base
+        0x00000780:    000007a0    ....    DCD    1952
+        0x00000784:    10017000    .p..    DCD    268529664
+        0x00000788:    00000014    ....    DCD    20
+        0x0000078c:    000000cc    ....    DCD    204
+        0x00000790:    000007b4    ....    DCD    1972
+        0x00000794:    10017014    .p..    DCD    268529684
+        0x00000798:    000008ac    ....    DCD    2220
+        0x0000079c:    000000e8    ....    DCD    232
+    Region$$Table$$Limit
+
+** Section #2 'RW' (SHT_PROGBITS) [SHF_ALLOC + SHF_WRITE]
+    Size   : 20 bytes (alignment 4)
+    Address: 0x10017000
+
+
+** Section #3 'RW' (SHT_NOBITS) [SHF_ALLOC + SHF_WRITE]
+    Size   : 2220 bytes (alignment 8)
+    Address: 0x10017014
+
+
+** Section #4 '.debug_abbrev' (SHT_PROGBITS)
+    Size   : 1476 bytes
+
+
+** Section #5 '.debug_frame' (SHT_PROGBITS)
+    Size   : 1052 bytes
+
+
+** Section #6 '.debug_info' (SHT_PROGBITS)
+    Size   : 10880 bytes
+
+
+** Section #7 '.debug_line' (SHT_PROGBITS)
+    Size   : 3096 bytes
+
+
+** Section #8 '.debug_loc' (SHT_PROGBITS)
+    Size   : 700 bytes
+
+
+** Section #9 '.debug_macinfo' (SHT_PROGBITS)
+    Size   : 9352 bytes
+
+
+** Section #10 '.debug_pubnames' (SHT_PROGBITS)
+    Size   : 502 bytes
+
+
+** Section #11 '.symtab' (SHT_SYMTAB)
+    Size   : 4512 bytes (alignment 4)
+    String table #12 '.strtab'
+    Last local symbol no. 170
+
+
+** Section #12 '.strtab' (SHT_STRTAB)
+    Size   : 4544 bytes
+
+
+** Section #13 '.note' (SHT_NOTE)
+    Size   : 28 bytes (alignment 4)
+
+
+** Section #14 '.comment' (SHT_PROGBITS)
+    Size   : 4492 bytes
+
+
+** Section #15 '.shstrtab' (SHT_STRTAB)
+    Size   : 144 bytes
+
+

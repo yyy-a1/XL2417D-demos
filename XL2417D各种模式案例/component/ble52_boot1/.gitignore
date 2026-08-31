@@ -1,0 +1,14 @@
+*.txt
+*.uvoptx
+*.html
+*.htm
+*.pdf
+#*.doc
+*.chm
+*.bin
+*.scvd
+*.bat
+*.thinkpad
+mdk/Listings/
+mdk/Objects/
+Xdebug/

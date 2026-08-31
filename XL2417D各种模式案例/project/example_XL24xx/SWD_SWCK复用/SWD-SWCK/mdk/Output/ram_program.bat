@@ -1,0 +1,1 @@
+Xincboot_tool.exe 0_ram.bin 1_ram_download.bin 0 0 0 0 1

@@ -1,0 +1,1741 @@
+Component: ARM Compiler 5.06 update 7 (build 960) Tool: armlink [4d3601]
+
+==============================================================================
+
+Section Cross References
+
+    system_it_xinc.o(i.BusFault_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.BusFault_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.BusFault_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.BusFault_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.BusFault_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.DebugMon_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.DebugMon_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.DebugMon_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.DebugMon_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.DebugMon_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.HardFault_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.HardFault_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.HardFault_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.HardFault_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.HardFault_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.HardFault_Handler_c) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.HardFault_Handler_c) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.HardFault_Handler_c) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.HardFault_Handler_c) refers to _printf_x.o(.ARM.Collect$$_printf_percent$$0000000C) for _printf_x
+    system_it_xinc.o(i.HardFault_Handler_c) refers to _printf_hex_int.o(.text) for _printf_longlong_hex
+    system_it_xinc.o(i.HardFault_Handler_c) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.HardFault_Handler_c) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.MemManage_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.MemManage_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.MemManage_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.MemManage_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.MemManage_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.NMI_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.NMI_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.NMI_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.NMI_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.NMI_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.PendSV_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.PendSV_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.PendSV_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.PendSV_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.PendSV_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.SVC_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.SVC_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.SVC_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.SVC_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.SVC_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_it_xinc.o(i.UsageFault_Handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    system_it_xinc.o(i.UsageFault_Handler) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    system_it_xinc.o(i.UsageFault_Handler) refers to _printf_str.o(.text) for _printf_str
+    system_it_xinc.o(i.UsageFault_Handler) refers to noretval__2printf.o(.text) for __2printf
+    system_it_xinc.o(i.UsageFault_Handler) refers to system_it_xinc.o(.constdata) for __func__
+    system_xinc.o(i.SystemInit) refers to system_xinc.o(i.WDT_ResetInit) for WDT_ResetInit
+    system_xinc.o(i.SystemInit) refers to system_xinc.o(i.set_vector) for set_vector
+    system_xinc.o(i._ttywrch) refers to system_xinc.o(ram_code) for sendchar
+    startup_xinc.o(STACK) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_xinc.o(HEAP) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_xinc.o(RESET) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_xinc.o(RESET) refers to startup_xinc.o(STACK) for __initial_sp
+    startup_xinc.o(RESET) refers to startup_xinc.o(.text) for Reset_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.NMI_Handler) for NMI_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.MemManage_Handler) for MemManage_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.BusFault_Handler) for BusFault_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.UsageFault_Handler) for UsageFault_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.SVC_Handler) for SVC_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.DebugMon_Handler) for DebugMon_Handler
+    startup_xinc.o(RESET) refers to system_it_xinc.o(i.PendSV_Handler) for PendSV_Handler
+    startup_xinc.o(RESET) refers to xl_drv_systick.o(i.SysTick_Handler) for SysTick_Handler
+    startup_xinc.o(RESET) refers to xl_drv_gpio.o(i.GPIO_Handler) for GPIO_Handler
+    startup_xinc.o(RESET) refers to xl_drv_rtc.o(i.RTC_Handler) for RTC_Handler
+    startup_xinc.o(RESET) refers to xl_drv_timer.o(i.TIMER0_Handler) for TIMER0_Handler
+    startup_xinc.o(RESET) refers to xl_drv_timer.o(i.TIMER1_Handler) for TIMER1_Handler
+    startup_xinc.o(RESET) refers to xl_drv_timer.o(i.TIMER2_Handler) for TIMER2_Handler
+    startup_xinc.o(RESET) refers to xl_drv_timer.o(i.TIMER3_Handler) for TIMER3_Handler
+    startup_xinc.o(RESET) refers to xl_drv_wdt.o(i.WDT_Handler) for WDT_Handler
+    startup_xinc.o(RESET) refers to xl_drv_uart.o(i.UART0_Handler) for UART0_Handler
+    startup_xinc.o(RESET) refers to xl_drv_uart.o(i.UART1_Handler) for UART1_Handler
+    startup_xinc.o(RESET) refers to xl24xx_rf_2_4g.o(ram_code) for RF24G_Handler
+    startup_xinc.o(RESET) refers to xl_drv_aotimer.o(i.AOTIMER0_Handler) for AOTIMER0_Handler
+    startup_xinc.o(RESET) refers to xl_drv_aotimer.o(i.AOTIMER1_Handler) for AOTIMER1_Handler
+    startup_xinc.o(.text) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_xinc.o(.text) refers to system_xinc.o(i.SystemInit) for SystemInit
+    startup_xinc.o(.text) refers to __main.o(!!!main) for __main
+    startup_xinc.o(.text) refers to system_it_xinc.o(i.HardFault_Handler_c) for HardFault_Handler_c
+    startup_xinc.o(.text) refers to startup_xinc.o(HEAP) for Heap_Mem
+    startup_xinc.o(.text) refers to startup_xinc.o(STACK) for Stack_Mem
+    main.o(i.Receiv_Data) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    main.o(i.Receiv_Data) refers to _printf_d.o(.ARM.Collect$$_printf_percent$$00000009) for _printf_d
+    main.o(i.Receiv_Data) refers to _printf_dec.o(.text) for _printf_int_dec
+    main.o(i.Receiv_Data) refers to _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) for _printf_s
+    main.o(i.Receiv_Data) refers to _printf_str.o(.text) for _printf_str
+    main.o(i.Receiv_Data) refers to xl24xx_rf_2_4g.o(ram_code) for rf_rx_event
+    main.o(i.Receiv_Data) refers to noretval__2printf.o(.text) for __2printf
+    main.o(i.Receiv_Data) refers to main.o(.bss) for rx_buff
+    main.o(i.Send_data) refers to xl24xx_rf_2_4g.o(ram_code) for rf_tx_event
+    main.o(i.Send_data) refers to noretval__2printf.o(.text) for __2printf
+    main.o(i.Send_data) refers to xl_drv_systick.o(i.delay_ms) for delay_ms
+    main.o(i.Send_data) refers to main.o(.data) for tx_data
+    main.o(i.app_uart_init) refers to xl_drv_gpio.o(i.xl_gpio_init) for xl_gpio_init
+    main.o(i.app_uart_init) refers to xl_drv_uart.o(i.xl_uart_init) for xl_uart_init
+    main.o(i.clock_init) refers to xl_drv_clock.o(i.xl_clock_init_cfg) for xl_clock_init_cfg
+    main.o(i.clock_init) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    main.o(i.clock_init) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    main.o(i.clock_init) refers to xl_drv_clock.o(.bss) for clock_cb
+    main.o(i.key_init) refers to xl_drv_gpio.o(i.xl_gpio_init) for xl_gpio_init
+    main.o(i.main) refers to main.o(i.clock_init) for clock_init
+    main.o(i.main) refers to main.o(i.app_uart_init) for app_uart_init
+    main.o(i.main) refers to main.o(i.key_init) for key_init
+    main.o(i.main) refers to xl24xx_rf_2_4g.o(i.rf24g_init) for rf24g_init
+    main.o(i.main) refers to userapp.o(i.rf_switch_mode) for rf_switch_mode
+    main.o(i.main) refers to main.o(i.Receiv_Data) for Receiv_Data
+    main.o(i.main) refers to main.o(i.Send_data) for Send_data
+    main.o(i.main) refers to main.o(.data) for gpio_intr_flag
+    main.o(ram_code) refers to main.o(.data) for intr_val
+    userapp.o(i.KeyScan) refers to xl_drv_gpio.o(i.xl_gpio_read_pin) for xl_gpio_read_pin
+    userapp.o(i.KeyScan) refers to userapp.o(.data) for gkeydata
+    userapp.o(i.KeyScanhandle) refers to userapp.o(i.KeyScan) for KeyScan
+    userapp.o(i.KeyScanhandle) refers to userapp.o(.data) for gkeydata
+    userapp.o(i.PackctMatchData) refers to userapp.o(.bss) for gRfBuffer
+    userapp.o(i.SleepHandler) refers to pwr.o(i.timer_stop) for timer_stop
+    userapp.o(i.SleepHandler) refers to xl_drv_pwr.o(i.xl_pwr_gpio_lightsleep_wake_config) for xl_pwr_gpio_lightsleep_wake_config
+    userapp.o(i.SleepHandler) refers to xl_drv_calib.o(i.xl_rc32k_soft_calib_disable) for xl_rc32k_soft_calib_disable
+    userapp.o(i.SleepHandler) refers to pwr.o(ram_code) for xl_mcu_sleep
+    userapp.o(i.SleepHandler) refers to xl_drv_calib.o(i.xl_rc32k_soft_calib_enable) for xl_rc32k_soft_calib_enable
+    userapp.o(i.SleepHandler) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    userapp.o(i.SleepHandler) refers to xl_drv_timer.o(i.xl_timer_set_value) for xl_timer_set_value
+    userapp.o(i.SleepHandler) refers to xl_drv_timer.o(i.xl_timer_start) for xl_timer_start
+    userapp.o(i.SleepHandler) refers to userapp.o(.data) for gkeydata
+    userapp.o(i.TxrxHandler) refers to userapp.o(i.rf_switch_mode) for rf_switch_mode
+    userapp.o(i.TxrxHandler) refers to userapp.o(i.PackctMatchData) for PackctMatchData
+    userapp.o(i.TxrxHandler) refers to xl24xx_rf_2_4g.o(ram_code) for rf_tx_event
+    userapp.o(i.TxrxHandler) refers to xl_drv_systick.o(i.delay_ms) for delay_ms
+    userapp.o(i.TxrxHandler) refers to xl24xx_rf_2_4g.o(i.RFAPIChannelNext) for RFAPIChannelNext
+    userapp.o(i.TxrxHandler) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    userapp.o(i.TxrxHandler) refers to userapp.o(.data) for RFbuf1
+    userapp.o(i.TxrxHandler) refers to userapp.o(.bss) for gRfBuffer
+    userapp.o(i.get_rollingcode) refers to xl_drv_fmc_spi.o(i.xl_unique_identification_read) for xl_unique_identification_read
+    userapp.o(i.get_rollingcode) refers to xl_drv_fmc_spi.o(ram_code) for xl_fmc_spi_flash_ruid
+    userapp.o(i.get_rollingcode) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    userapp.o(i.get_rollingcode) refers to userapp.o(.data) for gRoll
+    userapp.o(i.ledhandler) refers to xl_drv_gpio.o(i.xl_gpio_write_pin) for xl_gpio_write_pin
+    userapp.o(i.ledhandler) refers to userapp.o(.data) for RFbuf1
+    userapp.o(i.matchtimehanler) refers to userapp.o(i.rf_switch_mode) for rf_switch_mode
+    userapp.o(i.matchtimehanler) refers to userapp.o(.data) for gMatchTime
+    userapp.o(i.rf_switch_mode) refers to noretval__2printf.o(.text) for __2printf
+    userapp.o(i.rf_switch_mode) refers to xl24xx_rf_2_4g.o(i.set_rf_mode) for set_rf_mode
+    userapp.o(i.rf_switch_mode) refers to xl24xx_rf_2_4g.o(i.rf_set_channel) for rf_set_channel
+    userapp.o(i.rf_switch_mode) refers to xl24xx_rf_2_4g.o(i.rf_wr_cmd) for rf_wr_cmd
+    userapp.o(i.timer_init) refers to noretval__2printf.o(.text) for __2printf
+    userapp.o(i.timer_init) refers to xl_drv_timer.o(i.xl_timer_init) for xl_timer_init
+    userapp.o(i.timer_init) refers to xl_drv_timer.o(i.xl_timer_set_value) for xl_timer_set_value
+    userapp.o(i.timer_init) refers to xl_drv_timer.o(i.xl_timer_start) for xl_timer_start
+    xl24xx_rf_2_4g.o(i.RFAPIChannelNext) refers to xl24xx_rf_2_4g.o(i.set_rf_channel) for set_rf_channel
+    xl24xx_rf_2_4g.o(i.RFAPIChannelNext) refers to xl24xx_rf_2_4g.o(.data) for gChannelIndex
+    xl24xx_rf_2_4g.o(i.RFAPIChannelNext) refers to xl24xx_rf_2_4g.o(.constdata) for CHANNELTABLE1
+    xl24xx_rf_2_4g.o(i.bleWhitenStart) refers to xl24xx_rf_2_4g.o(i.reverseBits) for reverseBits
+    xl24xx_rf_2_4g.o(i.ble_crc) refers to xl24xx_rf_2_4g.o(i.reverseBits) for reverseBits
+    xl24xx_rf_2_4g.o(i.ble_whiten) refers to xl24xx_rf_2_4g.o(i.reverseBits) for reverseBits
+    xl24xx_rf_2_4g.o(i.reset_rf2_4g) refers to xl_drv_systick.o(i.delay_ms) for delay_ms
+    xl24xx_rf_2_4g.o(i.rf24g_config) refers to xl24xx_rf_2_4g.o(i.reset_rf2_4g) for reset_rf2_4g
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.rf24g_modem_init) for rf24g_modem_init
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.rf24g_config) for rf24g_config
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.freq_ctune) for freq_ctune
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_feature) for set_rf_feature
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_dynpd) for set_rf_dynpd
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_pipe_rx_payLen) for set_rf_pipe_rx_payLen
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_retr) for set_rf_retr
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_tx_addr_width) for set_rf_tx_addr_width
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_txaddr) for set_rf_txaddr
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_pipe0_rxaddr) for set_rf_pipe0_rxaddr
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_DR) for set_rf_DR
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_crc) for set_rf_crc
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_compatility_featue) for set_rf_compatility_featue
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_preamble) for set_rf_preamble
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_guard_woard) for set_rf_guard_woard
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_mode) for set_rf_mode
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_power) for set_rf_power
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.set_rf_en_pipe) for set_rf_en_pipe
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.rf_rc_calib) for rf_rc_calib
+    xl24xx_rf_2_4g.o(i.rf24g_init) refers to xl24xx_rf_2_4g.o(i.rf_ana24_set) for rf_ana24_set
+    xl24xx_rf_2_4g.o(i.rf_24g_callback) refers to xl24xx_rf_2_4g.o(.data) for rf24g_rx_irq_flag
+    xl24xx_rf_2_4g.o(i.rf_get_rssi) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    xl24xx_rf_2_4g.o(i.rf_rc_calib) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    xl24xx_rf_2_4g.o(i.rf_rc_calib) refers to xl24xx_rf_2_4g.o(.data) for calib_flag
+    xl24xx_rf_2_4g.o(i.rf_set_channel) refers to xl24xx_rf_2_4g.o(i.set_rf_channel) for set_rf_channel
+    xl24xx_rf_2_4g.o(i.rf_set_channel) refers to xl24xx_rf_2_4g.o(i.set_rf_afc) for set_rf_afc
+    xl24xx_rf_2_4g.o(i.set_rf_afc) refers to xl24xx_rf_2_4g.o(i.nop_cnt) for nop_cnt
+    xl24xx_rf_2_4g.o(i.set_rf_crc) refers to noretval__2printf.o(.text) for __2printf
+    xl24xx_rf_2_4g.o(ram_code) refers to xl24xx_rf_2_4g.o(i.rf_wr_cmd) for rf_wr_cmd
+    xl24xx_rf_2_4g.o(ram_code) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    xl24xx_rf_2_4g.o(ram_code) refers to xl_drv_gpio.o(i.xl_gpio_write_pin) for xl_gpio_write_pin
+    xl24xx_rf_2_4g.o(ram_code) refers to xl24xx_rf_2_4g.o(i.rf_24g_callback) for rf_24g_callback
+    xl24xx_rf_2_4g.o(ram_code) refers to xl24xx_rf_2_4g.o(i.nop_cnt) for nop_cnt
+    ringbuffer.o(i.ring_buffer_dequeue) refers to ringbuffer.o(i.ring_buffer_is_empty) for ring_buffer_is_empty
+    ringbuffer.o(i.ring_buffer_dequeue_arr) refers to ringbuffer.o(i.ring_buffer_is_empty) for ring_buffer_is_empty
+    ringbuffer.o(i.ring_buffer_dequeue_arr) refers to ringbuffer.o(i.ring_buffer_dequeue) for ring_buffer_dequeue
+    ringbuffer.o(i.ring_buffer_peek) refers to ringbuffer.o(i.ring_buffer_num_items) for ring_buffer_num_items
+    ringbuffer.o(i.ring_buffer_queue) refers to ringbuffer.o(i.ring_buffer_is_full) for ring_buffer_is_full
+    ringbuffer.o(i.ring_buffer_queue_arr) refers to ringbuffer.o(i.ring_buffer_queue) for ring_buffer_queue
+    xl_drv_clock.o(i.xl_clock_hfclk_in_get) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_16m) for xl_clock_set_osc32m_bbpll_16m
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to xl_drv_clock.o(i.xl_clock_set_osc32m) for xl_clock_set_osc32m
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_48m) for xl_clock_set_osc32m_bbpll_48m
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_64m) for xl_clock_set_osc32m_bbpll_64m
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    xl_drv_clock.o(i.xl_clock_hfclk_set) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_clock.o(i.xl_clock_hfclk_src_get) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_clock.o(i.xl_clock_init_cfg) refers to xl_drv_clock.o(i.xl_clock_hfclk_set) for xl_clock_hfclk_set
+    xl_drv_clock.o(i.xl_clock_init_cfg) refers to xl_drv_clock.o(i.xl_clock_lfclk_set) for xl_clock_lfclk_set
+    xl_drv_clock.o(i.xl_clock_init_cfg) refers to xl_drv_pwr.o(i.xl_pwr_vol_set) for xl_pwr_vol_set
+    xl_drv_clock.o(i.xl_clock_lfclk_in_get) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_clock.o(i.xl_clock_lfclk_set) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_clock.o(i.xl_clock_lfclk_src_get) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_clock.o(i.xl_clock_set_osc32m) refers to xl_drv_clock.o(i.xl_clock_bbpll_lock_delay) for xl_clock_bbpll_lock_delay
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_16m) refers to xl_drv_clock.o(i.xl_clock_bbpll_common_cfg) for xl_clock_bbpll_common_cfg
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_16m) refers to xl_drv_clock.o(i.xl_clock_bbpll_freq_cfg) for xl_clock_bbpll_freq_cfg
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_16m) refers to xl_drv_clock.o(i.xl_clock_bbpll_lock_delay) for xl_clock_bbpll_lock_delay
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_48m) refers to xl_drv_clock.o(i.xl_clock_bbpll_common_cfg) for xl_clock_bbpll_common_cfg
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_48m) refers to xl_drv_clock.o(i.xl_clock_bbpll_freq_cfg) for xl_clock_bbpll_freq_cfg
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_48m) refers to xl_drv_clock.o(i.xl_clock_bbpll_lock_delay) for xl_clock_bbpll_lock_delay
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_64m) refers to xl_drv_clock.o(i.xl_clock_bbpll_common_cfg) for xl_clock_bbpll_common_cfg
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_64m) refers to xl_drv_clock.o(i.xl_clock_bbpll_freq_cfg) for xl_clock_bbpll_freq_cfg
+    xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_64m) refers to xl_drv_clock.o(i.xl_clock_bbpll_lock_delay) for xl_clock_bbpll_lock_delay
+    xl_drv_clock.o(i.xl_clock_set_osc32m_div_16m) refers to xl_drv_clock.o(i.xl_clock_bbpll_lock_delay) for xl_clock_bbpll_lock_delay
+    xl_drv_clock.o(i.xl_systick_unit_get) refers to xl_drv_clock.o(.bss) for clock_cb
+    xl_drv_gpio.o(i.GPIO_Handler) refers to main.o(ram_code) for gpio_intr_callback
+    xl_drv_gpio.o(i.xl_gpio_init) refers to xl_drv_gpio.o(i.xl_gpio_mux_ctl) for xl_gpio_mux_ctl
+    xl_drv_gpio.o(i.xl_gpio_init) refers to xl_drv_gpio.o(i.xl_gpio_fun_sel) for xl_gpio_fun_sel
+    xl_drv_gpio.o(i.xl_gpio_init) refers to xl_drv_gpio.o(i.xl_gpio_direction_config) for xl_gpio_direction_config
+    xl_drv_gpio.o(i.xl_gpio_init) refers to xl_drv_gpio.o(i.xl_gpio_it_config) for xl_gpio_it_config
+    xl_drv_gpio.o(i.xl_gpio_init) refers to xl_drv_gpio.o(i.xl_gpio_pull_config) for xl_gpio_pull_config
+    xl_drv_pwr.o(i.xl_pwr_gpio_lightsleep_wake_config) refers to xl_drv_gpio.o(i.xl_gpio_init) for xl_gpio_init
+    xl_drv_pwr.o(i.xl_pwr_gpio_sleep_config) refers to xl_drv_gpio.o(i.xl_gpio_init) for xl_gpio_init
+    xl_drv_pwr.o(i.xl_pwr_pwrkey_deepsleep_wake_config) refers to xl_drv_gpio.o(i.xl_gpio_init) for xl_gpio_init
+    xl_drv_pwr.o(i.xl_pwr_sleep_init) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    xl_drv_pwr.o(i.xl_pwr_vol_set) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_pwr_ao_timer_pclk32m_Set) for xl_pwr_ao_timer_pclk32m_Set
+    xl_drv_pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_adc_wakeup) for xl_adc_wakeup
+    xl_drv_pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_adc_powerdown) for xl_adc_powerdown
+    xl_drv_pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_pwr_dcdc_close) for xl_pwr_dcdc_close
+    xl_drv_systick.o(i.SysTick_Handler) refers to xl_drv_systick.o(i.systick_callback) for systick_callback
+    xl_drv_systick.o(i.delay_ms) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    xl_drv_systick.o(i.delay_us) refers to xl_drv_clock.o(i.xl_systick_unit_get) for xl_systick_unit_get
+    xl_drv_timer.o(i.TIMER0_Handler) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.TIMER0_Handler) refers to xl_drv_timer.o(.data) for timer_n_callback
+    xl_drv_timer.o(i.TIMER1_Handler) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.TIMER1_Handler) refers to xl_drv_timer.o(.data) for timer_n_callback
+    xl_drv_timer.o(i.TIMER2_Handler) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.TIMER2_Handler) refers to xl_drv_timer.o(.data) for timer_n_callback
+    xl_drv_timer.o(i.TIMER3_Handler) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.TIMER3_Handler) refers to xl_drv_timer.o(.data) for timer_n_callback
+    xl_drv_timer.o(i.xl_timer_init) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.xl_timer_set_value) refers to xl_drv_timer.o(i.xl_timer_us_to_ticks) for xl_timer_us_to_ticks
+    xl_drv_timer.o(i.xl_timer_set_value) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.xl_timer_start) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.xl_timer_stop) refers to xl_drv_timer.o(.constdata) for timer_offset
+    xl_drv_timer.o(i.xl_timer_us_to_ticks) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    xl_drv_timer.o(.data) refers to xl_drv_timer.o(i.timer0_callback) for timer0_callback
+    xl_drv_timer.o(.data) refers to xl_drv_timer.o(i.timer1_callback) for timer1_callback
+    xl_drv_timer.o(.data) refers to xl_drv_timer.o(i.timer2_callback) for timer2_callback
+    xl_drv_timer.o(.data) refers to xl_drv_timer.o(i.timer3_callback) for timer3_callback
+    xl_drv_uart.o(i.UART0_Handler) refers to xl_drv_uart.o(i.uart_user_handler) for uart_user_handler
+    xl_drv_uart.o(i.UART1_Handler) refers to xl_drv_uart.o(i.uart_user_handler) for uart_user_handler
+    xl_drv_uart.o(i.uart_user_handler) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    xl_drv_uart.o(i.uart_user_handler) refers to _printf_d.o(.ARM.Collect$$_printf_percent$$00000009) for _printf_d
+    xl_drv_uart.o(i.uart_user_handler) refers to _printf_dec.o(.text) for _printf_int_dec
+    xl_drv_uart.o(i.uart_user_handler) refers to noretval__2printf.o(.text) for __2printf
+    xl_drv_uart.o(i.uart_user_handler) refers to xl_drv_uart.o(.constdata) for uart_offset
+    xl_drv_uart.o(i.uart_user_handler) refers to xl_drv_uart.o(.data) for uart_ctl_block
+    xl_drv_uart.o(i.xl_uart_ctl_block_reset) refers to xl_drv_uart.o(.data) for uart_ctl_block
+    xl_drv_uart.o(i.xl_uart_disable_rx_it) refers to xl_drv_uart.o(.constdata) for uart_offset
+    xl_drv_uart.o(i.xl_uart_enable_rx_it) refers to xl_drv_uart.o(.constdata) for uart_offset
+    xl_drv_uart.o(i.xl_uart_init) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_uart.o(i.xl_uart_init) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    xl_drv_uart.o(i.xl_uart_init) refers to xl_drv_uart.o(.constdata) for uart_offset
+    xl_drv_uart.o(i.xl_uart_register_receive_cb) refers to xl_drv_uart.o(.data) for uart_ctl_block
+    xl_drv_uart.o(i.xl_uart_send_byte) refers to xl_drv_uart.o(.constdata) for uart_offset
+    xl_drv_uart.o(i.xl_uart_send_data) refers to xl_drv_uart.o(i.xl_uart_send_byte) for xl_uart_send_byte
+    xl_drv_wdt.o(i.WDT_Handler) refers to noretval__2printf.o(.text) for __2printf
+    xl_drv_wdt.o(i.WDT_Handler) refers to xl_drv_wdt.o(i.xl_wdt_refresh) for xl_wdt_refresh
+    xl_drv_wdt.o(i.xl_ext32k_wdt_init) refers to xl_drv_wdt.o(.data) for reload_val
+    xl_drv_wdt.o(i.xl_wdt_init) refers to xl_drv_wdt.o(.data) for reload_val
+    xl_drv_wdt.o(i.xl_wdt_reload) refers to xl_drv_wdt.o(.data) for reload_val
+    xl_drv_aotimer.o(i.AOTIMER0_Handler) refers to xl_drv_aotimer.o(.constdata) for aotimer_offset
+    xl_drv_aotimer.o(i.AOTIMER0_Handler) refers to xl_drv_aotimer.o(.data) for aotimer_n_callback
+    xl_drv_aotimer.o(i.AOTIMER1_Handler) refers to xl_drv_aotimer.o(.constdata) for aotimer_offset
+    xl_drv_aotimer.o(i.AOTIMER1_Handler) refers to xl_drv_aotimer.o(.data) for aotimer_n_callback
+    xl_drv_aotimer.o(i.xl_aotimer_init) refers to xl_drv_aotimer.o(.data) for aotimer_rst_flag
+    xl_drv_aotimer.o(i.xl_aotimer_init) refers to xl_drv_aotimer.o(.constdata) for aotimer_offset
+    xl_drv_aotimer.o(i.xl_aotimer_set_value) refers to xl_drv_aotimer.o(i.xl_aotimer_us_to_ticks) for xl_aotimer_us_to_ticks
+    xl_drv_aotimer.o(i.xl_aotimer_set_value) refers to xl_drv_aotimer.o(.constdata) for aotimer_offset
+    xl_drv_aotimer.o(i.xl_aotimer_start) refers to xl_drv_aotimer.o(.constdata) for aotimer_offset
+    xl_drv_aotimer.o(i.xl_aotimer_stop) refers to xl_drv_aotimer.o(.constdata) for aotimer_offset
+    xl_drv_aotimer.o(i.xl_aotimer_us_to_ticks) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    xl_drv_aotimer.o(.data) refers to xl_drv_aotimer.o(i.aotimer0_callback) for aotimer0_callback
+    xl_drv_aotimer.o(.data) refers to xl_drv_aotimer.o(i.aotimer1_callback) for aotimer1_callback
+    xl_drv_calib.o(i.xl_flfclk_calcu) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_calib.o(i.xl_flfclk_calcu) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to _printf_d.o(.ARM.Collect$$_printf_percent$$00000009) for _printf_d
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to _printf_dec.o(.text) for _printf_int_dec
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to xl_drv_calib.o(i.xl_rc32k_calib_init) for xl_rc32k_calib_init
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to xl_drv_calib.o(i.xl_flfclk_calcu) for xl_flfclk_calcu
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to xl_drv_calib.o(i.xl_rc32k_freq_scope) for xl_rc32k_freq_scope
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to noretval__2printf.o(.text) for __2printf
+    xl_drv_calib.o(i.xl_rc32k_calib_by_hw) refers to xl_drv_calib.o(.data) for mid
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to _printf_d.o(.ARM.Collect$$_printf_percent$$00000009) for _printf_d
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to _printf_dec.o(.text) for _printf_int_dec
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to xl_drv_calib.o(i.xl_rc32k_calib_init) for xl_rc32k_calib_init
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to fflti.o(.text) for __aeabi_ui2f
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to fdiv.o(.text) for __aeabi_fdiv
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to fmul.o(x$fpl$fmul) for __aeabi_fmul
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to ffixui.o(.text) for __aeabi_f2uiz
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to noretval__2printf.o(.text) for __2printf
+    xl_drv_calib.o(i.xl_rc32k_calib_by_soft) refers to xl_drv_calib.o(.data) for mid
+    xl_drv_calib.o(i.xl_rc32k_calib_init) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_set) refers to xl_drv_clock.o(i.xl_clock_hfclk_in_get) for xl_clock_hfclk_in_get
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_set) refers to fflti.o(.text) for __aeabi_ui2f
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_set) refers to fdiv.o(.text) for __aeabi_fdiv
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_set) refers to fmul.o(x$fpl$fmul) for __aeabi_fmul
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_set) refers to ffixui.o(.text) for __aeabi_f2uiz
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_set) refers to xl_drv_calib.o(.data) for mid
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_start) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_start) refers to fflti.o(.text) for __aeabi_ui2f
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_start) refers to fdiv.o(.text) for __aeabi_fdiv
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_start) refers to ffixui.o(.text) for __aeabi_f2uiz
+    xl_drv_calib.o(i.xl_rc32k_soft_calib_start) refers to xl_drv_calib.o(.data) for mid
+    xl_drv_rtc.o(i.RTC_Handler) refers to xl_drv_calib.o(i.xl_rc32k_soft_calib_set) for xl_rc32k_soft_calib_set
+    xl_drv_rtc.o(i.RTC_Handler) refers to xl_drv_rtc.o(.data) for RTC_Intr_cb
+    xl_drv_rtc.o(i.xl_rtc_date_get) refers to xl_drv_rtc.o(i.__rtc_dateget) for __rtc_dateget
+    xl_drv_rtc.o(i.xl_rtc_init) refers to xl_drv_clock.o(i.xl_clock_lfclk_in_get) for xl_clock_lfclk_in_get
+    xl_drv_rtc.o(i.xl_rtc_init) refers to xl_drv_rtc.o(i.rtc_dateSet) for rtc_dateSet
+    xl_drv_rtc.o(i.xl_rtc_init) refers to xl_drv_rtc.o(i.xl_rtc_matchtime_set) for xl_rtc_matchtime_set
+    xl_drv_rtc.o(i.xl_rtc_init) refers to xl_drv_rtc.o(i.rtc_config_matchtimeit) for rtc_config_matchtimeit
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.T1_CMR_Callback) for T1_CMR_Callback
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.T2_CMR_Callback) for T2_CMR_Callback
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.T3_CMR_Callback) for T3_CMR_Callback
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.Sec_Callback) for Sec_Callback
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.Min_Callback) for Min_Callback
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.Hour_Callback) for Hour_Callback
+    xl_drv_rtc.o(.data) refers to xl_drv_rtc.o(i.Day_Callback) for Day_Callback
+    xl_drv_fmc_spi.o(i.flash_size_and_type_get) refers to xl_drv_fmc_spi.o(ram_code) for xl_fmc_spi_flash_rdid
+    xl_drv_fmc_spi.o(i.flash_size_and_type_get) refers to xl_drv_fmc_spi.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    xl_drv_fmc_spi.o(i.xl_adc_2v4_calibrate_read) refers to xl_drv_fmc_spi.o(i.flash_size_and_type_get) for flash_size_and_type_get
+    xl_drv_fmc_spi.o(i.xl_adc_2v4_calibrate_read) refers to xl_drv_fmc_spi.o(i.reverse_verif_is_true) for reverse_verif_is_true
+    xl_drv_fmc_spi.o(i.xl_adc_2v4_calibrate_read) refers to xl_drv_fmc_spi.o(i.extract32_16) for extract32_16
+    xl_drv_fmc_spi.o(i.xl_adc_2v4_calibrate_read) refers to xl_drv_fmc_spi.o(ram_code) for xl_fmc_spi_otp_read_page
+    xl_drv_fmc_spi.o(i.xl_unique_identification_read) refers to xl_drv_fmc_spi.o(i.flash_size_and_type_get) for flash_size_and_type_get
+    xl_drv_fmc_spi.o(i.xl_unique_identification_read) refers to xl_drv_fmc_spi.o(i.reverse_verif_is_true) for reverse_verif_is_true
+    xl_drv_fmc_spi.o(i.xl_unique_identification_read) refers to xl_drv_fmc_spi.o(i.extract32_16) for extract32_16
+    xl_drv_fmc_spi.o(i.xl_unique_identification_read) refers to xl_drv_fmc_spi.o(ram_code) for xl_fmc_spi_otp_read_page
+    pwr.o(i.DeepSleep_Demo) refers to pwr.o(i.system_sleep_init) for system_sleep_init
+    pwr.o(i.DeepSleep_Demo) refers to xl_drv_pwr.o(i.xl_pwr_pwrkey_init) for xl_pwr_pwrkey_init
+    pwr.o(i.DeepSleep_Demo) refers to xl_drv_pwr.o(i.xl_pwr_pwrkey_deepsleep_wake_config) for xl_pwr_pwrkey_deepsleep_wake_config
+    pwr.o(i.DeepSleep_Demo) refers to pwr.o(i.system_deepsleep_cfg) for system_deepsleep_cfg
+    pwr.o(i.DeepSleep_Demo) refers to xl_drv_pwr.o(ram_code) for xl_deep_sleep
+    pwr.o(i.Sleep_Demo) refers to xl_drv_calib.o(i.xl_rc32k_calib_by_soft) for xl_rc32k_calib_by_soft
+    pwr.o(i.Sleep_Demo) refers to pwr.o(i.sleep_init) for sleep_init
+    pwr.o(i.Sleep_Demo) refers to xl_drv_timer.o(i.xl_timer_set_value) for xl_timer_set_value
+    pwr.o(i.Sleep_Demo) refers to xl_drv_timer.o(i.xl_timer_start) for xl_timer_start
+    pwr.o(i.Sleep_Demo) refers to xl_drv_calib.o(i.xl_rc32k_soft_calib_disable) for xl_rc32k_soft_calib_disable
+    pwr.o(i.Sleep_Demo) refers to pwr.o(ram_code) for xl_mcu_sleep
+    pwr.o(i.Sleep_Demo) refers to xl_drv_timer.o(i.xl_timer_stop) for xl_timer_stop
+    pwr.o(i.Sleep_Demo) refers to xl_drv_calib.o(i.xl_rc32k_soft_calib_enable) for xl_rc32k_soft_calib_enable
+    pwr.o(i.Sleep_Demo) refers to xl_drv_systick.o(i.delay_ms) for delay_ms
+    pwr.o(i.sleep_init) refers to pwr.o(i.system_sleep_init) for system_sleep_init
+    pwr.o(i.sleep_init) refers to pwr.o(i.system_lightsleep_cfg) for system_lightsleep_cfg
+    pwr.o(i.sleep_init) refers to xl_drv_timer.o(i.xl_timer_init) for xl_timer_init
+    pwr.o(i.system_deepsleep_cfg) refers to xl_drv_systick.o(i.delay_us) for delay_us
+    pwr.o(i.system_sleep_init) refers to xl_drv_pwr.o(i.xl_pwr_gpio_sleep_config) for xl_pwr_gpio_sleep_config
+    pwr.o(i.timer_stop) refers to xl_drv_timer.o(i.xl_timer_stop) for xl_timer_stop
+    pwr.o(i.wakeup_timer_set) refers to xl_drv_aotimer.o(i.xl_aotimer_init) for xl_aotimer_init
+    pwr.o(i.wakeup_timer_set) refers to xl_drv_aotimer.o(i.xl_aotimer_set_value) for xl_aotimer_set_value
+    pwr.o(i.wakeup_timer_set) refers to xl_drv_aotimer.o(i.xl_aotimer_start) for xl_aotimer_start
+    pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_adc_powerdown) for xl_adc_powerdown
+    pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_pwr_dcdc_close) for xl_pwr_dcdc_close
+    pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_pwr_ao_timer_pclk32m_Set) for xl_pwr_ao_timer_pclk32m_Set
+    pwr.o(ram_code) refers to xl_drv_pwr.o(i.xl_adc_wakeup) for xl_adc_wakeup
+    __2printf.o(.text) refers to _printf_char_file.o(.text) for _printf_char_file
+    __2printf.o(.text) refers to system_xinc.o(.data) for __stdout
+    noretval__2printf.o(.text) refers to _printf_char_file.o(.text) for _printf_char_file
+    noretval__2printf.o(.text) refers to system_xinc.o(.data) for __stdout
+    __printf.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    _printf_str.o(.text) refers (Special) to _printf_char.o(.text) for _printf_cs_common
+    _printf_dec.o(.text) refers to rtudiv10.o(.text) for __rt_udiv10
+    _printf_dec.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_ll.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_ll.o(.text) refers to _printf_hex_ll.o(.constdata) for .constdata
+    _printf_hex_int.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_int.o(.text) refers to _printf_hex_int.o(.constdata) for .constdata
+    _printf_hex_int_ll.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_int_ll.o(.text) refers to _printf_hex_int_ll.o(.constdata) for .constdata
+    _printf_hex_ptr.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_ptr.o(.text) refers to _printf_hex_ptr.o(.constdata) for .constdata
+    _printf_hex_int_ptr.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_int_ptr.o(.text) refers to _printf_hex_int_ptr.o(.constdata) for .constdata
+    _printf_hex_ll_ptr.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_ll_ptr.o(.text) refers to _printf_hex_ll_ptr.o(.constdata) for .constdata
+    _printf_hex_int_ll_ptr.o(.text) refers to _printf_intcommon.o(.text) for _printf_int_common
+    _printf_hex_int_ll_ptr.o(.text) refers to _printf_hex_int_ll_ptr.o(.constdata) for .constdata
+    __printf_flags.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags.o(.text) refers to __printf_flags.o(.constdata) for .constdata
+    __printf_ss.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss.o(.text) refers to __printf_flags_ss.o(.constdata) for .constdata
+    __printf_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_flags_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_wp.o(.text) refers to __printf_flags_wp.o(.constdata) for .constdata
+    __printf_ss_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_ss_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss_wp.o(.text) refers to __printf_wp.o(i._is_digit) for _is_digit
+    __printf_flags_ss_wp.o(.text) refers to _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) for _printf_percent
+    __printf_flags_ss_wp.o(.text) refers to __printf_flags_ss_wp.o(.constdata) for .constdata
+    _printf_s.o(.ARM.Collect$$_printf_percent$$00000014) refers (Weak) to _printf_char.o(.text) for _printf_string
+    _printf_x.o(.ARM.Collect$$_printf_percent$$0000000C) refers (Weak) to _printf_hex_int.o(.text) for _printf_int_hex
+    _printf_d.o(.ARM.Collect$$_printf_percent$$00000009) refers (Weak) to _printf_dec.o(.text) for _printf_int_dec
+    _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000) refers (Special) to _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017) for _printf_percent_end
+    __main.o(!!!main) refers to __rtentry.o(.ARM.Collect$$rtentry$$00000000) for __rt_entry
+    fdiv.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    fdiv.o(.text) refers to fdiv.o(.constdata) for .constdata
+    fdiv.o(.constdata) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    ffixui.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    fflti.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    fmul.o(x$fpl$fmul) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for __rt_entry_li
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for __rt_entry_main
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000C) for __rt_entry_postli_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$00000009) for __rt_entry_postsh_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$00000002) for __rt_entry_presh_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry4.o(.ARM.Collect$$rtentry$$00000004) for __rt_entry_sh
+    aeabi_idiv0_sigfpe.o(.text) refers to rt_div0.o(.text) for __rt_div0
+    _printf_char.o(.text) refers (Weak) to _printf_str.o(.text) for _printf_str
+    _printf_char_file.o(.text) refers to _printf_char_common.o(.text) for _printf_char_common
+    _printf_char_file.o(.text) refers to system_xinc.o(i.ferror) for ferror
+    _printf_char_file.o(.text) refers to system_xinc.o(ram_code) for fputc
+    __rtentry2.o(.ARM.Collect$$rtentry$$00000008) refers to boardinit2.o(.text) for _platform_post_stackheap_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) refers to libinit.o(.ARM.Collect$$libinit$$00000000) for __rt_lib_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000B) refers to boardinit3.o(.text) for _platform_post_lib_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to main.o(i.main) for main
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to exit.o(.text) for exit
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$00000001) for .ARM.Collect$$rtentry$$00000001
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$00000008) for .ARM.Collect$$rtentry$$00000008
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for .ARM.Collect$$rtentry$$0000000A
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000B) for .ARM.Collect$$rtentry$$0000000B
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for .ARM.Collect$$rtentry$$0000000D
+    __rtentry4.o(.ARM.Collect$$rtentry$$00000004) refers to sys_stackheap_outer.o(.text) for __user_setup_stackheap
+    __rtentry4.o(.ARM.exidx) refers to __rtentry4.o(.ARM.Collect$$rtentry$$00000004) for .ARM.Collect$$rtentry$$00000004
+    rt_div0.o(.text) refers to defsig_fpe_outer.o(.text) for __rt_SIGFPE
+    _printf_char_common.o(.text) refers to __printf.o(.text) for __printf
+    sys_stackheap_outer.o(.text) refers to libspace.o(.text) for __user_perproc_libspace
+    sys_stackheap_outer.o(.text) refers to startup_xinc.o(.text) for __user_initial_stackheap
+    sys_stackheap_outer.o(__vectab_stack_and_reset_area) refers to tempstk.o(.text) for __temporary_stack_top
+    sys_stackheap_outer.o(__vectab_stack_and_reset_area) refers to __main.o(!!!main) for __main
+    exit.o(.text) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for __rt_exit
+    defsig_fpe_outer.o(.text) refers to defsig_fpe_inner.o(.text) for __rt_SIGFPE_inner
+    defsig_fpe_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_fpe_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002E) for __rt_lib_init_alloca_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002C) for __rt_lib_init_argv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001B) for __rt_lib_init_atexit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000021) for __rt_lib_init_clock_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000032) for __rt_lib_init_cpp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000030) for __rt_lib_init_exceptions_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000002) for __rt_lib_init_fp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001F) for __rt_lib_init_fp_trap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000023) for __rt_lib_init_getenv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000A) for __rt_lib_init_heap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000011) for __rt_lib_init_lc_collate_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000013) for __rt_lib_init_lc_ctype_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000015) for __rt_lib_init_lc_monetary_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000017) for __rt_lib_init_lc_numeric_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000019) for __rt_lib_init_lc_time_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000004) for __rt_lib_init_preinit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000E) for __rt_lib_init_rand_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000033) for __rt_lib_init_return
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001D) for __rt_lib_init_signal_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000025) for __rt_lib_init_stdio_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000C) for __rt_lib_init_user_alloc_1
+    libspace.o(.text) refers to libspace.o(.bss) for __libspace_start
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for .ARM.Collect$$rtexit$$00000000
+    rt_raise.o(.text) refers to __raise.o(.text) for __raise
+    rt_raise.o(.text) refers to system_xinc.o(i._sys_exit) for _sys_exit
+    defsig_exit.o(.text) refers to system_xinc.o(i._sys_exit) for _sys_exit
+    defsig_fpe_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    libinit2.o(.ARM.Collect$$libinit$$00000010) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000012) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000014) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000016) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000018) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000026) refers to argv_veneer.o(.text) for __ARM_argv_veneer
+    libinit2.o(.ARM.Collect$$libinit$$00000027) refers to argv_veneer.o(.text) for __ARM_argv_veneer
+    rtexit2.o(.ARM.Collect$$rtexit$$00000003) refers to libshutdown.o(.ARM.Collect$$libshutdown$$00000000) for __rt_lib_shutdown
+    rtexit2.o(.ARM.Collect$$rtexit$$00000004) refers to system_xinc.o(i._sys_exit) for _sys_exit
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000001) for .ARM.Collect$$rtexit$$00000001
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for .ARM.Collect$$rtexit$$00000003
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for .ARM.Collect$$rtexit$$00000004
+    __raise.o(.text) refers to defsig.o(CL$$defsig) for __default_signal_handler
+    defsig_general.o(.text) refers to system_xinc.o(i._ttywrch) for _ttywrch
+    defsig.o(CL$$defsig) refers to defsig_fpe_inner.o(.text) for __rt_SIGFPE_inner
+    defsig.o(CL$$defsig) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    _get_argv_nomalloc.o(.text) refers (Special) to hrguard.o(.text) for __heap_region$guard
+    _get_argv_nomalloc.o(.text) refers to defsig_rtmem_outer.o(.text) for __rt_SIGRTMEM
+    _get_argv_nomalloc.o(.text) refers to sys_command.o(.text) for _sys_command_string
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000004) for __rt_lib_shutdown_cpp_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000002) for __rt_lib_shutdown_fini_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000009) for __rt_lib_shutdown_fp_trap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000011) for __rt_lib_shutdown_heap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000012) for __rt_lib_shutdown_return
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C) for __rt_lib_shutdown_signal_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000006) for __rt_lib_shutdown_stdio_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000E) for __rt_lib_shutdown_user_alloc_1
+    sys_command.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_command.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    defsig_abrt_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtred_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtmem_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtmem_outer.o(.text) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    defsig_rtmem_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_rtmem_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    defsig_stak_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_pvfn_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_cppl_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_segv_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_other.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing system_it_xinc.o(.emb_text), (8 bytes).
+    Removing system_it_xinc.o(i.HardFault_Handler), (20 bytes).
+    Removing system_xinc.o(.emb_text), (8 bytes).
+    Removing system_xinc.o(i._ttywrch), (12 bytes).
+    Removing system_xinc.o(.constdata), (30 bytes).
+    Removing main.o(.emb_text), (8 bytes).
+    Removing main.o(.constdata), (30 bytes).
+    Removing userapp.o(.emb_text), (8 bytes).
+    Removing userapp.o(i.KeyScan), (124 bytes).
+    Removing userapp.o(i.KeyScanhandle), (108 bytes).
+    Removing userapp.o(i.PackctMatchData), (48 bytes).
+    Removing userapp.o(i.SleepHandler), (316 bytes).
+    Removing userapp.o(i.TxrxHandler), (504 bytes).
+    Removing userapp.o(i.delayus), (14 bytes).
+    Removing userapp.o(i.get_rollingcode), (132 bytes).
+    Removing userapp.o(i.ledhandler), (108 bytes).
+    Removing userapp.o(i.matchtimehanler), (64 bytes).
+    Removing userapp.o(i.timer_init), (216 bytes).
+    Removing userapp.o(.bss), (16 bytes).
+    Removing userapp.o(.constdata), (30 bytes).
+    Removing userapp.o(.data), (35 bytes).
+    Removing xl24xx_rf_2_4g.o(.emb_text), (8 bytes).
+    Removing xl24xx_rf_2_4g.o(i.RFAPIChannelNext), (76 bytes).
+    Removing xl24xx_rf_2_4g.o(i.bleWhitenStart), (48 bytes).
+    Removing xl24xx_rf_2_4g.o(i.ble_crc), (162 bytes).
+    Removing xl24xx_rf_2_4g.o(i.ble_whiten), (66 bytes).
+    Removing xl24xx_rf_2_4g.o(i.reverseBits), (44 bytes).
+    Removing xl24xx_rf_2_4g.o(i.rf24g_sleep), (24 bytes).
+    Removing xl24xx_rf_2_4g.o(i.rf_2M_config), (336 bytes).
+    Removing xl24xx_rf_2_4g.o(i.rf_get_rssi), (656 bytes).
+    Removing xl24xx_rf_2_4g.o(i.rf_rssi_init), (132 bytes).
+    Removing xl24xx_rf_2_4g.o(i.set_rf_enaa), (44 bytes).
+    Removing xl24xx_rf_2_4g.o(.bss), (256 bytes).
+    Removing xl24xx_rf_2_4g.o(.constdata), (36 bytes).
+    Removing ringbuffer.o(i.ring_buffer_create), (30 bytes).
+    Removing ringbuffer.o(i.ring_buffer_dequeue), (44 bytes).
+    Removing ringbuffer.o(i.ring_buffer_dequeue_arr), (50 bytes).
+    Removing ringbuffer.o(i.ring_buffer_peek), (42 bytes).
+    Removing ringbuffer.o(i.ring_buffer_queue), (48 bytes).
+    Removing ringbuffer.o(i.ring_buffer_queue_arr), (28 bytes).
+    Removing xl_drv_clock.o(.emb_text), (8 bytes).
+    Removing xl_drv_clock.o(i.xl_clock_hfclk_src_get), (12 bytes).
+    Removing xl_drv_clock.o(i.xl_clock_lfclk_in_get), (12 bytes).
+    Removing xl_drv_clock.o(i.xl_clock_lfclk_src_get), (12 bytes).
+    Removing xl_drv_clock.o(i.xl_clock_set_osc32m_div_16m), (140 bytes).
+    Removing xl_drv_clock.o(.constdata), (30 bytes).
+    Removing xl_drv_gpio.o(.emb_text), (8 bytes).
+    Removing xl_drv_gpio.o(i.gpio_intr_callback), (2 bytes).
+    Removing xl_drv_gpio.o(i.xl_gpio_read_pin), (44 bytes).
+    Removing xl_drv_gpio.o(i.xl_gpio_toggle_pin), (72 bytes).
+    Removing xl_drv_gpio.o(.constdata), (30 bytes).
+    Removing xl_drv_pwr.o(.emb_text), (8 bytes).
+    Removing xl_drv_pwr.o(i.xl_adc_powerdown), (24 bytes).
+    Removing xl_drv_pwr.o(i.xl_adc_wakeup), (24 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_ao_timer_pclk32m_Set), (28 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_dcdc_close), (84 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_dcdc_init), (36 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_dcdc_open), (144 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_gpio_lightsleep_wake_config), (100 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_gpio_sleep_config), (136 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_pwrkey_deepsleep_wake_config), (368 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_pwrkey_init), (92 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_pwrkey_toggle_pin), (292 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_pwrkey_write_pin), (288 bytes).
+    Removing xl_drv_pwr.o(i.xl_pwr_sleep_init), (136 bytes).
+    Removing xl_drv_pwr.o(ram_code), (1868 bytes).
+    Removing xl_drv_pwr.o(.constdata), (30 bytes).
+    Removing xl_drv_systick.o(.emb_text), (8 bytes).
+    Removing xl_drv_systick.o(.constdata), (30 bytes).
+    Removing xl_drv_timer.o(.emb_text), (8 bytes).
+    Removing xl_drv_timer.o(i.xl_timer_init), (460 bytes).
+    Removing xl_drv_timer.o(i.xl_timer_set_value), (72 bytes).
+    Removing xl_drv_timer.o(i.xl_timer_start), (92 bytes).
+    Removing xl_drv_timer.o(i.xl_timer_stop), (44 bytes).
+    Removing xl_drv_timer.o(i.xl_timer_us_to_ticks), (600 bytes).
+    Removing xl_drv_uart.o(.emb_text), (8 bytes).
+    Removing xl_drv_uart.o(i.xl_uart_ctl_block_reset), (20 bytes).
+    Removing xl_drv_uart.o(i.xl_uart_disable_rx_it), (48 bytes).
+    Removing xl_drv_uart.o(i.xl_uart_enable_rx_it), (44 bytes).
+    Removing xl_drv_uart.o(i.xl_uart_register_receive_cb), (12 bytes).
+    Removing xl_drv_uart.o(i.xl_uart_send_byte), (60 bytes).
+    Removing xl_drv_uart.o(i.xl_uart_send_data), (28 bytes).
+    Removing xl_drv_uart.o(.bss), (128 bytes).
+    Removing xl_drv_wdt.o(.emb_text), (8 bytes).
+    Removing xl_drv_wdt.o(i.xl_ext32k_wdt_init), (144 bytes).
+    Removing xl_drv_wdt.o(i.xl_ext32k_wdt_start), (48 bytes).
+    Removing xl_drv_wdt.o(i.xl_wdt_init), (176 bytes).
+    Removing xl_drv_wdt.o(i.xl_wdt_reload), (80 bytes).
+    Removing xl_drv_wdt.o(i.xl_wdt_start), (76 bytes).
+    Removing xl_drv_wdt.o(i.xl_wdt_stop), (24 bytes).
+    Removing xl_drv_wdt.o(.constdata), (30 bytes).
+    Removing xl_drv_wdt.o(.data), (1 bytes).
+    Removing xl_drv_fmc_spi_dma.o(.emb_text), (8 bytes).
+    Removing xl_drv_fmc_spi_dma.o(.constdata), (30 bytes).
+    Removing xl_drv_aotimer.o(.emb_text), (8 bytes).
+    Removing xl_drv_aotimer.o(i.xl_aotimer_init), (260 bytes).
+    Removing xl_drv_aotimer.o(i.xl_aotimer_set_value), (68 bytes).
+    Removing xl_drv_aotimer.o(i.xl_aotimer_start), (120 bytes).
+    Removing xl_drv_aotimer.o(i.xl_aotimer_stop), (44 bytes).
+    Removing xl_drv_aotimer.o(i.xl_aotimer_us_to_ticks), (26 bytes).
+    Removing xl_drv_calib.o(.emb_text), (8 bytes).
+    Removing xl_drv_calib.o(i.xl_flfclk_calcu), (216 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_calib_by_hw), (324 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_calib_by_soft), (456 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_calib_init), (460 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_freq_scope), (38 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_soft_calib_disable), (52 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_soft_calib_enable), (68 bytes).
+    Removing xl_drv_calib.o(i.xl_rc32k_soft_calib_start), (252 bytes).
+    Removing xl_drv_calib.o(.constdata), (30 bytes).
+    Removing xl_drv_rtc.o(.emb_text), (8 bytes).
+    Removing xl_drv_rtc.o(i.__rtc_dateget), (72 bytes).
+    Removing xl_drv_rtc.o(i.rtc_config_matchtimeit), (176 bytes).
+    Removing xl_drv_rtc.o(i.rtc_dateSet), (96 bytes).
+    Removing xl_drv_rtc.o(i.xl_rtc_date_get), (12 bytes).
+    Removing xl_drv_rtc.o(i.xl_rtc_init), (376 bytes).
+    Removing xl_drv_rtc.o(i.xl_rtc_matchtime_set), (112 bytes).
+    Removing xl_drv_rtc.o(i.xl_rtc_start), (28 bytes).
+    Removing xl_drv_rtc.o(i.xl_rtc_stop), (28 bytes).
+    Removing xl_drv_rtc.o(.constdata), (30 bytes).
+    Removing xl_drv_fmc_spi.o(.emb_text), (8 bytes).
+    Removing xl_drv_fmc_spi.o(i.extract32_16), (16 bytes).
+    Removing xl_drv_fmc_spi.o(i.flash_size_and_type_get), (104 bytes).
+    Removing xl_drv_fmc_spi.o(i.reverse_verif_is_true), (16 bytes).
+    Removing xl_drv_fmc_spi.o(i.xl_adc_2v4_calibrate_read), (200 bytes).
+    Removing xl_drv_fmc_spi.o(i.xl_unique_identification_read), (280 bytes).
+    Removing xl_drv_fmc_spi.o(ram_code), (156 bytes).
+    Removing xl_drv_fmc_spi.o(.constdata), (30 bytes).
+    Removing pwr.o(.emb_text), (8 bytes).
+    Removing pwr.o(i.DeepSleep_Demo), (36 bytes).
+    Removing pwr.o(i.Sleep_Demo), (84 bytes).
+    Removing pwr.o(i.sleep_init), (34 bytes).
+    Removing pwr.o(i.system_deepsleep_cfg), (76 bytes).
+    Removing pwr.o(i.system_lightsleep_cfg), (68 bytes).
+    Removing pwr.o(i.system_sleep_init), (36 bytes).
+    Removing pwr.o(i.timer_stop), (12 bytes).
+    Removing pwr.o(i.wakeup_timer_set), (60 bytes).
+    Removing pwr.o(ram_code), (524 bytes).
+    Removing pwr.o(.constdata), (30 bytes).
+    Removing ringbuffer.o(i.ring_buffer_is_empty), (18 bytes).
+    Removing ringbuffer.o(i.ring_buffer_is_full), (30 bytes).
+    Removing ringbuffer.o(i.ring_buffer_num_items), (16 bytes).
+    Removing xl_drv_fmc_spi.o(i.__ARM_common_switch8), (28 bytes).
+
+143 unused section(s) (total 15522 bytes) removed from the image.
+
+==============================================================================
+
+Adding Veneers to the image
+
+    Adding TT veneer (12 bytes, Long) for call to 'rf_wr_cmd' from xl24xx_rf_2_4g.o(ram_code).
+    Adding TT veneer (12 bytes, Long) for call to 'delay_us' from xl24xx_rf_2_4g.o(ram_code).
+    Adding TT veneer (12 bytes, Long) for call to 'xl_gpio_write_pin' from xl24xx_rf_2_4g.o(ram_code).
+    Adding TT veneer (12 bytes, Long) for call to 'rf_24g_callback' from xl24xx_rf_2_4g.o(ram_code).
+    Adding TT veneer (12 bytes, Long) for call to 'nop_cnt' from xl24xx_rf_2_4g.o(ram_code).
+    Adding TT veneer (12 bytes, Long) for call to 'gpio_intr_callback' from xl_drv_gpio.o(i.GPIO_Handler).
+    Adding TT veneer (12 bytes, Long) for call to 'rf_rx_event' from main.o(i.Receiv_Data).
+    Adding TT veneer (12 bytes, Long) for call to '__aeabi_memclr' from main.o(i.Receiv_Data).
+    Adding TT veneer (12 bytes, Long) for call to 'rf_tx_event' from main.o(i.Send_data).
+    Adding TT veneer (12 bytes, Long) for call to '__aeabi_uidivmod' from main.o(i.clock_init).
+
+10 Veneer(s) (total 120 bytes) added to the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardshut.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit1.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit3.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit2.o ABSOLUTE
+    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_zi.o ABSOLUTE
+    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_copy.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry2.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry4.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit2.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  rt_div0.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  aeabi_idiv0.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  aeabi_idiv0_sigfpe.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  rt_raise.o ABSOLUTE
+    ../clib/angel/scatterp.s                 0x00000000   Number         0  __scatter.o ABSOLUTE
+    ../clib/angel/startup.s                  0x00000000   Number         0  __main.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  sys_stackheap_outer.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  tempstk.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  libspace.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  indicate_semi.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  use_no_semi.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_command.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  _get_argv_nomalloc.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  no_argv.o ABSOLUTE
+    ../clib/division.c                       0x00000000   Number         0  rtudiv10.o ABSOLUTE
+    ../clib/division.s                       0x00000000   Number         0  aeabi_sdiv.o ABSOLUTE
+    ../clib/division.s                       0x00000000   Number         0  aeabi_sdiv_div0.o ABSOLUTE
+    ../clib/heapalloc.c                      0x00000000   Number         0  hrguard.o ABSOLUTE
+    ../clib/heapaux.c                        0x00000000   Number         0  heapauxi.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit2.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libshutdown2.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libshutdown.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_flags.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_int_ll_ptr.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_dec.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_str.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_ll_ptr.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_int_ptr.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_ptr.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_int_ll.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  noretval__2printf.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __2printf.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_int.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_intcommon.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_char_common.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_char.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_char_file.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_nopercent.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  _printf_hex_ll.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_ss_wp.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_flags_ss_wp.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_flags_wp.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_wp.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_flags_ss.o ABSOLUTE
+    ../clib/printf.c                         0x00000000   Number         0  __printf_ss.o ABSOLUTE
+    ../clib/printf_percent.s                 0x00000000   Number         0  _printf_percent.o ABSOLUTE
+    ../clib/printf_percent.s                 0x00000000   Number         0  _printf_x.o ABSOLUTE
+    ../clib/printf_percent.s                 0x00000000   Number         0  _printf_d.o ABSOLUTE
+    ../clib/printf_percent.s                 0x00000000   Number         0  _printf_percent_end.o ABSOLUTE
+    ../clib/printf_percent.s                 0x00000000   Number         0  _printf_s.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_outer.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_exit.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_outer.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_formal.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_stak_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_other.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtred_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_pvfn_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_cppl_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_segv_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_general.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  __raise.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_abrt_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_formal.o ABSOLUTE
+    ../clib/signal.s                         0x00000000   Number         0  defsig.o ABSOLUTE
+    ../clib/stdlib.c                         0x00000000   Number         0  exit.o ABSOLUTE
+    ../fplib/cfplib/fdiv.c                   0x00000000   Number         0  fdiv.o ABSOLUTE
+    ../fplib/cfplib/ffix.c                   0x00000000   Number         0  ffixui.o ABSOLUTE
+    ../fplib/cfplib/fflt.c                   0x00000000   Number         0  fflti.o ABSOLUTE
+    ../fplib/cfplib/fpinit.c                 0x00000000   Number         0  fpinit.o ABSOLUTE
+    ../fplib/fmul6m.s                        0x00000000   Number         0  fmul.o ABSOLUTE
+    ../fplib/usenofp.s                       0x00000000   Number         0  usenofp.o ABSOLUTE
+    ..\..\..\..\..\component\rf24\Drivers\XL24xx_rf_2_4g\XL24xx_rf_2_4g.c 0x00000000   Number         0  xl24xx_rf_2_4g.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\system_it_xinc.c 0x00000000   Number         0  system_it_xinc.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\system_xinc.c 0x00000000   Number         0  system_xinc.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\Startup\xl24xx\startup_xinc.s 0x00000000   Number         0  startup_xinc.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\ringbuffer.c 0x00000000   Number         0  ringbuffer.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_aotimer.c 0x00000000   Number         0  xl_drv_aotimer.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_calib.c 0x00000000   Number         0  xl_drv_calib.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_clock.c 0x00000000   Number         0  xl_drv_clock.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_fmc_spi.c 0x00000000   Number         0  xl_drv_fmc_spi.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_fmc_spi_dma.c 0x00000000   Number         0  xl_drv_fmc_spi_dma.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_gpio.c 0x00000000   Number         0  xl_drv_gpio.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_pwr.c 0x00000000   Number         0  xl_drv_pwr.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_rtc.c 0x00000000   Number         0  xl_drv_rtc.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_systick.c 0x00000000   Number         0  xl_drv_systick.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_timer.c 0x00000000   Number         0  xl_drv_timer.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_uart.c 0x00000000   Number         0  xl_drv_uart.o ABSOLUTE
+    ..\..\..\..\..\component\xl24xx_drivers\Drivers\xl_driver\xl_drv_wdt.c 0x00000000   Number         0  xl_drv_wdt.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\rf24\\Drivers\\XL24xx_rf_2_4g\\XL24xx_rf_2_4g.c 0x00000000   Number         0  xl24xx_rf_2_4g.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\Startup\\system_it_xinc.c 0x00000000   Number         0  system_it_xinc.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\Startup\\system_xinc.c 0x00000000   Number         0  system_xinc.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_aotimer.c 0x00000000   Number         0  xl_drv_aotimer.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_calib.c 0x00000000   Number         0  xl_drv_calib.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_clock.c 0x00000000   Number         0  xl_drv_clock.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_fmc_spi.c 0x00000000   Number         0  xl_drv_fmc_spi.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_fmc_spi_dma.c 0x00000000   Number         0  xl_drv_fmc_spi_dma.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_gpio.c 0x00000000   Number         0  xl_drv_gpio.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_pwr.c 0x00000000   Number         0  xl_drv_pwr.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_rtc.c 0x00000000   Number         0  xl_drv_rtc.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_systick.c 0x00000000   Number         0  xl_drv_systick.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_timer.c 0x00000000   Number         0  xl_drv_timer.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_uart.c 0x00000000   Number         0  xl_drv_uart.o ABSOLUTE
+    ..\\..\\..\\..\\..\\component\\xl24xx_drivers\\Drivers\\xl_driver\\xl_drv_wdt.c 0x00000000   Number         0  xl_drv_wdt.o ABSOLUTE
+    ..\\app\\src\\main.c                     0x00000000   Number         0  main.o ABSOLUTE
+    ..\\app\\src\\pwr.c                      0x00000000   Number         0  pwr.o ABSOLUTE
+    ..\\app\\src\\userapp.c                  0x00000000   Number         0  userapp.o ABSOLUTE
+    ..\app\src\main.c                        0x00000000   Number         0  main.o ABSOLUTE
+    ..\app\src\pwr.c                         0x00000000   Number         0  pwr.o ABSOLUTE
+    ..\app\src\userapp.c                     0x00000000   Number         0  userapp.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    .text                                    0x10000100   Section      346  aeabi_sdiv.o(.text)
+    ram_code                                 0x10000298   Section        0  system_xinc.o(ram_code)
+    ram_code                                 0x100002c8   Section        0  main.o(ram_code)
+    ram_code                                 0x100002dc   Section        0  xl24xx_rf_2_4g.o(ram_code)
+    .data                                    0x10000448   Section        4  system_xinc.o(.data)
+    .data                                    0x10000450   Section       56  main.o(.data)
+    tx_data                                  0x10000468   Data          32  main.o(.data)
+    .data                                    0x10000488   Section       12  xl24xx_rf_2_4g.o(.data)
+    calib_flag                               0x10000490   Data           1  xl24xx_rf_2_4g.o(.data)
+    gChannelIndex                            0x10000491   Data           1  xl24xx_rf_2_4g.o(.data)
+    gRFChnl                                  0x10000492   Data           2  xl24xx_rf_2_4g.o(.data)
+    .data                                    0x10000494   Section       16  xl_drv_timer.o(.data)
+    .data                                    0x100004a4   Section        4  xl_drv_uart.o(.data)
+    .data                                    0x100004a8   Section       12  xl_drv_aotimer.o(.data)
+    aotimer_rst_flag                         0x100004a8   Data           1  xl_drv_aotimer.o(.data)
+    .data                                    0x100004b4   Section        4  xl_drv_calib.o(.data)
+    mid                                      0x100004b4   Data           4  xl_drv_calib.o(.data)
+    .data                                    0x100004b8   Section       32  xl_drv_rtc.o(.data)
+    .bss                                     0x100004d8   Section      160  main.o(.bss)
+    .bss                                     0x10000578   Section       16  xl_drv_clock.o(.bss)
+    .bss                                     0x10000588   Section       96  libspace.o(.bss)
+    HEAP                                     0x100005e8   Section        0  startup_xinc.o(HEAP)
+    STACK                                    0x100005e8   Section     4096  startup_xinc.o(STACK)
+    Heap_Mem                                 0x100005e8   Data           0  startup_xinc.o(HEAP)
+    Stack_Mem                                0x100005e8   Data        4096  startup_xinc.o(STACK)
+    __initial_sp                             0x100015e8   Data           0  startup_xinc.o(STACK)
+    RESET                                    0x11001000   Section      192  startup_xinc.o(RESET)
+    !!!main                                  0x110010c0   Section        8  __main.o(!!!main)
+    !!!scatter                               0x110010c8   Section       60  __scatter.o(!!!scatter)
+    !!handler_copy                           0x11001104   Section       26  __scatter_copy.o(!!handler_copy)
+    !!handler_zi                             0x11001120   Section       28  __scatter_zi.o(!!handler_zi)
+    .ARM.Collect$$_printf_percent$$00000000  0x1100113c   Section        2  _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000)
+    .ARM.Collect$$_printf_percent$$00000009  0x1100113e   Section       10  _printf_d.o(.ARM.Collect$$_printf_percent$$00000009)
+    .ARM.Collect$$_printf_percent$$0000000C  0x11001148   Section       10  _printf_x.o(.ARM.Collect$$_printf_percent$$0000000C)
+    .ARM.Collect$$_printf_percent$$00000014  0x11001152   Section       10  _printf_s.o(.ARM.Collect$$_printf_percent$$00000014)
+    .ARM.Collect$$_printf_percent$$00000017  0x1100115c   Section        4  _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017)
+    .ARM.Collect$$libinit$$00000000          0x11001160   Section        2  libinit.o(.ARM.Collect$$libinit$$00000000)
+    .ARM.Collect$$libinit$$00000002          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000002)
+    .ARM.Collect$$libinit$$00000004          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000004)
+    .ARM.Collect$$libinit$$0000000A          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    .ARM.Collect$$libinit$$0000000C          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000C)
+    .ARM.Collect$$libinit$$0000000E          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000E)
+    .ARM.Collect$$libinit$$00000011          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    .ARM.Collect$$libinit$$00000013          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    .ARM.Collect$$libinit$$00000015          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    .ARM.Collect$$libinit$$00000017          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    .ARM.Collect$$libinit$$00000019          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    .ARM.Collect$$libinit$$0000001B          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    .ARM.Collect$$libinit$$0000001D          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    .ARM.Collect$$libinit$$0000001F          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    .ARM.Collect$$libinit$$00000021          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    .ARM.Collect$$libinit$$00000023          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000023)
+    .ARM.Collect$$libinit$$00000025          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000025)
+    .ARM.Collect$$libinit$$0000002C          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    .ARM.Collect$$libinit$$0000002E          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    .ARM.Collect$$libinit$$00000030          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000030)
+    .ARM.Collect$$libinit$$00000032          0x11001162   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000032)
+    .ARM.Collect$$libinit$$00000033          0x11001162   Section        2  libinit2.o(.ARM.Collect$$libinit$$00000033)
+    .ARM.Collect$$libshutdown$$00000000      0x11001164   Section        2  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    .ARM.Collect$$libshutdown$$00000002      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000002)
+    .ARM.Collect$$libshutdown$$00000004      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000004)
+    .ARM.Collect$$libshutdown$$00000006      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000006)
+    .ARM.Collect$$libshutdown$$00000009      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000009)
+    .ARM.Collect$$libshutdown$$0000000C      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C)
+    .ARM.Collect$$libshutdown$$0000000E      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000E)
+    .ARM.Collect$$libshutdown$$00000011      0x11001166   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000011)
+    .ARM.Collect$$libshutdown$$00000012      0x11001166   Section        2  libshutdown2.o(.ARM.Collect$$libshutdown$$00000012)
+    .ARM.Collect$$rtentry$$00000000          0x11001168   Section        0  __rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    .ARM.Collect$$rtentry$$00000002          0x11001168   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    .ARM.Collect$$rtentry$$00000004          0x11001168   Section        6  __rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    .ARM.Collect$$rtentry$$00000009          0x1100116e   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    .ARM.Collect$$rtentry$$0000000A          0x1100116e   Section        4  __rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    .ARM.Collect$$rtentry$$0000000C          0x11001172   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    .ARM.Collect$$rtentry$$0000000D          0x11001172   Section        8  __rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    .ARM.Collect$$rtexit$$00000000           0x1100117a   Section        2  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    .ARM.Collect$$rtexit$$00000002           0x1100117c   Section        0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    .ARM.Collect$$rtexit$$00000003           0x1100117c   Section        4  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    .ARM.Collect$$rtexit$$00000004           0x11001180   Section        6  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    .text                                    0x11001188   Section       96  startup_xinc.o(.text)
+    HardFault_Handler                        0x11001199   Thumb Code    24  startup_xinc.o(.text)
+    .text                                    0x110011e8   Section        0  noretval__2printf.o(.text)
+    .text                                    0x11001204   Section        0  __printf.o(.text)
+    .text                                    0x11001270   Section        0  _printf_str.o(.text)
+    .text                                    0x110012c4   Section        0  _printf_dec.o(.text)
+    .text                                    0x11001330   Section        0  _printf_hex_int.o(.text)
+    .text                                    0x11001388   Section        0  heapauxi.o(.text)
+    .text                                    0x11001390   Section        0  fdiv.o(.text)
+    .text                                    0x110014f0   Section        0  ffixui.o(.text)
+    .text                                    0x11001520   Section        0  fflti.o(.text)
+    .text                                    0x1100157e   Section        0  _printf_intcommon.o(.text)
+    .text                                    0x1100162e   Section        0  _printf_char.o(.text)
+    .text                                    0x1100165c   Section        0  _printf_char_file.o(.text)
+    .text                                    0x11001684   Section        0  rtudiv10.o(.text)
+    .text                                    0x110016ac   Section        0  _printf_char_common.o(.text)
+    _printf_input_char                       0x110016ad   Thumb Code    10  _printf_char_common.o(.text)
+    .text                                    0x110016dc   Section       62  sys_stackheap_outer.o(.text)
+    .text                                    0x1100171a   Section        0  exit.o(.text)
+    .text                                    0x1100172c   Section        8  libspace.o(.text)
+    i.AOTIMER0_Handler                       0x11001770   Section        0  xl_drv_aotimer.o(i.AOTIMER0_Handler)
+    i.AOTIMER1_Handler                       0x110017b8   Section        0  xl_drv_aotimer.o(i.AOTIMER1_Handler)
+    i.BusFault_Handler                       0x11001800   Section        0  system_it_xinc.o(i.BusFault_Handler)
+    i.Day_Callback                           0x11001814   Section        0  xl_drv_rtc.o(i.Day_Callback)
+    i.DebugMon_Handler                       0x11001818   Section        0  system_it_xinc.o(i.DebugMon_Handler)
+    i.GPIO_Handler                           0x1100182c   Section        0  xl_drv_gpio.o(i.GPIO_Handler)
+    i.HardFault_Handler_c                    0x11001878   Section        0  system_it_xinc.o(i.HardFault_Handler_c)
+    i.Hour_Callback                          0x11001980   Section        0  xl_drv_rtc.o(i.Hour_Callback)
+    i.MemManage_Handler                      0x11001984   Section        0  system_it_xinc.o(i.MemManage_Handler)
+    i.Min_Callback                           0x11001998   Section        0  xl_drv_rtc.o(i.Min_Callback)
+    i.NMI_Handler                            0x1100199c   Section        0  system_it_xinc.o(i.NMI_Handler)
+    i.PendSV_Handler                         0x110019b0   Section        0  system_it_xinc.o(i.PendSV_Handler)
+    i.RTC_Handler                            0x110019c4   Section        0  xl_drv_rtc.o(i.RTC_Handler)
+    i.Receiv_Data                            0x11001a88   Section        0  main.o(i.Receiv_Data)
+    i.SVC_Handler                            0x11001af0   Section        0  system_it_xinc.o(i.SVC_Handler)
+    i.Sec_Callback                           0x11001b04   Section        0  xl_drv_rtc.o(i.Sec_Callback)
+    i.Send_data                              0x11001b08   Section        0  main.o(i.Send_data)
+    i.SysTick_Handler                        0x11001b30   Section        0  xl_drv_systick.o(i.SysTick_Handler)
+    i.SystemInit                             0x11001b38   Section        0  system_xinc.o(i.SystemInit)
+    i.T1_CMR_Callback                        0x11001b44   Section        0  xl_drv_rtc.o(i.T1_CMR_Callback)
+    i.T2_CMR_Callback                        0x11001b48   Section        0  xl_drv_rtc.o(i.T2_CMR_Callback)
+    i.T3_CMR_Callback                        0x11001b4c   Section        0  xl_drv_rtc.o(i.T3_CMR_Callback)
+    i.TIMER0_Handler                         0x11001b50   Section        0  xl_drv_timer.o(i.TIMER0_Handler)
+    i.TIMER1_Handler                         0x11001b7c   Section        0  xl_drv_timer.o(i.TIMER1_Handler)
+    i.TIMER2_Handler                         0x11001ba8   Section        0  xl_drv_timer.o(i.TIMER2_Handler)
+    i.TIMER3_Handler                         0x11001bd4   Section        0  xl_drv_timer.o(i.TIMER3_Handler)
+    i.UART0_Handler                          0x11001c00   Section        0  xl_drv_uart.o(i.UART0_Handler)
+    i.UART1_Handler                          0x11001c0a   Section        0  xl_drv_uart.o(i.UART1_Handler)
+    i.UsageFault_Handler                     0x11001c14   Section        0  system_it_xinc.o(i.UsageFault_Handler)
+    i.WDT_Handler                            0x11001c28   Section        0  xl_drv_wdt.o(i.WDT_Handler)
+    i.WDT_ResetInit                          0x11001c48   Section        0  system_xinc.o(i.WDT_ResetInit)
+    WDT_ResetInit                            0x11001c49   Thumb Code    50  system_xinc.o(i.WDT_ResetInit)
+    i._sys_exit                              0x11001c80   Section        0  system_xinc.o(i._sys_exit)
+    i.aotimer0_callback                      0x11001c84   Section        0  xl_drv_aotimer.o(i.aotimer0_callback)
+    i.aotimer1_callback                      0x11001c86   Section        0  xl_drv_aotimer.o(i.aotimer1_callback)
+    i.app_uart_init                          0x11001c88   Section        0  main.o(i.app_uart_init)
+    i.clock_init                             0x11001cf0   Section        0  main.o(i.clock_init)
+    i.delay_ms                               0x11001dd0   Section        0  xl_drv_systick.o(i.delay_ms)
+    i.delay_us                               0x11001df0   Section        0  xl_drv_systick.o(i.delay_us)
+    i.ferror                                 0x11001e38   Section        0  system_xinc.o(i.ferror)
+    i.freq_ctune                             0x11001e40   Section        0  xl24xx_rf_2_4g.o(i.freq_ctune)
+    i.key_init                               0x11001e68   Section        0  main.o(i.key_init)
+    i.main                                   0x11001e9c   Section        0  main.o(i.main)
+    i.nop_cnt                                0x11001f08   Section        0  xl24xx_rf_2_4g.o(i.nop_cnt)
+    i.reset_rf2_4g                           0x11001f18   Section        0  xl24xx_rf_2_4g.o(i.reset_rf2_4g)
+    i.rf24g_config                           0x11001f54   Section        0  xl24xx_rf_2_4g.o(i.rf24g_config)
+    i.rf24g_init                             0x1100205c   Section        0  xl24xx_rf_2_4g.o(i.rf24g_init)
+    i.rf24g_modem_init                       0x11002140   Section        0  xl24xx_rf_2_4g.o(i.rf24g_modem_init)
+    i.rf_24g_callback                        0x110021b4   Section        0  xl24xx_rf_2_4g.o(i.rf_24g_callback)
+    i.rf_ana24_set                           0x11002238   Section        0  xl24xx_rf_2_4g.o(i.rf_ana24_set)
+    i.rf_rc_calib                            0x11002258   Section        0  xl24xx_rf_2_4g.o(i.rf_rc_calib)
+    i.rf_set_channel                         0x11002340   Section        0  xl24xx_rf_2_4g.o(i.rf_set_channel)
+    i.rf_switch_mode                         0x11002350   Section        0  userapp.o(i.rf_switch_mode)
+    i.rf_wr_cmd                              0x110023dc   Section        0  xl24xx_rf_2_4g.o(i.rf_wr_cmd)
+    i.set_rf_DR                              0x11002400   Section        0  xl24xx_rf_2_4g.o(i.set_rf_DR)
+    i.set_rf_afc                             0x1100240c   Section        0  xl24xx_rf_2_4g.o(i.set_rf_afc)
+    i.set_rf_channel                         0x11002440   Section        0  xl24xx_rf_2_4g.o(i.set_rf_channel)
+    i.set_rf_compatility_featue              0x1100246c   Section        0  xl24xx_rf_2_4g.o(i.set_rf_compatility_featue)
+    i.set_rf_crc                             0x110024a0   Section        0  xl24xx_rf_2_4g.o(i.set_rf_crc)
+    i.set_rf_dynpd                           0x11002514   Section        0  xl24xx_rf_2_4g.o(i.set_rf_dynpd)
+    i.set_rf_en_pipe                         0x11002520   Section        0  xl24xx_rf_2_4g.o(i.set_rf_en_pipe)
+    i.set_rf_feature                         0x11002534   Section        0  xl24xx_rf_2_4g.o(i.set_rf_feature)
+    i.set_rf_guard_woard                     0x11002558   Section        0  xl24xx_rf_2_4g.o(i.set_rf_guard_woard)
+    i.set_rf_mode                            0x11002564   Section        0  xl24xx_rf_2_4g.o(i.set_rf_mode)
+    i.set_rf_pipe0_rxaddr                    0x11002588   Section        0  xl24xx_rf_2_4g.o(i.set_rf_pipe0_rxaddr)
+    i.set_rf_pipe_rx_payLen                  0x11002598   Section        0  xl24xx_rf_2_4g.o(i.set_rf_pipe_rx_payLen)
+    i.set_rf_power                           0x110025bc   Section        0  xl24xx_rf_2_4g.o(i.set_rf_power)
+    i.set_rf_preamble                        0x110025f4   Section        0  xl24xx_rf_2_4g.o(i.set_rf_preamble)
+    i.set_rf_retr                            0x11002614   Section        0  xl24xx_rf_2_4g.o(i.set_rf_retr)
+    i.set_rf_tx_addr_width                   0x11002624   Section        0  xl24xx_rf_2_4g.o(i.set_rf_tx_addr_width)
+    i.set_rf_txaddr                          0x11002670   Section        0  xl24xx_rf_2_4g.o(i.set_rf_txaddr)
+    i.set_vector                             0x1100268c   Section        0  system_xinc.o(i.set_vector)
+    i.systick_callback                       0x110026bc   Section        0  xl_drv_systick.o(i.systick_callback)
+    i.timer0_callback                        0x110026be   Section        0  xl_drv_timer.o(i.timer0_callback)
+    i.timer1_callback                        0x110026c0   Section        0  xl_drv_timer.o(i.timer1_callback)
+    i.timer2_callback                        0x110026c2   Section        0  xl_drv_timer.o(i.timer2_callback)
+    i.timer3_callback                        0x110026c4   Section        0  xl_drv_timer.o(i.timer3_callback)
+    i.uart_user_handler                      0x110026c8   Section        0  xl_drv_uart.o(i.uart_user_handler)
+    i.xl_clock_bbpll_common_cfg              0x110027e8   Section        0  xl_drv_clock.o(i.xl_clock_bbpll_common_cfg)
+    i.xl_clock_bbpll_freq_cfg                0x11002844   Section        0  xl_drv_clock.o(i.xl_clock_bbpll_freq_cfg)
+    i.xl_clock_bbpll_lock_delay              0x110029f8   Section        0  xl_drv_clock.o(i.xl_clock_bbpll_lock_delay)
+    i.xl_clock_hfclk_in_get                  0x11002a08   Section        0  xl_drv_clock.o(i.xl_clock_hfclk_in_get)
+    i.xl_clock_hfclk_set                     0x11002a14   Section        0  xl_drv_clock.o(i.xl_clock_hfclk_set)
+    i.xl_clock_init_cfg                      0x11002ad4   Section        0  xl_drv_clock.o(i.xl_clock_init_cfg)
+    i.xl_clock_lfclk_set                     0x11002af0   Section        0  xl_drv_clock.o(i.xl_clock_lfclk_set)
+    i.xl_clock_set_osc32m                    0x11002afc   Section        0  xl_drv_clock.o(i.xl_clock_set_osc32m)
+    i.xl_clock_set_osc32m_bbpll_16m          0x11002b2c   Section        0  xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_16m)
+    i.xl_clock_set_osc32m_bbpll_48m          0x11002b68   Section        0  xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_48m)
+    i.xl_clock_set_osc32m_bbpll_64m          0x11002ba4   Section        0  xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_64m)
+    i.xl_gpio_direction_config               0x11002be0   Section        0  xl_drv_gpio.o(i.xl_gpio_direction_config)
+    i.xl_gpio_fun_sel                        0x11002c0c   Section        0  xl_drv_gpio.o(i.xl_gpio_fun_sel)
+    i.xl_gpio_init                           0x11002c54   Section        0  xl_drv_gpio.o(i.xl_gpio_init)
+    i.xl_gpio_it_config                      0x11002c84   Section        0  xl_drv_gpio.o(i.xl_gpio_it_config)
+    i.xl_gpio_mux_ctl                        0x11002cd0   Section        0  xl_drv_gpio.o(i.xl_gpio_mux_ctl)
+    i.xl_gpio_pull_config                    0x11002d74   Section        0  xl_drv_gpio.o(i.xl_gpio_pull_config)
+    i.xl_gpio_write_pin                      0x11002f34   Section        0  xl_drv_gpio.o(i.xl_gpio_write_pin)
+    i.xl_pwr_vol_set                         0x11002f58   Section        0  xl_drv_pwr.o(i.xl_pwr_vol_set)
+    i.xl_rc32k_soft_calib_set                0x1100301c   Section        0  xl_drv_calib.o(i.xl_rc32k_soft_calib_set)
+    i.xl_systick_unit_get                    0x11003160   Section        0  xl_drv_clock.o(i.xl_systick_unit_get)
+    i.xl_uart_init                           0x1100316c   Section        0  xl_drv_uart.o(i.xl_uart_init)
+    i.xl_wdt_refresh                         0x1100344c   Section        0  xl_drv_wdt.o(i.xl_wdt_refresh)
+    x$fpl$fmul                               0x11003490   Section      176  fmul.o(x$fpl$fmul)
+    .constdata                               0x11003540   Section      178  system_it_xinc.o(.constdata)
+    x$fpl$usenofp                            0x11003540   Section        0  usenofp.o(x$fpl$usenofp)
+    aotimer_offset                           0x11003540   Data           2  system_it_xinc.o(.constdata)
+    timer_offset                             0x11003542   Data           4  system_it_xinc.o(.constdata)
+    pwm_offset                               0x11003546   Data          12  system_it_xinc.o(.constdata)
+    uart_offset                              0x11003552   Data           6  system_it_xinc.o(.constdata)
+    spi_offset                               0x11003558   Data           6  system_it_xinc.o(.constdata)
+    __func__                                 0x1100355e   Data          12  system_it_xinc.o(.constdata)
+    __func__                                 0x1100356a   Data          18  system_it_xinc.o(.constdata)
+    __func__                                 0x1100357c   Data          18  system_it_xinc.o(.constdata)
+    __func__                                 0x1100358e   Data          17  system_it_xinc.o(.constdata)
+    __func__                                 0x1100359f   Data          19  system_it_xinc.o(.constdata)
+    __func__                                 0x110035b2   Data          12  system_it_xinc.o(.constdata)
+    __func__                                 0x110035be   Data          17  system_it_xinc.o(.constdata)
+    __func__                                 0x110035cf   Data          15  system_it_xinc.o(.constdata)
+    __func__                                 0x110035de   Data          20  system_it_xinc.o(.constdata)
+    .constdata                               0x110035f2   Section       30  xl_drv_timer.o(.constdata)
+    aotimer_offset                           0x110035f2   Data           2  xl_drv_timer.o(.constdata)
+    timer_offset                             0x110035f4   Data           4  xl_drv_timer.o(.constdata)
+    pwm_offset                               0x110035f8   Data          12  xl_drv_timer.o(.constdata)
+    uart_offset                              0x11003604   Data           6  xl_drv_timer.o(.constdata)
+    spi_offset                               0x1100360a   Data           6  xl_drv_timer.o(.constdata)
+    .constdata                               0x11003610   Section       30  xl_drv_uart.o(.constdata)
+    aotimer_offset                           0x11003610   Data           2  xl_drv_uart.o(.constdata)
+    timer_offset                             0x11003612   Data           4  xl_drv_uart.o(.constdata)
+    pwm_offset                               0x11003616   Data          12  xl_drv_uart.o(.constdata)
+    uart_offset                              0x11003622   Data           6  xl_drv_uart.o(.constdata)
+    spi_offset                               0x11003628   Data           6  xl_drv_uart.o(.constdata)
+    .constdata                               0x1100362e   Section       30  xl_drv_aotimer.o(.constdata)
+    aotimer_offset                           0x1100362e   Data           2  xl_drv_aotimer.o(.constdata)
+    timer_offset                             0x11003630   Data           4  xl_drv_aotimer.o(.constdata)
+    pwm_offset                               0x11003634   Data          12  xl_drv_aotimer.o(.constdata)
+    uart_offset                              0x11003640   Data           6  xl_drv_aotimer.o(.constdata)
+    spi_offset                               0x11003646   Data           6  xl_drv_aotimer.o(.constdata)
+    .constdata                               0x1100364c   Section       40  _printf_hex_int.o(.constdata)
+    uc_hextab                                0x1100364c   Data          20  _printf_hex_int.o(.constdata)
+    lc_hextab                                0x11003660   Data          20  _printf_hex_int.o(.constdata)
+    .constdata                               0x11003674   Section       64  fdiv.o(.constdata)
+    fdiv_tab                                 0x11003674   Data          64  fdiv.o(.constdata)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv3M$S$PE$A:L22$X:L11$S22$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$ROPI$EBA8$UX$STANDARDLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    __ARM_exceptions_init                     - Undefined Weak Reference
+    __alloca_initialize                       - Undefined Weak Reference
+    __arm_fini_                               - Undefined Weak Reference
+    __arm_preinit_                            - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __rt_locale                               - Undefined Weak Reference
+    __sigvec_lookup                           - Undefined Weak Reference
+    _atexit_init                              - Undefined Weak Reference
+    _call_atexit_fns                          - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _fp_trap_init                             - Undefined Weak Reference
+    _fp_trap_shutdown                         - Undefined Weak Reference
+    _get_lc_collate                           - Undefined Weak Reference
+    _get_lc_ctype                             - Undefined Weak Reference
+    _get_lc_monetary                          - Undefined Weak Reference
+    _get_lc_numeric                           - Undefined Weak Reference
+    _get_lc_time                              - Undefined Weak Reference
+    _getenv_init                              - Undefined Weak Reference
+    _handle_redirection                       - Undefined Weak Reference
+    _init_alloc                               - Undefined Weak Reference
+    _init_user_alloc                          - Undefined Weak Reference
+    _initio                                   - Undefined Weak Reference
+    _printf_mbtowc                            - Undefined Weak Reference
+    _printf_post_padding                      - Undefined Weak Reference
+    _printf_pre_padding                       - Undefined Weak Reference
+    _printf_truncate_signed                   - Undefined Weak Reference
+    _printf_truncate_unsigned                 - Undefined Weak Reference
+    _rand_init                                - Undefined Weak Reference
+    _signal_finish                            - Undefined Weak Reference
+    _signal_init                              - Undefined Weak Reference
+    _terminate_alloc                          - Undefined Weak Reference
+    _terminate_user_alloc                     - Undefined Weak Reference
+    _terminateio                              - Undefined Weak Reference
+    __Vectors_Size                           0x000000c0   Number         0  startup_xinc.o ABSOLUTE
+    _memset_w                                0x00000809   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    _memset                                  0x00000823   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __aeabi_memclr                           0x00000841   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __rt_memclr                              0x00000841   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __aeabi_memclr4                          0x00000845   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __aeabi_memclr8                          0x00000845   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __rt_memclr_w                            0x00000845   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __aeabi_uread4                           0x00000849   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __rt_uread4                              0x00000849   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    ram_memcpy_bytes                         0x0000086d   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_status_wait_idle                  0x000008ab   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_write_nbyte                   0x000008b5   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_read_nbyte                    0x0000095b   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_enable                        0x000009d3   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_disable                       0x000009ef   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_init_oprt                     0x00000a07   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_flash_power_down              0x00000a8d   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_flash_wake_up                 0x00000ab5   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_flash_write                   0x00000d9d   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    xl_fmc_spi_flash_read                    0x00000e5d   Thumb Code     0  rom_symdefs.txt ABSOLUTE
+    __aeabi_uidiv                            0x10000101   Thumb Code     0  aeabi_sdiv.o(.text)
+    __aeabi_uidivmod                         0x10000101   Thumb Code    20  aeabi_sdiv.o(.text)
+    __aeabi_idiv                             0x10000115   Thumb Code     0  aeabi_sdiv.o(.text)
+    __aeabi_idivmod                          0x10000115   Thumb Code   326  aeabi_sdiv.o(.text)
+    Long Thumb to Thumb Veneer to rf_wr_cmd  0x1000025d   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to delay_us   0x10000269   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to xl_gpio_write_pin 0x10000275   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to rf_24g_callback 0x10000281   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to nop_cnt    0x1000028d   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    sendchar                                 0x10000299   Thumb Code    28  system_xinc.o(ram_code)
+    fputc                                    0x100002b5   Thumb Code    14  system_xinc.o(ram_code)
+    gpio_intr_callback                       0x100002c9   Thumb Code    12  main.o(ram_code)
+    rf_tx_packet                             0x100002dd   Thumb Code   114  xl24xx_rf_2_4g.o(ram_code)
+    rf_rx_packet                             0x1000034f   Thumb Code    98  xl24xx_rf_2_4g.o(ram_code)
+    rf_tx_event                              0x100003b1   Thumb Code   104  xl24xx_rf_2_4g.o(ram_code)
+    rf_rx_event                              0x10000419   Thumb Code    12  xl24xx_rf_2_4g.o(ram_code)
+    RF24G_Handler                            0x10000425   Thumb Code    32  xl24xx_rf_2_4g.o(ram_code)
+    __stdout                                 0x10000448   Data           4  system_xinc.o(.data)
+    rf_tx_timer_flag                         0x10000450   Data           1  main.o(.data)
+    rf_trx_rx_timerout_flag                  0x10000451   Data           1  main.o(.data)
+    rx_cnt                                   0x10000454   Data           4  main.o(.data)
+    tx_cnt                                   0x10000458   Data           4  main.o(.data)
+    gpio_intr_flag                           0x1000045c   Data           1  main.o(.data)
+    intr_val                                 0x10000460   Data           8  main.o(.data)
+    recv_len                                 0x10000488   Data           2  xl24xx_rf_2_4g.o(.data)
+    rf24g_handler_flag                       0x1000048a   Data           1  xl24xx_rf_2_4g.o(.data)
+    rf24g_tx_irq_flag                        0x1000048b   Data           1  xl24xx_rf_2_4g.o(.data)
+    rf24g_rx_irq_flag                        0x1000048c   Data           1  xl24xx_rf_2_4g.o(.data)
+    tx_stat                                  0x1000048d   Data           1  xl24xx_rf_2_4g.o(.data)
+    RX_gRFChnl                               0x1000048e   Data           2  xl24xx_rf_2_4g.o(.data)
+    timer_n_callback                         0x10000494   Data          16  xl_drv_timer.o(.data)
+    uart_ctl_block                           0x100004a4   Data           4  xl_drv_uart.o(.data)
+    aotimer_n_callback                       0x100004ac   Data           8  xl_drv_aotimer.o(.data)
+    RTC_Intr_cb                              0x100004b8   Data          32  xl_drv_rtc.o(.data)
+    tx_buff                                  0x100004d8   Data          32  main.o(.bss)
+    rx_buff                                  0x100004f8   Data         128  main.o(.bss)
+    clock_cb                                 0x10000578   Data          16  xl_drv_clock.o(.bss)
+    __libspace_start                         0x10000588   Data          96  libspace.o(.bss)
+    __temporary_stack_top$libspace           0x100005e8   Data           0  libspace.o(.bss)
+    __Vectors                                0x11001000   Data           4  startup_xinc.o(RESET)
+    __Vectors_End                            0x110010c0   Data           0  startup_xinc.o(RESET)
+    __main                                   0x110010c1   Thumb Code     8  __main.o(!!!main)
+    __scatterload                            0x110010c9   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_rt2                        0x110010c9   Thumb Code    52  __scatter.o(!!!scatter)
+    __scatterload_rt2_thumb_only             0x110010c9   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_null                       0x110010d9   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_copy                       0x11001105   Thumb Code    26  __scatter_copy.o(!!handler_copy)
+    __scatterload_zeroinit                   0x11001121   Thumb Code    28  __scatter_zi.o(!!handler_zi)
+    _printf_percent                          0x1100113d   Thumb Code     0  _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000)
+    _printf_d                                0x1100113f   Thumb Code     0  _printf_d.o(.ARM.Collect$$_printf_percent$$00000009)
+    _printf_x                                0x11001149   Thumb Code     0  _printf_x.o(.ARM.Collect$$_printf_percent$$0000000C)
+    _printf_s                                0x11001153   Thumb Code     0  _printf_s.o(.ARM.Collect$$_printf_percent$$00000014)
+    _printf_percent_end                      0x1100115d   Thumb Code     0  _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017)
+    __rt_lib_init                            0x11001161   Thumb Code     0  libinit.o(.ARM.Collect$$libinit$$00000000)
+    __rt_lib_init_alloca_1                   0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    __rt_lib_init_argv_1                     0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    __rt_lib_init_atexit_1                   0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    __rt_lib_init_clock_1                    0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    __rt_lib_init_cpp_1                      0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000032)
+    __rt_lib_init_exceptions_1               0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000030)
+    __rt_lib_init_fp_1                       0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000002)
+    __rt_lib_init_fp_trap_1                  0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    __rt_lib_init_getenv_1                   0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000023)
+    __rt_lib_init_heap_1                     0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    __rt_lib_init_lc_collate_1               0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    __rt_lib_init_lc_ctype_1                 0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    __rt_lib_init_lc_monetary_1              0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    __rt_lib_init_lc_numeric_1               0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    __rt_lib_init_lc_time_1                  0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    __rt_lib_init_preinit_1                  0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000004)
+    __rt_lib_init_rand_1                     0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000E)
+    __rt_lib_init_return                     0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000033)
+    __rt_lib_init_signal_1                   0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    __rt_lib_init_stdio_1                    0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000025)
+    __rt_lib_init_user_alloc_1               0x11001163   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000C)
+    __rt_lib_shutdown                        0x11001165   Thumb Code     0  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    __rt_lib_shutdown_cpp_1                  0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000004)
+    __rt_lib_shutdown_fini_1                 0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000002)
+    __rt_lib_shutdown_fp_trap_1              0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000009)
+    __rt_lib_shutdown_heap_1                 0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000011)
+    __rt_lib_shutdown_return                 0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000012)
+    __rt_lib_shutdown_signal_1               0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C)
+    __rt_lib_shutdown_stdio_1                0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000006)
+    __rt_lib_shutdown_user_alloc_1           0x11001167   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000E)
+    __rt_entry                               0x11001169   Thumb Code     0  __rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    __rt_entry_presh_1                       0x11001169   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    __rt_entry_sh                            0x11001169   Thumb Code     0  __rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    __rt_entry_li                            0x1100116f   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    __rt_entry_postsh_1                      0x1100116f   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    __rt_entry_main                          0x11001173   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    __rt_entry_postli_1                      0x11001173   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    __rt_exit                                0x1100117b   Thumb Code     0  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    __rt_exit_ls                             0x1100117d   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    __rt_exit_prels_1                        0x1100117d   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    __rt_exit_exit                           0x11001181   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    Reset_Handler                            0x11001189   Thumb Code    14  startup_xinc.o(.text)
+    AES_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    AUDIO_Handler                            0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    BLE_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    CAN_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    CMP_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    CPR_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    DMA_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    FMC_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    GADC_Handler                             0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    I2C_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    I2S_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    PWM_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    SPI0_Handler                             0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    SPI1_Handler                             0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    SPI2_Handler                             0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    UART2_Handler                            0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    USB_Handler                              0x110011bb   Thumb Code     0  startup_xinc.o(.text)
+    __user_initial_stackheap                 0x110011bd   Thumb Code     0  startup_xinc.o(.text)
+    __2printf                                0x110011e9   Thumb Code    22  noretval__2printf.o(.text)
+    __printf                                 0x11001205   Thumb Code   108  __printf.o(.text)
+    _printf_str                              0x11001271   Thumb Code    82  _printf_str.o(.text)
+    _printf_int_dec                          0x110012c5   Thumb Code    90  _printf_dec.o(.text)
+    _printf_int_hex                          0x11001331   Thumb Code    84  _printf_hex_int.o(.text)
+    _printf_longlong_hex                     0x11001331   Thumb Code     0  _printf_hex_int.o(.text)
+    __use_two_region_memory                  0x11001389   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_escrow$2region                 0x1100138b   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_expand$2region                 0x1100138d   Thumb Code     2  heapauxi.o(.text)
+    __aeabi_fdiv                             0x11001391   Thumb Code     0  fdiv.o(.text)
+    _fdiv                                    0x11001391   Thumb Code   334  fdiv.o(.text)
+    _frdiv                                   0x110014df   Thumb Code     8  fdiv.o(.text)
+    __aeabi_f2uiz                            0x110014f1   Thumb Code     0  ffixui.o(.text)
+    _ffixu                                   0x110014f1   Thumb Code    48  ffixui.o(.text)
+    __aeabi_i2f_normalise                    0x11001521   Thumb Code    72  fflti.o(.text)
+    __aeabi_i2f                              0x11001569   Thumb Code    16  fflti.o(.text)
+    _fflt                                    0x11001569   Thumb Code     0  fflti.o(.text)
+    __aeabi_ui2f                             0x11001579   Thumb Code     6  fflti.o(.text)
+    _ffltu                                   0x11001579   Thumb Code     0  fflti.o(.text)
+    _printf_int_common                       0x1100157f   Thumb Code   176  _printf_intcommon.o(.text)
+    _printf_cs_common                        0x1100162f   Thumb Code    22  _printf_char.o(.text)
+    _printf_char                             0x11001645   Thumb Code    16  _printf_char.o(.text)
+    _printf_string                           0x11001655   Thumb Code     8  _printf_char.o(.text)
+    _printf_char_file                        0x1100165d   Thumb Code    34  _printf_char_file.o(.text)
+    __rt_udiv10                              0x11001685   Thumb Code    40  rtudiv10.o(.text)
+    _printf_char_common                      0x110016b7   Thumb Code    32  _printf_char_common.o(.text)
+    __user_setup_stackheap                   0x110016dd   Thumb Code    62  sys_stackheap_outer.o(.text)
+    exit                                     0x1100171b   Thumb Code    16  exit.o(.text)
+    __user_libspace                          0x1100172d   Thumb Code     8  libspace.o(.text)
+    __user_perproc_libspace                  0x1100172d   Thumb Code     0  libspace.o(.text)
+    __user_perthread_libspace                0x1100172d   Thumb Code     0  libspace.o(.text)
+    Long Thumb to Thumb Veneer to gpio_intr_callback 0x11001735   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to rf_rx_event 0x11001741   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to __aeabi_memclr 0x1100174d   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to rf_tx_event 0x11001759   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    Long Thumb to Thumb Veneer to __aeabi_uidivmod 0x11001765   Thumb Code    12  anon$$obj.o(Veneer$$Code)
+    AOTIMER0_Handler                         0x11001771   Thumb Code    56  xl_drv_aotimer.o(i.AOTIMER0_Handler)
+    AOTIMER1_Handler                         0x110017b9   Thumb Code    56  xl_drv_aotimer.o(i.AOTIMER1_Handler)
+    BusFault_Handler                         0x11001801   Thumb Code    12  system_it_xinc.o(i.BusFault_Handler)
+    Day_Callback                             0x11001815   Thumb Code     4  xl_drv_rtc.o(i.Day_Callback)
+    DebugMon_Handler                         0x11001819   Thumb Code    12  system_it_xinc.o(i.DebugMon_Handler)
+    GPIO_Handler                             0x1100182d   Thumb Code    72  xl_drv_gpio.o(i.GPIO_Handler)
+    HardFault_Handler_c                      0x11001879   Thumb Code   122  system_it_xinc.o(i.HardFault_Handler_c)
+    Hour_Callback                            0x11001981   Thumb Code     4  xl_drv_rtc.o(i.Hour_Callback)
+    MemManage_Handler                        0x11001985   Thumb Code    12  system_it_xinc.o(i.MemManage_Handler)
+    Min_Callback                             0x11001999   Thumb Code     4  xl_drv_rtc.o(i.Min_Callback)
+    NMI_Handler                              0x1100199d   Thumb Code    12  system_it_xinc.o(i.NMI_Handler)
+    PendSV_Handler                           0x110019b1   Thumb Code    12  system_it_xinc.o(i.PendSV_Handler)
+    RTC_Handler                              0x110019c5   Thumb Code   188  xl_drv_rtc.o(i.RTC_Handler)
+    Receiv_Data                              0x11001a89   Thumb Code    68  main.o(i.Receiv_Data)
+    SVC_Handler                              0x11001af1   Thumb Code    12  system_it_xinc.o(i.SVC_Handler)
+    Sec_Callback                             0x11001b05   Thumb Code     4  xl_drv_rtc.o(i.Sec_Callback)
+    Send_data                                0x11001b09   Thumb Code    24  main.o(i.Send_data)
+    SysTick_Handler                          0x11001b31   Thumb Code     8  xl_drv_systick.o(i.SysTick_Handler)
+    SystemInit                               0x11001b39   Thumb Code    12  system_xinc.o(i.SystemInit)
+    T1_CMR_Callback                          0x11001b45   Thumb Code     4  xl_drv_rtc.o(i.T1_CMR_Callback)
+    T2_CMR_Callback                          0x11001b49   Thumb Code     4  xl_drv_rtc.o(i.T2_CMR_Callback)
+    T3_CMR_Callback                          0x11001b4d   Thumb Code     4  xl_drv_rtc.o(i.T3_CMR_Callback)
+    TIMER0_Handler                           0x11001b51   Thumb Code    32  xl_drv_timer.o(i.TIMER0_Handler)
+    TIMER1_Handler                           0x11001b7d   Thumb Code    32  xl_drv_timer.o(i.TIMER1_Handler)
+    TIMER2_Handler                           0x11001ba9   Thumb Code    32  xl_drv_timer.o(i.TIMER2_Handler)
+    TIMER3_Handler                           0x11001bd5   Thumb Code    32  xl_drv_timer.o(i.TIMER3_Handler)
+    UART0_Handler                            0x11001c01   Thumb Code    10  xl_drv_uart.o(i.UART0_Handler)
+    UART1_Handler                            0x11001c0b   Thumb Code    10  xl_drv_uart.o(i.UART1_Handler)
+    UsageFault_Handler                       0x11001c15   Thumb Code    12  system_it_xinc.o(i.UsageFault_Handler)
+    WDT_Handler                              0x11001c29   Thumb Code    14  xl_drv_wdt.o(i.WDT_Handler)
+    _sys_exit                                0x11001c81   Thumb Code     4  system_xinc.o(i._sys_exit)
+    aotimer0_callback                        0x11001c85   Thumb Code     2  xl_drv_aotimer.o(i.aotimer0_callback)
+    aotimer1_callback                        0x11001c87   Thumb Code     2  xl_drv_aotimer.o(i.aotimer1_callback)
+    app_uart_init                            0x11001c89   Thumb Code   100  main.o(i.app_uart_init)
+    clock_init                               0x11001cf1   Thumb Code   200  main.o(i.clock_init)
+    delay_ms                                 0x11001dd1   Thumb Code    30  xl_drv_systick.o(i.delay_ms)
+    delay_us                                 0x11001df1   Thumb Code    66  xl_drv_systick.o(i.delay_us)
+    ferror                                   0x11001e39   Thumb Code     8  system_xinc.o(i.ferror)
+    freq_ctune                               0x11001e41   Thumb Code    36  xl24xx_rf_2_4g.o(i.freq_ctune)
+    key_init                                 0x11001e69   Thumb Code    46  main.o(i.key_init)
+    main                                     0x11001e9d   Thumb Code    94  main.o(i.main)
+    nop_cnt                                  0x11001f09   Thumb Code    14  xl24xx_rf_2_4g.o(i.nop_cnt)
+    reset_rf2_4g                             0x11001f19   Thumb Code    54  xl24xx_rf_2_4g.o(i.reset_rf2_4g)
+    rf24g_config                             0x11001f55   Thumb Code   244  xl24xx_rf_2_4g.o(i.rf24g_config)
+    rf24g_init                               0x1100205d   Thumb Code   210  xl24xx_rf_2_4g.o(i.rf24g_init)
+    rf24g_modem_init                         0x11002141   Thumb Code   104  xl24xx_rf_2_4g.o(i.rf24g_modem_init)
+    rf_24g_callback                          0x110021b5   Thumb Code   114  xl24xx_rf_2_4g.o(i.rf_24g_callback)
+    rf_ana24_set                             0x11002239   Thumb Code    26  xl24xx_rf_2_4g.o(i.rf_ana24_set)
+    rf_rc_calib                              0x11002259   Thumb Code   222  xl24xx_rf_2_4g.o(i.rf_rc_calib)
+    rf_set_channel                           0x11002341   Thumb Code    16  xl24xx_rf_2_4g.o(i.rf_set_channel)
+    rf_switch_mode                           0x11002351   Thumb Code   104  userapp.o(i.rf_switch_mode)
+    rf_wr_cmd                                0x110023dd   Thumb Code    30  xl24xx_rf_2_4g.o(i.rf_wr_cmd)
+    set_rf_DR                                0x11002401   Thumb Code     6  xl24xx_rf_2_4g.o(i.set_rf_DR)
+    set_rf_afc                               0x1100240d   Thumb Code    46  xl24xx_rf_2_4g.o(i.set_rf_afc)
+    set_rf_channel                           0x11002441   Thumb Code    40  xl24xx_rf_2_4g.o(i.set_rf_channel)
+    set_rf_compatility_featue                0x1100246d   Thumb Code    46  xl24xx_rf_2_4g.o(i.set_rf_compatility_featue)
+    set_rf_crc                               0x110024a1   Thumb Code    84  xl24xx_rf_2_4g.o(i.set_rf_crc)
+    set_rf_dynpd                             0x11002515   Thumb Code     6  xl24xx_rf_2_4g.o(i.set_rf_dynpd)
+    set_rf_en_pipe                           0x11002521   Thumb Code    14  xl24xx_rf_2_4g.o(i.set_rf_en_pipe)
+    set_rf_feature                           0x11002535   Thumb Code    32  xl24xx_rf_2_4g.o(i.set_rf_feature)
+    set_rf_guard_woard                       0x11002559   Thumb Code     6  xl24xx_rf_2_4g.o(i.set_rf_guard_woard)
+    set_rf_mode                              0x11002565   Thumb Code    24  xl24xx_rf_2_4g.o(i.set_rf_mode)
+    set_rf_pipe0_rxaddr                      0x11002589   Thumb Code    12  xl24xx_rf_2_4g.o(i.set_rf_pipe0_rxaddr)
+    set_rf_pipe_rx_payLen                    0x11002599   Thumb Code    30  xl24xx_rf_2_4g.o(i.set_rf_pipe_rx_payLen)
+    set_rf_power                             0x110025bd   Thumb Code    48  xl24xx_rf_2_4g.o(i.set_rf_power)
+    set_rf_preamble                          0x110025f5   Thumb Code    28  xl24xx_rf_2_4g.o(i.set_rf_preamble)
+    set_rf_retr                              0x11002615   Thumb Code    10  xl24xx_rf_2_4g.o(i.set_rf_retr)
+    set_rf_tx_addr_width                     0x11002625   Thumb Code    72  xl24xx_rf_2_4g.o(i.set_rf_tx_addr_width)
+    set_rf_txaddr                            0x11002671   Thumb Code    22  xl24xx_rf_2_4g.o(i.set_rf_txaddr)
+    set_vector                               0x1100268d   Thumb Code    34  system_xinc.o(i.set_vector)
+    systick_callback                         0x110026bd   Thumb Code     2  xl_drv_systick.o(i.systick_callback)
+    timer0_callback                          0x110026bf   Thumb Code     2  xl_drv_timer.o(i.timer0_callback)
+    timer1_callback                          0x110026c1   Thumb Code     2  xl_drv_timer.o(i.timer1_callback)
+    timer2_callback                          0x110026c3   Thumb Code     2  xl_drv_timer.o(i.timer2_callback)
+    timer3_callback                          0x110026c5   Thumb Code     2  xl_drv_timer.o(i.timer3_callback)
+    uart_user_handler                        0x110026c9   Thumb Code   250  xl_drv_uart.o(i.uart_user_handler)
+    xl_clock_bbpll_common_cfg                0x110027e9   Thumb Code    78  xl_drv_clock.o(i.xl_clock_bbpll_common_cfg)
+    xl_clock_bbpll_freq_cfg                  0x11002845   Thumb Code   422  xl_drv_clock.o(i.xl_clock_bbpll_freq_cfg)
+    xl_clock_bbpll_lock_delay                0x110029f9   Thumb Code    16  xl_drv_clock.o(i.xl_clock_bbpll_lock_delay)
+    xl_clock_hfclk_in_get                    0x11002a09   Thumb Code     6  xl_drv_clock.o(i.xl_clock_hfclk_in_get)
+    xl_clock_hfclk_set                       0x11002a15   Thumb Code   166  xl_drv_clock.o(i.xl_clock_hfclk_set)
+    xl_clock_init_cfg                        0x11002ad5   Thumb Code    26  xl_drv_clock.o(i.xl_clock_init_cfg)
+    xl_clock_lfclk_set                       0x11002af1   Thumb Code     8  xl_drv_clock.o(i.xl_clock_lfclk_set)
+    xl_clock_set_osc32m                      0x11002afd   Thumb Code    38  xl_drv_clock.o(i.xl_clock_set_osc32m)
+    xl_clock_set_osc32m_bbpll_16m            0x11002b2d   Thumb Code    52  xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_16m)
+    xl_clock_set_osc32m_bbpll_48m            0x11002b69   Thumb Code    52  xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_48m)
+    xl_clock_set_osc32m_bbpll_64m            0x11002ba5   Thumb Code    52  xl_drv_clock.o(i.xl_clock_set_osc32m_bbpll_64m)
+    xl_gpio_direction_config                 0x11002be1   Thumb Code    38  xl_drv_gpio.o(i.xl_gpio_direction_config)
+    xl_gpio_fun_sel                          0x11002c0d   Thumb Code    66  xl_drv_gpio.o(i.xl_gpio_fun_sel)
+    xl_gpio_init                             0x11002c55   Thumb Code    46  xl_drv_gpio.o(i.xl_gpio_init)
+    xl_gpio_it_config                        0x11002c85   Thumb Code    72  xl_drv_gpio.o(i.xl_gpio_it_config)
+    xl_gpio_mux_ctl                          0x11002cd1   Thumb Code   158  xl_drv_gpio.o(i.xl_gpio_mux_ctl)
+    xl_gpio_pull_config                      0x11002d75   Thumb Code   442  xl_drv_gpio.o(i.xl_gpio_pull_config)
+    xl_gpio_write_pin                        0x11002f35   Thumb Code    32  xl_drv_gpio.o(i.xl_gpio_write_pin)
+    xl_pwr_vol_set                           0x11002f59   Thumb Code   182  xl_drv_pwr.o(i.xl_pwr_vol_set)
+    xl_rc32k_soft_calib_set                  0x1100301d   Thumb Code   284  xl_drv_calib.o(i.xl_rc32k_soft_calib_set)
+    xl_systick_unit_get                      0x11003161   Thumb Code     6  xl_drv_clock.o(i.xl_systick_unit_get)
+    xl_uart_init                             0x1100316d   Thumb Code   718  xl_drv_uart.o(i.xl_uart_init)
+    xl_wdt_refresh                           0x1100344d   Thumb Code    60  xl_drv_wdt.o(i.xl_wdt_refresh)
+    __aeabi_fmul                             0x11003491   Thumb Code     0  fmul.o(x$fpl$fmul)
+    _fmul                                    0x11003491   Thumb Code   172  fmul.o(x$fpl$fmul)
+    __I$use$fp                               0x11003540   Number         0  usenofp.o(x$fpl$usenofp)
+    Region$$Table$$Base                      0x110036b4   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x110036e4   Number         0  anon$$obj.o(Region$$Table)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x110010c1
+
+  Load Region LOAD (Base: 0x11001000, Size: 0x00002abc, Max: 0xffffffff, ABSOLUTE)
+
+    Execution Region RW (Exec base: 0x10000100, Load base: 0x110036e4, Size: 0x000014e8, Max: 0xffffffff, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x10000100   0x110036e4   0x0000015a   Code   RO         2778    .text               c_p.l(aeabi_sdiv.o)
+    0x1000025a   0x1100383e   0x00000002   PAD
+    0x1000025c   0x11003840   0x0000000c   Ven    RO         2985    Veneer$$Code        anon$$obj.o
+    0x10000268   0x1100384c   0x0000000c   Ven    RO         2986    Veneer$$Code        anon$$obj.o
+    0x10000274   0x11003858   0x0000000c   Ven    RO         2987    Veneer$$Code        anon$$obj.o
+    0x10000280   0x11003864   0x0000000c   Ven    RO         2988    Veneer$$Code        anon$$obj.o
+    0x1000028c   0x11003870   0x0000000c   Ven    RO         2989    Veneer$$Code        anon$$obj.o
+    0x10000298   0x1100387c   0x00000030   Code   RO          268    ram_code            system_xinc.o
+    0x100002c8   0x110038ac   0x00000014   Code   RO          341    ram_code            main.o
+    0x100002dc   0x110038c0   0x0000016c   Code   RO          557    ram_code            xl24xx_rf_2_4g.o
+    0x10000448   0x11003a2c   0x00000004   Data   RW          270    .data               system_xinc.o
+    0x1000044c   0x11003a30   0x00000004   PAD
+    0x10000450   0x11003a34   0x00000038   Data   RW          344    .data               main.o
+    0x10000488   0x11003a6c   0x0000000c   Data   RW          560    .data               xl24xx_rf_2_4g.o
+    0x10000494   0x11003a78   0x00000010   Data   RW         1648    .data               xl_drv_timer.o
+    0x100004a4   0x11003a88   0x00000004   Data   RW         1851    .data               xl_drv_uart.o
+    0x100004a8   0x11003a8c   0x0000000c   Data   RW         2136    .data               xl_drv_aotimer.o
+    0x100004b4   0x11003a98   0x00000004   Data   RW         2246    .data               xl_drv_calib.o
+    0x100004b8   0x11003a9c   0x00000020   Data   RW         2399    .data               xl_drv_rtc.o
+    0x100004d8        -       0x000000a0   Zero   RW          342    .bss                main.o
+    0x10000578        -       0x00000010   Zero   RW          910    .bss                xl_drv_clock.o
+    0x10000588        -       0x00000060   Zero   RW         2847    .bss                c_p.l(libspace.o)
+    0x100005e8        -       0x00000000   Zero   RW          328    HEAP                startup_xinc.o
+    0x100005e8        -       0x00001000   Zero   RW          327    STACK               startup_xinc.o
+
+
+    Execution Region EXE (Exec base: 0x11001000, Load base: 0x11001000, Size: 0x000026e4, Max: 0xffffffff, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x11001000   0x11001000   0x000000c0   Data   RO          329    RESET               startup_xinc.o
+    0x110010c0   0x110010c0   0x00000008   Code   RO         2784  * !!!main             c_p.l(__main.o)
+    0x110010c8   0x110010c8   0x0000003c   Code   RO         2974    !!!scatter          c_p.l(__scatter.o)
+    0x11001104   0x11001104   0x0000001a   Code   RO         2976    !!handler_copy      c_p.l(__scatter_copy.o)
+    0x1100111e   0x1100111e   0x00000002   PAD
+    0x11001120   0x11001120   0x0000001c   Code   RO         2978    !!handler_zi        c_p.l(__scatter_zi.o)
+    0x1100113c   0x1100113c   0x00000002   Code   RO         2777    .ARM.Collect$$_printf_percent$$00000000  c_p.l(_printf_percent.o)
+    0x1100113e   0x1100113e   0x0000000a   Code   RO         2776    .ARM.Collect$$_printf_percent$$00000009  c_p.l(_printf_d.o)
+    0x11001148   0x11001148   0x0000000a   Code   RO         2775    .ARM.Collect$$_printf_percent$$0000000C  c_p.l(_printf_x.o)
+    0x11001152   0x11001152   0x0000000a   Code   RO         2774    .ARM.Collect$$_printf_percent$$00000014  c_p.l(_printf_s.o)
+    0x1100115c   0x1100115c   0x00000004   Code   RO         2806    .ARM.Collect$$_printf_percent$$00000017  c_p.l(_printf_percent_end.o)
+    0x11001160   0x11001160   0x00000002   Code   RO         2845    .ARM.Collect$$libinit$$00000000  c_p.l(libinit.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2859    .ARM.Collect$$libinit$$00000002  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2861    .ARM.Collect$$libinit$$00000004  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2864    .ARM.Collect$$libinit$$0000000A  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2866    .ARM.Collect$$libinit$$0000000C  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2868    .ARM.Collect$$libinit$$0000000E  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2871    .ARM.Collect$$libinit$$00000011  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2873    .ARM.Collect$$libinit$$00000013  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2875    .ARM.Collect$$libinit$$00000015  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2877    .ARM.Collect$$libinit$$00000017  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2879    .ARM.Collect$$libinit$$00000019  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2881    .ARM.Collect$$libinit$$0000001B  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2883    .ARM.Collect$$libinit$$0000001D  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2885    .ARM.Collect$$libinit$$0000001F  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2887    .ARM.Collect$$libinit$$00000021  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2889    .ARM.Collect$$libinit$$00000023  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2891    .ARM.Collect$$libinit$$00000025  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2895    .ARM.Collect$$libinit$$0000002C  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2897    .ARM.Collect$$libinit$$0000002E  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2899    .ARM.Collect$$libinit$$00000030  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000000   Code   RO         2901    .ARM.Collect$$libinit$$00000032  c_p.l(libinit2.o)
+    0x11001162   0x11001162   0x00000002   Code   RO         2902    .ARM.Collect$$libinit$$00000033  c_p.l(libinit2.o)
+    0x11001164   0x11001164   0x00000002   Code   RO         2926    .ARM.Collect$$libshutdown$$00000000  c_p.l(libshutdown.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2952    .ARM.Collect$$libshutdown$$00000002  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2954    .ARM.Collect$$libshutdown$$00000004  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2956    .ARM.Collect$$libshutdown$$00000006  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2959    .ARM.Collect$$libshutdown$$00000009  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2962    .ARM.Collect$$libshutdown$$0000000C  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2964    .ARM.Collect$$libshutdown$$0000000E  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000000   Code   RO         2967    .ARM.Collect$$libshutdown$$00000011  c_p.l(libshutdown2.o)
+    0x11001166   0x11001166   0x00000002   Code   RO         2968    .ARM.Collect$$libshutdown$$00000012  c_p.l(libshutdown2.o)
+    0x11001168   0x11001168   0x00000000   Code   RO         2795    .ARM.Collect$$rtentry$$00000000  c_p.l(__rtentry.o)
+    0x11001168   0x11001168   0x00000000   Code   RO         2811    .ARM.Collect$$rtentry$$00000002  c_p.l(__rtentry2.o)
+    0x11001168   0x11001168   0x00000006   Code   RO         2823    .ARM.Collect$$rtentry$$00000004  c_p.l(__rtentry4.o)
+    0x1100116e   0x1100116e   0x00000000   Code   RO         2813    .ARM.Collect$$rtentry$$00000009  c_p.l(__rtentry2.o)
+    0x1100116e   0x1100116e   0x00000004   Code   RO         2814    .ARM.Collect$$rtentry$$0000000A  c_p.l(__rtentry2.o)
+    0x11001172   0x11001172   0x00000000   Code   RO         2816    .ARM.Collect$$rtentry$$0000000C  c_p.l(__rtentry2.o)
+    0x11001172   0x11001172   0x00000008   Code   RO         2817    .ARM.Collect$$rtentry$$0000000D  c_p.l(__rtentry2.o)
+    0x1100117a   0x1100117a   0x00000002   Code   RO         2850    .ARM.Collect$$rtexit$$00000000  c_p.l(rtexit.o)
+    0x1100117c   0x1100117c   0x00000000   Code   RO         2904    .ARM.Collect$$rtexit$$00000002  c_p.l(rtexit2.o)
+    0x1100117c   0x1100117c   0x00000004   Code   RO         2905    .ARM.Collect$$rtexit$$00000003  c_p.l(rtexit2.o)
+    0x11001180   0x11001180   0x00000006   Code   RO         2906    .ARM.Collect$$rtexit$$00000004  c_p.l(rtexit2.o)
+    0x11001186   0x11001186   0x00000002   PAD
+    0x11001188   0x11001188   0x00000060   Code   RO          330    .text               startup_xinc.o
+    0x110011e8   0x110011e8   0x0000001c   Code   RO         2725    .text               c_p.l(noretval__2printf.o)
+    0x11001204   0x11001204   0x0000006c   Code   RO         2727    .text               c_p.l(__printf.o)
+    0x11001270   0x11001270   0x00000052   Code   RO         2729    .text               c_p.l(_printf_str.o)
+    0x110012c2   0x110012c2   0x00000002   PAD
+    0x110012c4   0x110012c4   0x0000006c   Code   RO         2731    .text               c_p.l(_printf_dec.o)
+    0x11001330   0x11001330   0x00000058   Code   RO         2736    .text               c_p.l(_printf_hex_int.o)
+    0x11001388   0x11001388   0x00000006   Code   RO         2782    .text               c_p.l(heapauxi.o)
+    0x1100138e   0x1100138e   0x00000002   PAD
+    0x11001390   0x11001390   0x00000160   Code   RO         2786    .text               fz_ps.l(fdiv.o)
+    0x110014f0   0x110014f0   0x00000030   Code   RO         2789    .text               fz_ps.l(ffixui.o)
+    0x11001520   0x11001520   0x0000005e   Code   RO         2791    .text               fz_ps.l(fflti.o)
+    0x1100157e   0x1100157e   0x000000b0   Code   RO         2800    .text               c_p.l(_printf_intcommon.o)
+    0x1100162e   0x1100162e   0x0000002e   Code   RO         2802    .text               c_p.l(_printf_char.o)
+    0x1100165c   0x1100165c   0x00000028   Code   RO         2804    .text               c_p.l(_printf_char_file.o)
+    0x11001684   0x11001684   0x00000028   Code   RO         2807    .text               c_p.l(rtudiv10.o)
+    0x110016ac   0x110016ac   0x00000030   Code   RO         2827    .text               c_p.l(_printf_char_common.o)
+    0x110016dc   0x110016dc   0x0000003e   Code   RO         2829    .text               c_p.l(sys_stackheap_outer.o)
+    0x1100171a   0x1100171a   0x00000010   Code   RO         2834    .text               c_p.l(exit.o)
+    0x1100172a   0x1100172a   0x00000002   PAD
+    0x1100172c   0x1100172c   0x00000008   Code   RO         2846    .text               c_p.l(libspace.o)
+    0x11001734   0x11001734   0x0000000c   Ven    RO         2980    Veneer$$Code        anon$$obj.o
+    0x11001740   0x11001740   0x0000000c   Ven    RO         2981    Veneer$$Code        anon$$obj.o
+    0x1100174c   0x1100174c   0x0000000c   Ven    RO         2982    Veneer$$Code        anon$$obj.o
+    0x11001758   0x11001758   0x0000000c   Ven    RO         2983    Veneer$$Code        anon$$obj.o
+    0x11001764   0x11001764   0x0000000c   Ven    RO         2984    Veneer$$Code        anon$$obj.o
+    0x11001770   0x11001770   0x00000048   Code   RO         2126    i.AOTIMER0_Handler  xl_drv_aotimer.o
+    0x110017b8   0x110017b8   0x00000048   Code   RO         2127    i.AOTIMER1_Handler  xl_drv_aotimer.o
+    0x11001800   0x11001800   0x00000014   Code   RO            2    i.BusFault_Handler  system_it_xinc.o
+    0x11001814   0x11001814   0x00000004   Code   RO         2382    i.Day_Callback      xl_drv_rtc.o
+    0x11001818   0x11001818   0x00000014   Code   RO            3    i.DebugMon_Handler  system_it_xinc.o
+    0x1100182c   0x1100182c   0x0000004c   Code   RO         1092    i.GPIO_Handler      xl_drv_gpio.o
+    0x11001878   0x11001878   0x00000108   Code   RO            5    i.HardFault_Handler_c  system_it_xinc.o
+    0x11001980   0x11001980   0x00000004   Code   RO         2383    i.Hour_Callback     xl_drv_rtc.o
+    0x11001984   0x11001984   0x00000014   Code   RO            6    i.MemManage_Handler  system_it_xinc.o
+    0x11001998   0x11001998   0x00000004   Code   RO         2384    i.Min_Callback      xl_drv_rtc.o
+    0x1100199c   0x1100199c   0x00000014   Code   RO            7    i.NMI_Handler       system_it_xinc.o
+    0x110019b0   0x110019b0   0x00000014   Code   RO            8    i.PendSV_Handler    system_it_xinc.o
+    0x110019c4   0x110019c4   0x000000c4   Code   RO         2385    i.RTC_Handler       xl_drv_rtc.o
+    0x11001a88   0x11001a88   0x00000068   Code   RO          335    i.Receiv_Data       main.o
+    0x11001af0   0x11001af0   0x00000014   Code   RO            9    i.SVC_Handler       system_it_xinc.o
+    0x11001b04   0x11001b04   0x00000004   Code   RO         2386    i.Sec_Callback      xl_drv_rtc.o
+    0x11001b08   0x11001b08   0x00000028   Code   RO          336    i.Send_data         main.o
+    0x11001b30   0x11001b30   0x00000008   Code   RO         1594    i.SysTick_Handler   xl_drv_systick.o
+    0x11001b38   0x11001b38   0x0000000c   Code   RO          262    i.SystemInit        system_xinc.o
+    0x11001b44   0x11001b44   0x00000004   Code   RO         2387    i.T1_CMR_Callback   xl_drv_rtc.o
+    0x11001b48   0x11001b48   0x00000004   Code   RO         2388    i.T2_CMR_Callback   xl_drv_rtc.o
+    0x11001b4c   0x11001b4c   0x00000004   Code   RO         2389    i.T3_CMR_Callback   xl_drv_rtc.o
+    0x11001b50   0x11001b50   0x0000002c   Code   RO         1634    i.TIMER0_Handler    xl_drv_timer.o
+    0x11001b7c   0x11001b7c   0x0000002c   Code   RO         1635    i.TIMER1_Handler    xl_drv_timer.o
+    0x11001ba8   0x11001ba8   0x0000002c   Code   RO         1636    i.TIMER2_Handler    xl_drv_timer.o
+    0x11001bd4   0x11001bd4   0x0000002c   Code   RO         1637    i.TIMER3_Handler    xl_drv_timer.o
+    0x11001c00   0x11001c00   0x0000000a   Code   RO         1839    i.UART0_Handler     xl_drv_uart.o
+    0x11001c0a   0x11001c0a   0x0000000a   Code   RO         1840    i.UART1_Handler     xl_drv_uart.o
+    0x11001c14   0x11001c14   0x00000014   Code   RO           10    i.UsageFault_Handler  system_it_xinc.o
+    0x11001c28   0x11001c28   0x00000020   Code   RO         2007    i.WDT_Handler       xl_drv_wdt.o
+    0x11001c48   0x11001c48   0x00000038   Code   RO          263    i.WDT_ResetInit     system_xinc.o
+    0x11001c80   0x11001c80   0x00000004   Code   RO          264    i._sys_exit         system_xinc.o
+    0x11001c84   0x11001c84   0x00000002   Code   RO         2128    i.aotimer0_callback  xl_drv_aotimer.o
+    0x11001c86   0x11001c86   0x00000002   Code   RO         2129    i.aotimer1_callback  xl_drv_aotimer.o
+    0x11001c88   0x11001c88   0x00000068   Code   RO          337    i.app_uart_init     main.o
+    0x11001cf0   0x11001cf0   0x000000e0   Code   RO          338    i.clock_init        main.o
+    0x11001dd0   0x11001dd0   0x0000001e   Code   RO         1595    i.delay_ms          xl_drv_systick.o
+    0x11001dee   0x11001dee   0x00000002   PAD
+    0x11001df0   0x11001df0   0x00000048   Code   RO         1596    i.delay_us          xl_drv_systick.o
+    0x11001e38   0x11001e38   0x00000008   Code   RO          266    i.ferror            system_xinc.o
+    0x11001e40   0x11001e40   0x00000028   Code   RO          523    i.freq_ctune        xl24xx_rf_2_4g.o
+    0x11001e68   0x11001e68   0x00000034   Code   RO          339    i.key_init          main.o
+    0x11001e9c   0x11001e9c   0x0000006c   Code   RO          340    i.main              main.o
+    0x11001f08   0x11001f08   0x0000000e   Code   RO          524    i.nop_cnt           xl24xx_rf_2_4g.o
+    0x11001f16   0x11001f16   0x00000002   PAD
+    0x11001f18   0x11001f18   0x0000003c   Code   RO          525    i.reset_rf2_4g      xl24xx_rf_2_4g.o
+    0x11001f54   0x11001f54   0x00000108   Code   RO          527    i.rf24g_config      xl24xx_rf_2_4g.o
+    0x1100205c   0x1100205c   0x000000e4   Code   RO          528    i.rf24g_init        xl24xx_rf_2_4g.o
+    0x11002140   0x11002140   0x00000074   Code   RO          529    i.rf24g_modem_init  xl24xx_rf_2_4g.o
+    0x110021b4   0x110021b4   0x00000084   Code   RO          531    i.rf_24g_callback   xl24xx_rf_2_4g.o
+    0x11002238   0x11002238   0x00000020   Code   RO          533    i.rf_ana24_set      xl24xx_rf_2_4g.o
+    0x11002258   0x11002258   0x000000e8   Code   RO          535    i.rf_rc_calib       xl24xx_rf_2_4g.o
+    0x11002340   0x11002340   0x00000010   Code   RO          537    i.rf_set_channel    xl24xx_rf_2_4g.o
+    0x11002350   0x11002350   0x0000008c   Code   RO          433    i.rf_switch_mode    userapp.o
+    0x110023dc   0x110023dc   0x00000024   Code   RO          538    i.rf_wr_cmd         xl24xx_rf_2_4g.o
+    0x11002400   0x11002400   0x0000000c   Code   RO          539    i.set_rf_DR         xl24xx_rf_2_4g.o
+    0x1100240c   0x1100240c   0x00000034   Code   RO          540    i.set_rf_afc        xl24xx_rf_2_4g.o
+    0x11002440   0x11002440   0x0000002c   Code   RO          541    i.set_rf_channel    xl24xx_rf_2_4g.o
+    0x1100246c   0x1100246c   0x00000034   Code   RO          542    i.set_rf_compatility_featue  xl24xx_rf_2_4g.o
+    0x110024a0   0x110024a0   0x00000074   Code   RO          543    i.set_rf_crc        xl24xx_rf_2_4g.o
+    0x11002514   0x11002514   0x0000000c   Code   RO          544    i.set_rf_dynpd      xl24xx_rf_2_4g.o
+    0x11002520   0x11002520   0x00000014   Code   RO          545    i.set_rf_en_pipe    xl24xx_rf_2_4g.o
+    0x11002534   0x11002534   0x00000024   Code   RO          547    i.set_rf_feature    xl24xx_rf_2_4g.o
+    0x11002558   0x11002558   0x0000000c   Code   RO          548    i.set_rf_guard_woard  xl24xx_rf_2_4g.o
+    0x11002564   0x11002564   0x00000024   Code   RO          549    i.set_rf_mode       xl24xx_rf_2_4g.o
+    0x11002588   0x11002588   0x00000010   Code   RO          550    i.set_rf_pipe0_rxaddr  xl24xx_rf_2_4g.o
+    0x11002598   0x11002598   0x00000024   Code   RO          551    i.set_rf_pipe_rx_payLen  xl24xx_rf_2_4g.o
+    0x110025bc   0x110025bc   0x00000038   Code   RO          552    i.set_rf_power      xl24xx_rf_2_4g.o
+    0x110025f4   0x110025f4   0x00000020   Code   RO          553    i.set_rf_preamble   xl24xx_rf_2_4g.o
+    0x11002614   0x11002614   0x00000010   Code   RO          554    i.set_rf_retr       xl24xx_rf_2_4g.o
+    0x11002624   0x11002624   0x0000004c   Code   RO          555    i.set_rf_tx_addr_width  xl24xx_rf_2_4g.o
+    0x11002670   0x11002670   0x0000001c   Code   RO          556    i.set_rf_txaddr     xl24xx_rf_2_4g.o
+    0x1100268c   0x1100268c   0x00000030   Code   RO          267    i.set_vector        system_xinc.o
+    0x110026bc   0x110026bc   0x00000002   Code   RO         1597    i.systick_callback  xl_drv_systick.o
+    0x110026be   0x110026be   0x00000002   Code   RO         1638    i.timer0_callback   xl_drv_timer.o
+    0x110026c0   0x110026c0   0x00000002   Code   RO         1639    i.timer1_callback   xl_drv_timer.o
+    0x110026c2   0x110026c2   0x00000002   Code   RO         1640    i.timer2_callback   xl_drv_timer.o
+    0x110026c4   0x110026c4   0x00000002   Code   RO         1641    i.timer3_callback   xl_drv_timer.o
+    0x110026c6   0x110026c6   0x00000002   PAD
+    0x110026c8   0x110026c8   0x00000120   Code   RO         1841    i.uart_user_handler  xl_drv_uart.o
+    0x110027e8   0x110027e8   0x0000005c   Code   RO          894    i.xl_clock_bbpll_common_cfg  xl_drv_clock.o
+    0x11002844   0x11002844   0x000001b4   Code   RO          895    i.xl_clock_bbpll_freq_cfg  xl_drv_clock.o
+    0x110029f8   0x110029f8   0x00000010   Code   RO          896    i.xl_clock_bbpll_lock_delay  xl_drv_clock.o
+    0x11002a08   0x11002a08   0x0000000c   Code   RO          897    i.xl_clock_hfclk_in_get  xl_drv_clock.o
+    0x11002a14   0x11002a14   0x000000c0   Code   RO          898    i.xl_clock_hfclk_set  xl_drv_clock.o
+    0x11002ad4   0x11002ad4   0x0000001a   Code   RO          900    i.xl_clock_init_cfg  xl_drv_clock.o
+    0x11002aee   0x11002aee   0x00000002   PAD
+    0x11002af0   0x11002af0   0x0000000c   Code   RO          902    i.xl_clock_lfclk_set  xl_drv_clock.o
+    0x11002afc   0x11002afc   0x00000030   Code   RO          904    i.xl_clock_set_osc32m  xl_drv_clock.o
+    0x11002b2c   0x11002b2c   0x0000003c   Code   RO          905    i.xl_clock_set_osc32m_bbpll_16m  xl_drv_clock.o
+    0x11002b68   0x11002b68   0x0000003c   Code   RO          906    i.xl_clock_set_osc32m_bbpll_48m  xl_drv_clock.o
+    0x11002ba4   0x11002ba4   0x0000003c   Code   RO          907    i.xl_clock_set_osc32m_bbpll_64m  xl_drv_clock.o
+    0x11002be0   0x11002be0   0x0000002c   Code   RO         1094    i.xl_gpio_direction_config  xl_drv_gpio.o
+    0x11002c0c   0x11002c0c   0x00000048   Code   RO         1095    i.xl_gpio_fun_sel   xl_drv_gpio.o
+    0x11002c54   0x11002c54   0x0000002e   Code   RO         1096    i.xl_gpio_init      xl_drv_gpio.o
+    0x11002c82   0x11002c82   0x00000002   PAD
+    0x11002c84   0x11002c84   0x0000004c   Code   RO         1097    i.xl_gpio_it_config  xl_drv_gpio.o
+    0x11002cd0   0x11002cd0   0x000000a4   Code   RO         1098    i.xl_gpio_mux_ctl   xl_drv_gpio.o
+    0x11002d74   0x11002d74   0x000001c0   Code   RO         1099    i.xl_gpio_pull_config  xl_drv_gpio.o
+    0x11002f34   0x11002f34   0x00000024   Code   RO         1102    i.xl_gpio_write_pin  xl_drv_gpio.o
+    0x11002f58   0x11002f58   0x000000c4   Code   RO         1265    i.xl_pwr_vol_set    xl_drv_pwr.o
+    0x1100301c   0x1100301c   0x00000144   Code   RO         2243    i.xl_rc32k_soft_calib_set  xl_drv_calib.o
+    0x11003160   0x11003160   0x0000000c   Code   RO          909    i.xl_systick_unit_get  xl_drv_clock.o
+    0x1100316c   0x1100316c   0x000002e0   Code   RO         1845    i.xl_uart_init      xl_drv_uart.o
+    0x1100344c   0x1100344c   0x00000044   Code   RO         2011    i.xl_wdt_refresh    xl_drv_wdt.o
+    0x11003490   0x11003490   0x000000b0   Code   RO         2793    x$fpl$fmul          fz_ps.l(fmul.o)
+    0x11003540   0x11003540   0x00000000   Code   RO         2809    x$fpl$usenofp       fz_ps.l(usenofp.o)
+    0x11003540   0x11003540   0x000000b2   Data   RO           11    .constdata          system_it_xinc.o
+    0x110035f2   0x110035f2   0x0000001e   Data   RO         1647    .constdata          xl_drv_timer.o
+    0x11003610   0x11003610   0x0000001e   Data   RO         1850    .constdata          xl_drv_uart.o
+    0x1100362e   0x1100362e   0x0000001e   Data   RO         2135    .constdata          xl_drv_aotimer.o
+    0x1100364c   0x1100364c   0x00000028   Data   RO         2737    .constdata          c_p.l(_printf_hex_int.o)
+    0x11003674   0x11003674   0x00000040   Data   RO         2787    .constdata          fz_ps.l(fdiv.o)
+    0x110036b4   0x110036b4   0x00000030   Data   RO         2972    Region$$Table       anon$$obj.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       652        108          0         56        160      13755   main.o
+        96         34        192          0       4096        880   startup_xinc.o
+       404        198        178          0          0      23193   system_it_xinc.o
+       176         26          0          4          0       7281   system_xinc.o
+       140         36          0          0          0        737   userapp.o
+      2186        230          0         12          0      33554   xl24xx_rf_2_4g.o
+       148         32         30         12          0       4872   xl_drv_aotimer.o
+       324         40          0          4          0       5407   xl_drv_calib.o
+      1026        104          0          0         16      24086   xl_drv_clock.o
+       962         36          0          0          0      20631   xl_drv_gpio.o
+       196         14          0          0          0       3282   xl_drv_pwr.o
+       224          8          0         32          0      10349   xl_drv_rtc.o
+       112          6          0          0          0       2655   xl_drv_systick.o
+       184         48         30         16          0      11799   xl_drv_timer.o
+      1044         56         30          4          0      25172   xl_drv_uart.o
+       100         26          0          0          0       3190   xl_drv_wdt.o
+
+    ----------------------------------------------------------------------
+      8104       1042        508        144       4272     190843   Object Totals
+       120         40         48          0          0          0   (incl. Generated)
+        10          0          0          4          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         8          0          0          0          0         68   __main.o
+       108          0          0          0          0         76   __printf.o
+         0          0          0          0          0          0   __rtentry.o
+        12          0          0          0          0          0   __rtentry2.o
+         6          0          0          0          0          0   __rtentry4.o
+        60          8          0          0          0          0   __scatter.o
+        26          0          0          0          0          0   __scatter_copy.o
+        28          0          0          0          0          0   __scatter_zi.o
+        46          0          0          0          0        100   _printf_char.o
+        48          6          0          0          0         88   _printf_char_common.o
+        40          6          0          0          0         72   _printf_char_file.o
+        10          0          0          0          0          0   _printf_d.o
+       108         18          0          0          0         76   _printf_dec.o
+        88          4         40          0          0         72   _printf_hex_int.o
+       176          0          0          0          0         84   _printf_intcommon.o
+         2          0          0          0          0          0   _printf_percent.o
+         4          0          0          0          0          0   _printf_percent_end.o
+        10          0          0          0          0          0   _printf_s.o
+        82          0          0          0          0         72   _printf_str.o
+        10          0          0          0          0          0   _printf_x.o
+       346          0          0          0          0         92   aeabi_sdiv.o
+        16          0          0          0          0         68   exit.o
+         6          0          0          0          0        136   heapauxi.o
+         2          0          0          0          0          0   libinit.o
+         2          0          0          0          0          0   libinit2.o
+         2          0          0          0          0          0   libshutdown.o
+         2          0          0          0          0          0   libshutdown2.o
+         8          4          0          0         96         68   libspace.o
+        28          6          0          0          0         84   noretval__2printf.o
+         2          0          0          0          0          0   rtexit.o
+        10          0          0          0          0          0   rtexit2.o
+        40          0          0          0          0         60   rtudiv10.o
+        62          0          0          0          0         80   sys_stackheap_outer.o
+       352         10         64          0          0         92   fdiv.o
+        48          0          0          0          0         60   ffixui.o
+        94          0          0          0          0         92   fflti.o
+       176          4          0          0          0         80   fmul.o
+         0          0          0          0          0          0   usenofp.o
+
+    ----------------------------------------------------------------------
+      2080         66        104          0         96       1620   Library Totals
+        12          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      1398         52         40          0         96       1296   c_p.l
+       670         14         64          0          0        324   fz_ps.l
+
+    ----------------------------------------------------------------------
+      2080         66        104          0         96       1620   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     10184       1108        612        144       4368     187347   Grand Totals
+     10184       1108        612        144       4368     187347   ELF Image Totals
+     10184       1108        612        144          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                10796 (  10.54kB)
+    Total RW  Size (RW Data + ZI Data)              4512 (   4.41kB)
+    Total ROM Size (Code + RO Data + RW Data)      10940 (  10.68kB)
+
+==============================================================================
+
